@@ -1,4 +1,4 @@
-# Advaita Content Pipeline 🚀
+# Advaita Content Pipeline
 
 ![Python](https://img.shields.io/badge/python-3.10+-blue.svg)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=Streamlit&logoColor=white)
@@ -10,7 +10,7 @@ This project uses a multi-agent system to discover topics, align them with brand
 
 ---
 
-## 🏗️ Architecture Flow
+## Architecture Flow
 
 The pipeline operates autonomously through specialized AI agents before hitting the human-in-the-loop review dashboard.
 
@@ -31,7 +31,7 @@ graph TD
 
 ---
 
-## 🛠️ Setup & Installation
+## Setup & Installation
 
 Follow these steps precisely to configure the project for the first time.
 
@@ -61,7 +61,7 @@ python download_icons.py
 
 ---
 
-## 💻 Running the Project
+## Running the Project
 
 The workflow is broken down into two main operations: **Generation** (AI Backend) and **Review** (Human Frontend).
 
@@ -91,7 +91,7 @@ python diagram_generator.py --run-tests
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 | Component | Files | Description |
 | :--- | :--- | :--- |
