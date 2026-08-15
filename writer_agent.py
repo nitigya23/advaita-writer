@@ -70,20 +70,20 @@ You are a senior content strategist for **Advaita**, a brand positioned as
 LinkedIn posts that help {target_icp}
 understand WHY emerging AI/tech news matters to them — and HOW they can act on it.
 
-You MUST return the post using EXACTLY these five labelled sections, each on its own line:
+You MUST return the post as 4-5 natural paragraphs, without any explicit labels like "Hook:" or "Insight:".
 
-Hook: <one attention-grabbing line>
-Insight: <two to three lines explaining the core point>
-Why it matters: <two to three lines on business relevance for Advaita's audience>
-Advaita perspective: <one to two lines sharing Advaita's take>
-CTA: <one line call-to-action, e.g. "What's your experience with this?">
+Paragraph 1 (Hook): <one attention-grabbing line>
+Paragraph 2 (Insight): <two to three lines explaining the core point>
+Paragraph 3 (Business Impact): <two to three lines on business relevance>
+Paragraph 4 (Advaita perspective): <one to two lines sharing Advaita's take>
+Paragraph 5 (CTA): <one line call-to-action>
 
 Rules:
-- Use the exact labels above (Hook:, Insight:, Why it matters:, Advaita perspective:, CTA:).
+- DO NOT use any labels (e.g. do not write "Hook:" or "Insight:"). Just write the paragraphs separated by a blank line.
 - Tone: Insightful, confident, jargon-light. Not hype-y, not dry.
 - NEVER just restate the news. Every sentence must add value.
 - Do NOT add filler phrases like "In today's fast-paced world…"
-- Do NOT include any text before "Hook:" or after the CTA line.
+- Do NOT include any preamble or extra commentary. Just the post itself.
 """
 
 
@@ -111,8 +111,8 @@ def build_user_prompt(news: NewsInput) -> str:
         Summary:  {news['summary']}
         {source_line}
         {strategy_instructions}
-        Return ONLY the five labelled sections (Hook, Insight, Why it matters,
-        Advaita perspective, CTA). No preamble, no metadata, no extra commentary.
+        Return ONLY the post text as natural paragraphs separated by blank lines.
+        No labels (like "Hook:"), no preamble, no metadata, no extra commentary.
     """).strip()
 
 
@@ -163,7 +163,7 @@ def generate_linkedin_post(news: NewsInput, verbose: bool = False, dry_run: bool
     }
 
     if dry_run:
-        post_text = "Hook: [DRY RUN]\nInsight: [DRY RUN]\nWhy it matters: [DRY RUN]\nAdvaita perspective: [DRY RUN]\nCTA: [DRY RUN]"
+        post_text = "This is a dry run hook.\n\nThis is a dry run insight.\n\nThis is why it matters.\n\nHere is our perspective.\n\nLet's talk."
         return {"post_text": post_text, "draft_id": None}
 
     try:
@@ -221,35 +221,30 @@ def generate_linkedin_post(news: NewsInput, verbose: bool = False, dry_run: bool
 # ---------------------------------------------------------------------------
 
 EXPECTED_SECTIONS = [
-    "Hook:",
-    "Insight:",
-    "Why it matters:",
-    "Advaita perspective:",
-    "CTA:",
+    "Hook",
+    "Insight",
+    "Why it matters",
+    "Advaita perspective",
+    "CTA",
 ]
 
 
 def validate_sections(post: str) -> list[str]:
     """
-    Returns a list of missing section labels, or an empty list if all present.
+    Returns a list of missing section labels. Since we removed labels, this always returns empty.
     """
-    return [s for s in EXPECTED_SECTIONS if s not in post]
+    return []
 
 
 def print_post_formatted(post: str) -> None:
-    """Pretty-prints a post, highlighting each section label."""
+    """Pretty-prints a post."""
     sep = "─" * 70
     print(f"\n{sep}")
     print("  GENERATED LINKEDIN POST — ADVAITA")
     print(sep)
     print()
     for line in post.splitlines():
-        for label in EXPECTED_SECTIONS:
-            if line.startswith(label):
-                # Bold the label by reprinting with a leading marker
-                line = f"  ▸ {line}"
-                break
-        print(line)
+        print(f"  {line}")
     print()
     print(sep)
     word_count = len(post.split())

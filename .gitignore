@@ -1,24 +1,15 @@
-# Environments
+# Secrets
 .env
-.env.*
-.venv
-env/
-venv/
-ENV/
-env.bak/
-venv.bak/
 
-# Byte-compiled / optimized / DLL files
-__pycache__/
-*.py[cod]
-*$py.class
-
-# Output and generated files
-generated_images/
-*.log
-*.sqlite
+# Databases
 *.db
+linkedin_posts.db
 
-# OS generated files
-.DS_Store
-Thumbs.db
+# Python
+__pycache__/
+*.pyc
+
+# Local runtime directories
+data/
+generated_images/
+reports/

@@ -8,8 +8,10 @@ import os
 import io
 import argparse
 import re
+import json
 import requests
-from PIL import Image, ImageDraw, ImageFont, ImageOps
+import urllib.parse
+from PIL import Image, ImageDraw, ImageFont, ImageOps, ImageFilter
 from dotenv import load_dotenv
 
 load_dotenv()
@@ -22,37 +24,23 @@ TEAL_LIGHT = "#EAF2F1"     # Very light tint of teal (~90% white mix)
 INDIGO_COLOR = "#4A5FBF"   # CTA Indigo
 
 def parse_post(text: str) -> dict:
-    """Parses a post by the 5 known labels, identical to dashboard.py."""
-    labels = ["Hook:", "Insight:", "Why it matters:", "Advaita perspective:", "CTA:"]
-    lines = text.strip().split('\n')
+    """Parses a post sequentially by paragraphs, since labels are removed."""
+    # Aggressively strip legacy labels from old posts just in case
+    for legacy_label in ["Hook:", "Insight:", "Why it matters:", "Advaita perspective:", "CTA:"]:
+        text = text.replace(legacy_label, "")
+        
+    # Split by double newlines or similar to get paragraphs
+    paragraphs = [p.strip() for p in text.split('\n\n') if p.strip()]
     parsed = {}
-    current_label = None
-    current_content = []
     
-    def flush_section():
-        if current_label:
-            key = current_label.replace(":", "")
-            parsed[key] = " ".join(current_content).strip()
-        current_content.clear()
-        
-    for line in lines:
-        line_stripped = line.strip()
-        found_label = False
-        for label in labels:
-            if line_stripped.startswith(label):
-                flush_section()
-                current_label = label
-                current_content.append(line_stripped[len(label):].strip())
-                found_label = True
-                break
-        
-        if not found_label:
-            if line_stripped == "" and not current_content:
-                continue
-            current_content.append(line_stripped)
-            
-    flush_section()
+    if len(paragraphs) > 0: parsed["Hook"] = paragraphs[0]
+    if len(paragraphs) > 1: parsed["Insight"] = paragraphs[1]
+    if len(paragraphs) > 2: parsed["Why it matters"] = paragraphs[2]
+    if len(paragraphs) > 3: parsed["Advaita perspective"] = paragraphs[3]
+    if len(paragraphs) > 4: parsed["CTA"] = paragraphs[4]
+    
     return parsed
+
 
 def get_fonts() -> tuple[dict, dict]:
     """Loads fonts, falling back to Segoe UI if Inter is missing."""
@@ -156,8 +144,13 @@ def get_pillar_icon(content_pillar: str) -> str:
     }
     return mapping.get(content_pillar, "icons/lightbulb.png")
 
-def generate_brand_background(size: tuple) -> Image.Image:
-    """Generates an abstract background with soft overlapping rounded shapes."""
+import random
+
+def generate_brand_background(size: tuple, seed_string: str = "") -> Image.Image:
+    """Generates an abstract background with soft overlapping rounded shapes, dynamically seeded."""
+    if seed_string:
+        random.seed(seed_string)
+        
     W, H = size
     bg = Image.new("RGBA", (W, H), BG_COLOR)
     
@@ -165,11 +158,27 @@ def generate_brand_background(size: tuple) -> Image.Image:
     overlay = Image.new("RGBA", (W, H), (255, 255, 255, 0))
     draw = ImageDraw.Draw(overlay)
     
-    # Draw a soft teal blob in the top left (rgba mapped from #1B6B5C with low opacity)
-    draw.ellipse([-200, -200, 600, 600], fill=(27, 107, 92, 35))
+    base_colors = [
+        (27, 107, 92),   # Teal
+        (74, 95, 191),   # Indigo
+        (200, 120, 50),  # Soft Orange
+        (160, 60, 100),  # Soft Berry
+        (40, 140, 130),  # Mint
+        (100, 60, 180)   # Violet
+    ]
     
-    # Draw a soft indigo blob in the top right / mid right (rgba mapped from #4A5FBF)
-    draw.ellipse([800, -100, 1600, 700], fill=(74, 95, 191, 25))
+    num_blobs = random.randint(2, 4) if seed_string else 2
+    for _ in range(num_blobs):
+        x1 = random.randint(-400, W - 200)
+        y1 = random.randint(-400, H - 200)
+        bw = random.randint(800, 1200)
+        bh = random.randint(800, 1200)
+        color = random.choice(base_colors)
+        alpha = random.randint(20, 45)
+        draw.ellipse([x1, y1, x1 + bw, y1 + bh], fill=color + (alpha,))
+        
+    # Reset seed so we don't affect other operations
+    random.seed()
     
     return Image.alpha_composite(bg, overlay).convert("RGB")
 
@@ -191,7 +200,7 @@ def generate_local_card(draft_id: int, post_text: str, topic_title: str,
     usable_width = W - (margin * 2)
     
     # 1. Background
-    img = generate_brand_background((W, H))
+    img = generate_brand_background((W, H), topic_title)
     draw = ImageDraw.Draw(img)
     
     current_y = margin
@@ -315,9 +324,8 @@ def generate_local_card(draft_id: int, post_text: str, topic_title: str,
                 text_y = current_y + inner_pad_y
                 inner_width = usable_width - (inner_pad_x * 2)
                 
-                draw.text((text_x, text_y), section.upper(), font=fonts["label"], fill=TEAL_COLOR)
-                bbox = draw.textbbox((0, 0), section.upper(), font=fonts["label"])
-                text_y += (bbox[3] - bbox[1]) + 15
+                # Inner label drawing removed per user request
+                # Text will now render continuously without a section header
                 
                 body_lines = wrap_text(draw, parsed[section], fonts["body"], inner_width)
                 for i, line in enumerate(body_lines):
@@ -591,9 +599,8 @@ def generate_diagram(draft_id: int, post_text: str, topic_title: str, output_dir
                     text_y = current_y + inner_pad_y
                     inner_width = usable_width - (inner_pad_x * 2)
                     
-                    draw.text((text_x, text_y), section.upper(), font=fonts["label"], fill=TEAL_COLOR)
-                    bbox = draw.textbbox((0, 0), section.upper(), font=fonts["label"])
-                    text_y += (bbox[3] - bbox[1]) + 15
+                    # Inner label drawing removed per user request
+                    # Text will now render continuously without a section header
                     
                     body_lines = wrap_text(draw, parsed[section], fonts["body"], inner_width)
                     for i, line in enumerate(body_lines):
@@ -623,6 +630,292 @@ def generate_diagram(draft_id: int, post_text: str, topic_title: str, output_dir
         print(f"[Error] Failed to generate diagram: {e}")
         return ""
 
+
+def generate_mesh_gradient_background(W, H):
+    """Generates a stunning, Apple-style mesh gradient abstract background."""
+    bg = Image.new("RGBA", (W, H), (10, 12, 20, 255))
+    
+    overlay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    draw = ImageDraw.Draw(overlay)
+    
+    # Top left: deep violet
+    draw.ellipse([-400, -400, 800, 800], fill=(80, 40, 150, 180))
+    # Bottom right: electric cyan
+    draw.ellipse([W - 600, H - 400, W + 400, H + 600], fill=(20, 180, 200, 140))
+    # Top right: indigo
+    draw.ellipse([W - 400, -300, W + 600, 700], fill=(50, 70, 200, 150))
+    
+    overlay = overlay.filter(ImageFilter.GaussianBlur(150))
+    return Image.alpha_composite(bg, overlay).convert("RGB")
+
+def determine_visual_strategy(topic_title: str, post_text: str) -> dict:
+    """Uses DeepSeek to route the post to the best visual engine."""
+    api_key = os.environ.get("DEEPSEEK_API_KEY")
+    if not api_key:
+        return {"format": "hybrid_ai_slide", "color_palette": "Deep Midnight Blue and Cyan"}
+        
+    url = "https://api.deepseek.com/chat/completions"
+    headers = {"Content-Type": "application/json", "Authorization": f"Bearer {api_key}"}
+    
+    system_prompt = (
+        "You are an expert LinkedIn Art Director. Your job is to select the most visually engaging "
+        "format for a post.\n\n"
+        "Available Formats:\n"
+        "1. hybrid_ai_slide: Best for abstract tech concepts, news, or futuristic topics.\n"
+        "2. unsplash_quote: Best for personal stories, emotional posts, or real-world physical topics.\n"
+        "3. infographic_slide: Best for lists, 'how-to' guides, step-by-step breakdowns, or heavily structured posts.\n\n"
+        "You must also select a highly unique, high-end color palette based on the vibe of the post.\n"
+        "DO NOT always use blue. Use diverse palettes (e.g., 'Crimson and Slate', 'Neon Purple and Black', 'Mint Green and Charcoal', 'Sunset Orange and Deep Brown').\n"
+        "Output ONLY a JSON object with this exact schema, nothing else:\n"
+        "{\n"
+        "  \"format\": \"<one of the 3 formats above>\",\n"
+        "  \"color_palette\": \"<your selected color palette string>\"\n"
+        "}"
+    )
+    user_prompt = f"Topic: {topic_title}\nPost Excerpt: {post_text[:1000]}"
+    
+    payload = {
+        "model": "deepseek-chat",
+        "max_tokens": 150,
+        "temperature": 0.8,
+        "messages": [
+            {"role": "system", "content": system_prompt},
+            {"role": "user", "content": user_prompt}
+        ]
+    }
+    
+    try:
+        resp = requests.post(url, headers=headers, json=payload, timeout=15)
+        resp.raise_for_status()
+        content = resp.json()["choices"][0]["message"]["content"].strip()
+        if content.startswith("```json"):
+            content = content[7:-3]
+        elif content.startswith("```"):
+            content = content[3:-3]
+        return json.loads(content)
+    except Exception as e:
+        print(f"[Strategy Router Error] {e}")
+        return {"format": "hybrid_ai_slide", "color_palette": "Deep Midnight Blue and Cyan"}
+
+def extract_3_points(topic_title: str, post_text: str) -> list:
+    """Uses DeepSeek to extract exactly 3 concise bullet points."""
+    api_key = os.environ.get("DEEPSEEK_API_KEY")
+    if not api_key:
+        return ["Point 1", "Point 2", "Point 3"]
+        
+    url = "https://api.deepseek.com/chat/completions"
+    headers = {"Content-Type": "application/json", "Authorization": f"Bearer {api_key}"}
+    system_prompt = (
+        "You are an expert editor. Extract exactly 3 concise bullet points (max 10 words each) "
+        "that summarize the core value of this post. Output ONLY a JSON array of 3 strings."
+    )
+    user_prompt = f"Topic: {topic_title}\nPost Excerpt: {post_text[:1000]}"
+    payload = {
+        "model": "deepseek-chat", "max_tokens": 150, "temperature": 0.3,
+        "messages": [{"role": "system", "content": system_prompt}, {"role": "user", "content": user_prompt}]
+    }
+    try:
+        resp = requests.post(url, headers=headers, json=payload, timeout=15)
+        content = resp.json()["choices"][0]["message"]["content"].strip()
+        if content.startswith("```json"): content = content[7:-3]
+        elif content.startswith("```"): content = content[3:-3]
+        pts = json.loads(content)
+        if len(pts) != 3: pts = (pts + ["", "", ""])[:3]
+        return pts
+    except:
+        return ["Extracted Point 1", "Extracted Point 2", "Extracted Point 3"]
+
+def draw_glassmorphic_rect(draw, xy, radius, fill_color, stroke_color):
+    """Draws a rounded rectangle with a border to simulate glassmorphism."""
+    draw.rounded_rectangle(xy, radius=radius, fill=fill_color)
+    draw.rounded_rectangle(xy, radius=radius, outline=stroke_color, width=2)
+
+
+def generate_dynamic_image_prompt(topic_title: str, palette: str) -> str:
+    """Generates a highly specific, cinematic image prompt for Pollinations AI."""
+    api_key = os.environ.get("DEEPSEEK_API_KEY")
+    if not api_key:
+        return f"A highly professional, cinematic, hyper-realistic photography representing: {topic_title}. NO TEXT. {palette} color grading."
+    
+    url = "https://api.deepseek.com/chat/completions"
+    headers = {"Content-Type": "application/json", "Authorization": f"Bearer {api_key}"}
+    system_prompt = (
+        "You are an expert AI image prompt engineer. Write a highly descriptive, cinematic, "
+        "hyper-realistic midjourney-style prompt for a LinkedIn post background image. "
+        "It MUST NOT contain any text, words, or letters. "
+        f"It must strictly use the color palette: {palette}. "
+        "Keep it under 400 characters. DO NOT wrap in quotes."
+    )
+    payload = {
+        "model": "deepseek-chat", "max_tokens": 100, "temperature": 0.7,
+        "messages": [{"role": "system", "content": system_prompt}, {"role": "user", "content": f"Topic: {topic_title}"}]
+    }
+    try:
+        resp = requests.post(url, headers=headers, json=payload, timeout=15)
+        return resp.json()["choices"][0]["message"]["content"].strip()
+    except:
+        return f"A highly professional, cinematic, hyper-realistic photography representing: {topic_title}. NO TEXT. {palette} color grading."
+
+def wrap_text_pixel_width(text: str, font, max_width: int) -> list[str]:
+    words = text.split()
+    if not words: return []
+    dummy_img = Image.new('RGB', (1, 1))
+    draw = ImageDraw.Draw(dummy_img)
+    lines = []
+    current_line = []
+    for word in words:
+        test_line = " ".join(current_line + [word])
+        w = draw.textlength(test_line, font=font)
+        if w <= max_width:
+            current_line.append(word)
+        else:
+            if not current_line:
+                lines.append(word)
+                current_line = []
+            else:
+                lines.append(" ".join(current_line))
+                current_line = [word]
+    if current_line:
+        lines.append(" ".join(current_line))
+    return lines
+
+def generate_unsplash_quote(draft_id: int, gist_text: str, topic_title: str, palette: str, output_dir: str = "generated_images") -> str:
+    """Uses Pollinations with a dynamic prompt to fetch a photo, then overlays the quote."""
+    os.makedirs(output_dir, exist_ok=True)
+    prompt = generate_dynamic_image_prompt(topic_title, palette)
+    url = f'https://image.pollinations.ai/prompt/{urllib.parse.quote(prompt)}?width=1200&height=1200&nologo=true&model=flux&seed={random.randint(1,1000000)}'
+    
+    try:
+        r = requests.get(url, timeout=30)
+        bg = Image.open(io.BytesIO(r.content)).convert("RGBA")
+        bg = bg.resize((1200, 1200), Image.Resampling.LANCZOS)
+    except:
+        return generate_local_card(draft_id, gist_text, topic_title, "", output_dir=output_dir)
+    
+    W, H = bg.size
+    overlay = Image.new("RGBA", (W, H), (10, 15, 26, 170))
+    bg = Image.alpha_composite(bg, overlay)
+    
+    draw = ImageDraw.Draw(bg)
+    fonts, _ = get_fonts()
+    font_large = fonts["title"]
+    
+    # Wrap text cleanly using exact pixel widths
+    lines = wrap_text_pixel_width(gist_text, font_large, W - 160)
+    
+    y_text = H // 2 - (len(lines) * 60)
+    for line in lines:
+        bbox = draw.textbbox((0, 0), line, font=font_large)
+        w = bbox[2] - bbox[0]
+        draw.text(((W - w) / 2, y_text), line, font=font_large, fill="#FFFFFF")
+        y_text += 110
+        
+    out_path = os.path.join(output_dir, f"draft_{draft_id}.png")
+    bg.convert("RGB").save(out_path)
+    print(f"[Success] Photo Quote saved to {out_path}")
+    return out_path
+
+def generate_infographic_slide(draft_id: int, topic_title: str, post_text: str, palette: str, output_dir: str = "generated_images") -> str:
+    """Uses Pollinations to generate a blank gradient, then draws 3 points on it."""
+    os.makedirs(output_dir, exist_ok=True)
+    prompt = f"A completely blank, empty, dark gradient background using the color palette: {palette}. Absolutely no text, no shapes, just a highly professional minimalist empty gradient."
+    url = f'https://image.pollinations.ai/prompt/{urllib.parse.quote(prompt)}?width=1200&height=1200&nologo=true&model=flux&seed={random.randint(1,1000000)}'
+    
+    try:
+        r = requests.get(url, timeout=30)
+        bg = Image.open(io.BytesIO(r.content)).convert("RGBA")
+        bg = bg.resize((1200, 1200), Image.Resampling.LANCZOS)
+    except:
+        return generate_local_card(draft_id, post_text, topic_title, "", output_dir=output_dir)
+        
+    points = extract_3_points(topic_title, post_text)
+    W, H = bg.size
+    draw = ImageDraw.Draw(bg)
+    fonts, _ = get_fonts()
+    font_large = fonts["title"]
+    font_small = fonts["body"]
+    
+    title_box = draw.textbbox((0,0), topic_title.upper(), font=font_large)
+    draw.text(((W - (title_box[2]-title_box[0]))/2, 100), topic_title.upper(), font=font_large, fill="#FFFFFF")
+    
+    y_start = 350
+    box_height = 200
+    for i, pt in enumerate(points):
+        draw_glassmorphic_rect(draw, [100, y_start, W-100, y_start+box_height], 20, (255, 255, 255, 20), (255, 255, 255, 60))
+        draw.text((150, y_start + 60), f"0{i+1}", font=font_large, fill="#2DD4BF")
+        
+        lines = wrap_text_pixel_width(pt, font_small, W - 450)
+        ty = y_start + 60
+        for line in lines:
+            draw.text((300, ty), line, font=font_small, fill="#FFFFFF")
+            ty += 50
+        y_start += box_height + 50
+        
+    out_path = os.path.join(output_dir, f"draft_{draft_id}.png")
+    bg.convert("RGB").save(out_path)
+    print(f"[Success] Infographic saved to {out_path}")
+    return out_path
+
+def generate_hybrid_ai_slide(draft_id: int, gist_text: str, topic_title: str, palette: str, output_dir: str = "generated_images") -> str:
+    """Uses Pollinations to generate a conceptual image, then overlays glassmorphic text."""
+    os.makedirs(output_dir, exist_ok=True)
+    prompt = generate_dynamic_image_prompt(topic_title, palette)
+    url = f'https://image.pollinations.ai/prompt/{urllib.parse.quote(prompt)}?width=1200&height=1200&nologo=true&model=flux&seed={random.randint(1,1000000)}'
+    
+    try:
+        r = requests.get(url, timeout=30)
+        bg = Image.open(io.BytesIO(r.content)).convert("RGBA")
+        bg = bg.resize((1200, 1200), Image.Resampling.LANCZOS)
+    except:
+        return generate_local_card(draft_id, gist_text, topic_title, "", output_dir=output_dir)
+        
+    W, H = bg.size
+    overlay = Image.new("RGBA", (W, H), (0, 0, 0, 100))
+    bg = Image.alpha_composite(bg, overlay)
+    draw = ImageDraw.Draw(bg)
+    
+    fonts, _ = get_fonts()
+    font_large = fonts["title"]
+    
+    # Wrap text robustly for exactly 1000px inside the glassmorphic box (which is 1040px wide)
+    lines = wrap_text_pixel_width(gist_text, font_large, 1000)
+    
+    box_h = len(lines) * 100 + 100
+    y_start = H - box_h - 100
+    
+    draw_glassmorphic_rect(draw, [80, y_start, W-80, y_start + box_h], 30, (10, 15, 26, 200), (255, 255, 255, 40))
+    
+    ty = y_start + 50
+    for line in lines:
+        bbox = draw.textbbox((0,0), line, font=font_large)
+        w = bbox[2] - bbox[0]
+        draw.text(((W - w) / 2, ty), line, font=font_large, fill="#FFFFFF")
+        ty += 100
+        
+    out_path = os.path.join(output_dir, f"draft_{draft_id}.png")
+    bg.convert("RGB").save(out_path)
+    print(f"[Success] Hybrid AI Slide saved to {out_path}")
+    return out_path
+
+def generate_gist_poster(draft_id: int, gist_text: str, topic_title: str, post_text: str = "", output_dir: str = "generated_images") -> str:
+    """Master Router: Chooses and runs the best visual engine based on post content."""
+    try:
+        print(f"Routing visual strategy for: {topic_title}")
+        strategy = determine_visual_strategy(topic_title, post_text)
+        fmt = strategy.get("format", "hybrid_ai_slide")
+        palette = strategy.get("color_palette", "Deep Midnight Blue")
+        print(f"Selected Engine: {fmt} | Palette: {palette}")
+        
+        if fmt == "unsplash_quote":
+            return generate_unsplash_quote(draft_id, gist_text, topic_title, palette, output_dir)
+        elif fmt == "infographic_slide":
+            return generate_infographic_slide(draft_id, topic_title, post_text, palette, output_dir)
+        else:
+            return generate_hybrid_ai_slide(draft_id, gist_text, topic_title, palette, output_dir)
+            
+    except Exception as e:
+        print(f"[Error] Failed to generate poster: {e}")
+        return f"ERROR: {e}"
 
 # ==============================================================================
 # TESTS & CLI

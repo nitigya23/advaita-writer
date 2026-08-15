@@ -1,104 +1,58 @@
-# Advaita Content Pipeline
+# LinkedIn Post Generator
 
-![Python](https://img.shields.io/badge/python-3.10+-blue.svg)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=Streamlit&logoColor=white)
-![DeepSeek API](https://img.shields.io/badge/DeepSeek-API-blueviolet)
+An AI-powered content pipeline that automatically discovers trending topics, scores them for relevance, generates branded LinkedIn posts, and creates matching visual assets (infographics, quote cards, and hybrid AI slides). 
 
-An AI-powered automated pipeline for generating, reviewing, and publishing high-quality LinkedIn content with branded visual assets. 
+## Features
+- **Trending Topic Discovery**: Pulls news from external RSS feeds.
+- **Relevance Scoring**: Evaluates each topic based on AI relevance, business fit, viral potential, and target audience fit using DeepSeek AI.
+- **Automated Drafting**: Generates LinkedIn post drafts utilizing a predefined 6-part brand structure (Hook -> Insight -> Why it matters -> How to use it -> Advaita perspective -> CTA).
+- **Brand Alignment**: Automatically checks drafts against brand guidelines.
+- **Visual Asset Generation**: Generates 3 styles of professional visual assets automatically (Pollinations AI + Image Manipulation via Pillow).
+- **Streamlit Dashboard**: A user-friendly web interface to review pending drafts, edit text, regenerate images, approve content, and mark posts as published.
 
-This project uses a multi-agent system to discover topics, align them with brand strategies, draft posts, review them against quality standards, and generate custom accompanying graphics.
+## Prerequisites
+- **Python 3.10+**
+- **PostgreSQL** Database 
+- DeepSeek API Key
 
----
+## Setup Instructions
 
-## Architecture Flow
+1. **Clone the Repository**
+   Download or clone the codebase to your local machine.
 
-The pipeline operates autonomously through specialized AI agents before hitting the human-in-the-loop review dashboard.
+2. **Install Dependencies**
+   Open a terminal in the project directory and run:
+   ```bash
+   pip install -r requirements.txt
+   ```
 
-```mermaid
-graph TD
-    A[Discovery Agent] -->|Raw Topics| B[Relevance Agent]
-    B -->|Filtered Topics| C[Content Strategy Agent]
-    C -->|Angles & Pillars| D[Writer Agent]
-    D -->|Drafts| E[Brand Alignment Agent]
-    E -->|Critiques| D
-    E -->|Final Drafts| F[Ranking & Approval Agent]
-    F -->|Scored Drafts| G[(SQLite Database)]
-    G --> H[Streamlit Dashboard]
-    H -->|Human Edits / AI Regen| G
-    H -->|Approve| I[diagram_generator.py]
-    I --> J[Final Post + Graphic]
-```
+3. **Configure Environment Variables**
+   Create a `.env` file in the root directory (you can use `.env.example` as a template if one exists) and add your keys:
+   ```env
+   DEEPSEEK_API_KEY=your_deepseek_api_key_here
+   DATABASE_URL=postgres://user:password@localhost:5432/advaita_db
+   ```
+   *(Note: Ensure your PostgreSQL database is running and the URL is correct.)*
 
----
+4. **Initialize the Database**
+   You can run the schema setup to build the database tables:
+   ```bash
+   psql -U your_username -d advaita_db -f schema.sql
+   ```
 
-## Setup & Installation
+## Running the Dashboard
 
-Follow these steps precisely to configure the project for the first time.
-
-### 1. Prerequisites
-Ensure you have **Python 3.10+** installed on your system.
-
-### 2. Install Dependencies
-Install all required libraries for the AI pipeline and the web UI.
-```bash
-pip install streamlit requests pillow python-dotenv
-```
-
-### 3. Environment Variables
-Create a file named `.env` in the root directory and add your API keys:
-```env
-DEEPSEEK_API_KEY=your_deepseek_api_key_here
-UNSPLASH_ACCESS_KEY=your_unsplash_access_key_here
-```
-> **Note:** DeepSeek is the core LLM driving the agents. Unsplash is a fallback API used only if local image generation requires a photo background.
-
-### 4. Initialize Local Assets
-Before running image generation, download the required open-source fonts and icons:
-```bash
-python download_fonts.py
-python download_icons.py
-```
-
----
-
-## Running the Project
-
-The workflow is broken down into two main operations: **Generation** (AI Backend) and **Review** (Human Frontend).
-
-### Step 1: Run the AI Pipeline
-This command wakes up all the agents. They will research topics, write drafts, review each other's work, and save the final approved drafts to the local database as `pending`.
-```bash
-python orchestrator.py
-```
-
-### Step 2: Open the Review Dashboard
-Launch the Streamlit dashboard to manually review the drafts generated in Step 1.
+To launch the web interface where you can review, edit, and approve posts:
 ```bash
 python -m streamlit run dashboard.py
 ```
-**Dashboard Features:**
-- **Approve/Reject:** Grade the AI's output.
-- **Manual Edits:** Tweak the post text directly in the browser.
-- **AI Co-pilot:** Ask the AI to regenerate the post with a specific angle (e.g., *"Make it more conversational"*).
-- **Structure Preview:** See the post automatically broken down into its logical sections (Hook, Insight, CTA, etc.).
+This will open the dashboard in your default web browser (usually at `http://localhost:8501`).
 
-### Step 3: Generate Branded Graphics
-The diagram generator takes an approved post and turns it into a branded PNG graphic.
-```bash
-python diagram_generator.py --run-tests
-```
-*(Graphics are saved directly to the `/generated_images` folder).*
-
----
-
-## Project Structure
-
-| Component | Files | Description |
-| :--- | :--- | :--- |
-| **Orchestrator** | `orchestrator.py` | The main entry point that triggers the entire agent pipeline. |
-| **User Interface** | `dashboard.py` | The Streamlit web interface for human review. |
-| **Visual Engine** | `diagram_generator.py` | Renders the text into images (branded cards & quote cards). |
-| **Database** | `db_utils.py`, `schema.sql` | Manages the `content.db` SQLite database holding all drafts. |
-| **AI Agents** | `*_agent.py` | Individual agents handling specific tasks (Discovery, Writing, etc.). |
-| **Assets** | `icons/`, `fonts/` | Local assets used by the visual engine (downloaded via scripts). |
-| **Output** | `generated_images/` | The final rendered PNG graphics ready for LinkedIn. |
+## Background Agents
+The system consists of autonomous agents that should be run on a schedule (e.g., via cron) to populate the database with fresh content:
+- `python discovery_agent.py` - Fetches new topics
+- `python relevance_agent.py` - Scores topics
+- `python content_strategy_agent.py` - Assigns an angle to top-scoring topics
+- `python writer_agent.py` - Drafts the actual post
+- `python brand_alignment_agent.py` - Checks the draft against brand guidelines
+- `python ranking_approval_agent.py` - Final check before sending to the dashboard
