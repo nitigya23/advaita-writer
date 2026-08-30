@@ -297,7 +297,48 @@ def render_template_F(draw, W, H, y, detail_text: str):
         p_y = -math.pow((p_x + 200) / 300, 2) * 45 + 25
         draw.ellipse([cx + p_x - 6, cy + p_y - 6, cx + p_x + 6, cy + p_y + 6], fill=(93, 202, 165), outline=(10, 42, 40), width=2)
         
-    return 65
+def render_template_W(draw, W, H, y, detail_text: str):
+    """TEMPLATE W: Clean Light Minimalist Executive Container Window"""
+    font_mono = get_font_by_path("C:/Windows/Fonts/consola.ttf", 21)
+    
+    box_w = 660
+    header_h = 36
+    content_h = 80
+    box_h = header_h + content_h
+    bx = (W - box_w) // 2
+    
+    # Outer Card Container (#FFFFFF fill, #E2E8F0 stroke)
+    draw.rounded_rectangle([bx, y, bx + box_w, y + box_h], radius=14, fill=(255, 255, 255), outline=(226, 232, 240), width=2)
+    
+    # Header bar (#F8FAFC)
+    draw.rounded_rectangle([bx, y, bx + box_w, y + header_h + 4], radius=14, fill=(248, 250, 252))
+    draw.rectangle([bx, y + header_h - 4, bx + box_w, y + header_h + 4], fill=(248, 250, 252))
+    draw.line([bx, y + header_h, bx + box_w, y + header_h], fill=(226, 232, 240), width=1)
+    
+    # Window traffic light controls (🔴 🟡 🟢)
+    draw.ellipse([bx + 16, y + 12, bx + 26, y + 22], fill=(239, 68, 68))
+    draw.ellipse([bx + 34, y + 12, bx + 44, y + 22], fill=(245, 158, 11))
+    draw.ellipse([bx + 52, y + 12, bx + 62, y + 22], fill=(16, 185, 129))
+    
+    line1 = "- custom_api_wrappers()"
+    line2 = "+ mcp_protocol_engine()"
+    if detail_text and "/" in detail_text:
+        parts = detail_text.split("/")
+        line1 = parts[0].strip()
+        line2 = parts[1].strip()
+
+    row_y1 = y + header_h + 6
+    row_y2 = row_y1 + 36
+
+    # Line 1: Soft red-tinted row (#FEF2F2 bg, #DC2626 text)
+    draw.rectangle([bx + 2, row_y1, bx + box_w - 2, row_y1 + 32], fill=(254, 242, 242))
+    draw.text((bx + 20, row_y1 + 5), line1[:42], font=font_mono, fill=(220, 38, 38))
+    
+    # Line 2: Soft green-tinted row (#F0FDF4 bg, #16A34A text)
+    draw.rectangle([bx + 2, row_y2, bx + box_w - 2, row_y2 + 32], fill=(240, 253, 244))
+    draw.text((bx + 20, row_y2 + 5), line2[:42], font=font_mono, fill=(22, 163, 74))
+    
+    return box_h + 20
 
 
 def generate_hero_statement_graphic(
@@ -345,10 +386,11 @@ def generate_hero_statement_graphic(
         "F": {"bg": (10, 42, 40), "sub_color": (169, 207, 198), "render": render_template_F, "name": "Deep teal growth curve"},
         "R": {"bg": (92, 20, 32), "sub_color": (242, 196, 206), "render": render_template_E, "name": "Reddish Crimson diff view"},
         "P": {"bg": (42, 16, 56), "sub_color": (220, 195, 235), "render": render_template_E, "name": "Deep Plum diff view"},
-        "K": {"bg": (24, 28, 36), "sub_color": (195, 205, 225), "render": render_template_E, "name": "Royal Charcoal diff view"}
+        "K": {"bg": (24, 28, 36), "sub_color": (195, 205, 225), "render": render_template_E, "name": "Royal Charcoal diff view"},
+        "W": {"bg": (248, 250, 252), "heading_color": (15, 23, 42), "sub_color": (71, 85, 105), "render": render_template_W, "name": "Clean Light Minimalist Executive Container"}
     }
 
-    config = template_config.get(template_choice, template_config["A"])
+    config = template_config.get(template_choice, template_config["W"])
 
     # 3. Canvas Creation
     bg = Image.new("RGBA", (W, H), config["bg"] + (255,))
@@ -372,11 +414,14 @@ def generate_hero_statement_graphic(
     total_content_h = total_head_h + divider_gap + 70 + total_sub_h
     start_y = (H - total_content_h) // 2
 
-    # 6. Render Bold White Heading (Sentence Case, Max 2 lines)
+    heading_fill = config.get("heading_color", (255, 255, 255))
+    sub_fill = config.get("sub_color", (201, 211, 224))
+
+    # 6. Render Bold Heading (Sentence Case, Max 2 lines)
     curr_y = start_y
     for line in heading_lines:
         w = draw.textlength(line, font=font_heading)
-        draw.text(((W - w) / 2, curr_y), line, font=font_heading, fill=(255, 255, 255))
+        draw.text(((W - w) / 2, curr_y), line, font=font_heading, fill=heading_fill)
         curr_y += line_h_head
 
     # 7. Render Template-Specific Technical Divider Element
@@ -387,7 +432,7 @@ def generate_hero_statement_graphic(
     curr_y = div_y + rendered_div_h + 30
     for line in subtext_lines:
         w = draw.textlength(line, font=font_subtext)
-        draw.text(((W - w) / 2, curr_y), line, font=font_subtext, fill=config["sub_color"])
+        draw.text(((W - w) / 2, curr_y), line, font=font_subtext, fill=sub_fill)
         curr_y += line_h_sub
 
     # 9. Save Final Output
