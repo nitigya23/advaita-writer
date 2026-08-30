@@ -123,11 +123,26 @@ def wrap_text_pixel_width(text: str, font, max_width: int) -> list[str]:
 
 def get_font_by_path(path: str, size: int):
     if os.path.exists(path):
-        return ImageFont.truetype(path, size)
-    # Fallbacks
-    for f in ["C:/Windows/Fonts/segoeui.ttf", "C:/Windows/Fonts/arial.ttf", "C:/Windows/Fonts/consola.ttf"]:
+        try:
+            return ImageFont.truetype(path, size)
+        except Exception:
+            pass
+    # Linux & Windows Font Fallback Paths
+    fallbacks = [
+        "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
+        "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+        "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf",
+        "/usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf",
+        "C:/Windows/Fonts/segoeui.ttf",
+        "C:/Windows/Fonts/arial.ttf",
+        "C:/Windows/Fonts/consola.ttf"
+    ]
+    for f in fallbacks:
         if os.path.exists(f):
-            return ImageFont.truetype(f, size)
+            try:
+                return ImageFont.truetype(f, size)
+            except Exception:
+                continue
     return ImageFont.load_default()
 
 
