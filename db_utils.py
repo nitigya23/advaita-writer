@@ -37,15 +37,10 @@ def get_connection():
     db_url = os.environ.get("DATABASE_URL")
     if not db_url:
         raise RuntimeError("DATABASE_URL environment variable is not set.")
-        
     try:
-        conn = psycopg2.connect(db_url)
-        return conn
-    except psycopg2.OperationalError as e:
-        raise RuntimeError(f"Failed to connect to PostgreSQL: {e}")
+        return psycopg2.connect(db_url)
     except Exception as e:
-        print(f"\nERROR: An unexpected error occurred while connecting to the database: {e}", file=sys.stderr)
-        sys.exit(1)
+        raise RuntimeError(f"Database connection failed: {e}")
 
 
 def get_brand_memory() -> Dict[str, str]:
