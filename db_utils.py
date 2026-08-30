@@ -31,23 +31,18 @@ load_dotenv(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".env"))
 
 def get_connection():
     """
-    Returns a psycopg2 connection using DATABASE_URL from .env.
-    Handles connection errors gracefully.
+    Returns a psycopg2 connection using DATABASE_URL from .env or environment variables.
+    Raises RuntimeError on connection failure to allow graceful cron fallback.
     """
     db_url = os.environ.get("DATABASE_URL")
     if not db_url:
-        print("ERROR: DATABASE_URL environment variable is not set.", file=sys.stderr)
-        print("Please add it to your .env file.", file=sys.stderr)
-        sys.exit(1)
+        raise RuntimeError("DATABASE_URL environment variable is not set.")
         
     try:
         conn = psycopg2.connect(db_url)
         return conn
     except psycopg2.OperationalError as e:
-        print(f"\nERROR: Failed to connect to the database.", file=sys.stderr)
-        print(f"Details: {e}", file=sys.stderr)
-        print("Check if the database is running and credentials are correct.", file=sys.stderr)
-        sys.exit(1)
+        raise RuntimeError(f"Failed to connect to PostgreSQL: {e}")
     except Exception as e:
         print(f"\nERROR: An unexpected error occurred while connecting to the database: {e}", file=sys.stderr)
         sys.exit(1)
