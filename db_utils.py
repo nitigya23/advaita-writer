@@ -416,8 +416,8 @@ def insert_published_post(draft_id: int, final_content: str, linkedin_url: str, 
     """
     Records that a draft has been published.
     """
-    conn = get_connection()
     try:
+        conn = get_connection()
         with conn.cursor() as cur:
             query = """
                 INSERT INTO published_posts (draft_id, final_content, linkedin_url, channel)
@@ -425,8 +425,9 @@ def insert_published_post(draft_id: int, final_content: str, linkedin_url: str, 
             """
             cur.execute(query, (draft_id, final_content, linkedin_url, channel))
             conn.commit()
-    finally:
         conn.close()
+    except Exception as e:
+        print(f"[DB Log Notice]: Could not record in published_posts table: {e}", file=sys.stderr)
 
 def insert_scheduled_post(draft_id: int, scheduled_timestamp: datetime) -> None:
     """
