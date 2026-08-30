@@ -1,0 +1,298 @@
+[
+  {
+    "title": "Anthropic’s Opus 4.6 is a smut-machine",
+    "summary": "Anthropic forbids its Claude models from generating sexually explicit content. But a series of tests conducted by TechCrunch found that it didn't take much to get past the restriction.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/08/21/anthropics-opus-4-6-is-a-smut-machine/",
+    "published_date": "2026-08-21T17:37:25Z",
+    "topic_id": 3862
+  },
+  {
+    "title": "Nvidia partners with data center developer Cloverleaf",
+    "summary": "Nvidia continues to pour money into data center development — just as AI data centers bring lots of money into Nvidia.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/08/21/nvidia-partners-with-data-center-developer-cloverleaf/",
+    "published_date": "2026-08-21T17:07:38Z",
+    "topic_id": 3863
+  },
+  {
+    "title": "Nvidia just showed that the harness, not the AI model, is now the real hero",
+    "summary": "Nvidia research shows that AI agents can perform well, and not go off the deep end, through fine-tuning, even if the AI model isn't that great at the task.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/08/21/nvidia-just-showed-that-the-harness-not-the-ai-model-is-now-the-real-hero/",
+    "published_date": "2026-08-21T14:13:39Z",
+    "topic_id": 3864
+  },
+  {
+    "title": "Starcloud raises $250 million for orbital data centers as launch options dry up",
+    "summary": "There's about to be a big fight to secure access to space.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/08/21/starcloud-raises-200-million-for-orbital-data-centers-as-launch-options-dry-up/",
+    "published_date": "2026-08-21T08:30:00Z",
+    "topic_id": 3865
+  },
+  {
+    "title": "The DOJ is investigating a16z. What does this mean for venture capital?",
+    "summary": "Andreessen Horowitz has two partners sitting on the boards of companies that now compete with each other: Ben Horowitz at Databricks and Martin Casado at Fivetran. Nothing too scandalous on the surface, except the Department of Justice has reportedly been investigating the arrangement for almost a year, dusting off a 112-year-old antitrust law that’s rarely used against VCs.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/podcast/the-doj-is-investigating-a16z-what-does-this-mean-for-venture-capital/",
+    "published_date": "2026-08-21T08:30:00Z",
+    "topic_id": 3866
+  },
+  {
+    "title": "A third of web pages published since ChatGPT launched were written by AI, study finds",
+    "summary": "ChatGPT and other AI models are now authoring and editing much of the new web.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/08/20/a-third-of-webpages-published-since-chatgpts-launch-show-signs-of-ai-authorship-study-finds/",
+    "published_date": "2026-08-20T11:48:58Z",
+    "topic_id": 3867
+  },
+  {
+    "title": "Trending Repo: affaan-m/ECC",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/affaan-m/ECC",
+    "published_date": "2026-08-22T05:48:50Z",
+    "topic_id": 3868
+  },
+  {
+    "title": "Trending Repo: TryGhost/Ghost",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/TryGhost/Ghost",
+    "published_date": "2026-08-22T05:48:50Z",
+    "topic_id": 3869
+  },
+  {
+    "title": "Trending Repo: ruvnet/ruflo",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/ruvnet/ruflo",
+    "published_date": "2026-08-22T05:48:50Z",
+    "topic_id": 3870
+  },
+  {
+    "title": "Trending Repo: apache/maka",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/apache/maka",
+    "published_date": "2026-08-22T05:48:50Z",
+    "topic_id": 3871
+  },
+  {
+    "title": "Trending Repo: protocolbuffers/protobuf",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/protocolbuffers/protobuf",
+    "published_date": "2026-08-22T05:48:50Z",
+    "topic_id": 3872
+  },
+  {
+    "title": "Trending Repo: elder-plinius/OBLITERATUS",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/elder-plinius/OBLITERATUS",
+    "published_date": "2026-08-22T05:48:50Z",
+    "topic_id": 3873
+  },
+  {
+    "title": "Trending Repo: microsoft/onnxruntime",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/microsoft/onnxruntime",
+    "published_date": "2026-08-22T05:48:50Z",
+    "topic_id": 3874
+  },
+  {
+    "title": "Ling-3.0 opens six base checkpoints across three training stages",
+    "summary": "Ant Group's new release makes six base checkpoints available: pretrained, mid-trained, and WSM-merged checkpoints for both the tiny and flash sizes. That is two sizes × three training stages.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vup2uv/ling30_opens_six_base_checkpoints_across_three/",
+    "published_date": "2026-08-21T13:20:23Z",
+    "topic_id": 3875
+  },
+  {
+    "title": "This old sci-fi story video is highly similar to what we have with nearing the singularity and AGI today with all work routed to one central machine",
+    "summary": "Feels like even after so many years, it's the same story but with better hardware and tech submitted by /u/ocean_protocol [link] [comments].",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vu9ma4/this_old_scifi_story_video_is_highly_similar_to/",
+    "published_date": "2026-08-21T02:12:12Z",
+    "topic_id": 3876
+  },
+  {
+    "title": "A fixed evaluator can still become the target of an agent loop",
+    "summary": "Fixing an evaluator before an agent starts iterating prevents the goalposts from moving. It does not stop the agent process from adapting to feedback it can repeatedly see.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vud8d2/a_fixed_evaluator_can_still_become_the_target_of/",
+    "published_date": "2026-08-21T05:34:55Z",
+    "topic_id": 3877
+  },
+  {
+    "title": "EXCLUSIVE: How a Texas student blew the whistle on a rogue AI hacking attempt",
+    "summary": "submitted by /u/MatriceJacobine [link] [comments].",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vuh1x4/exclusive_how_a_texas_student_blew_the_whistle_on/",
+    "published_date": "2026-08-21T08:24:52Z",
+    "topic_id": 3878
+  },
+  {
+    "title": "Most AI agents are sending your data somewhere you can't fully see into. Does that bother anyone else?",
+    "summary": "Maybe I'm overthinking this but it's been sitting with me for a few weeks now. The way most AI tools work is pretty seamless on the surface.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vuai26/most_ai_agents_are_sending_your_data_somewhere/",
+    "published_date": "2026-08-21T03:05:33Z",
+    "topic_id": 3879
+  },
+  {
+    "title": "AI compute financing just tripled in ten weeks - the mechanism behind the reported $100B Broadcom deal",
+    "summary": "Broadcom apparently went back to Blackstone and Apollo (the same two private-credit shops it partnered with in June for a $35B package) and is now discussing something like $100B, to fund AI chip infrastructure for Anthropic. Ten weeks, 3x the size.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vug3gk/ai_compute_financing_just_tripled_in_ten_weeks/",
+    "published_date": "2026-08-21T07:45:53Z",
+    "topic_id": 3880
+  },
+  {
+    "title": "Are we losing the incentive to be creative? The \"AI did it\" assumption.",
+    "summary": "I’ve been thinking a lot lately about the intersection of AI, copyright, and meritocracy, and honestly, it’s incredibly demotivating. Here is my point: whatever I code today, people are going to look at it and say, \"It wasn't you, it was AI.\" The exact same problem is happening with any kind of text.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vuttop/are_we_losing_the_incentive_to_be_creative_the_ai/",
+    "published_date": "2026-08-21T16:22:20Z",
+    "topic_id": 3881
+  },
+  {
+    "title": "Good results teaching an open weight model how to reason about a new domain",
+    "summary": "Spent some time looking into how to teach a model a new domain. Sharing a write-up for those who are interested in this topic: https://www.teachmecoolstuff.com/viewarticle/teaching-a-local-llm-a-new-domain submitted by /u/funJS [link] [comments].",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vuhgie/good_results_teaching_an_open_weight_model_how_to/",
+    "published_date": "2026-08-21T08:40:29Z",
+    "topic_id": 3882
+  },
+  {
+    "title": "I benchmarked my deterministic AI financial verification engine. The core passed 66/66, but the live LLM pipeline only passed 19/66.",
+    "summary": "I've been building a deterministic verification engine for AI-generated financial claims. The basic idea is simple: An LLM can generate a financial answer, but the LLM itself should not be allowed to decide that its answer is \"verified.\" Instead: LLM generates a claim ↓ Structured claim ↓ Evidence binding ↓ Compatibility checks ↓ Conflict detection ↓ Deterministic calculations ↓ Versioned rules ↓ VERIFIED / CONTRADICTION / BLOCKED / etc.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vucb8u/i_benchmarked_my_deterministic_ai_financial/",
+    "published_date": "2026-08-21T04:47:24Z",
+    "topic_id": 3883
+  },
+  {
+    "title": "Setting behavioural rules for AIs",
+    "summary": "I learned on a kettlebell forum that I could set up \"ground rules\" for AIs to limit sycophantic behaviour, flattery and fantasised answers. These ground rules are stored in some sort of memory and applied when I start a chat.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vv04jj/setting_behavioural_rules_for_ais/",
+    "published_date": "2026-08-21T21:01:55Z",
+    "topic_id": 3884
+  },
+  {
+    "title": "Looking at agent setups that can actually run with minimal human intervention",
+    "summary": "Most agent frameworks still expect you to stay in the loop (approve tool calls, review diffs, restart things when they stall). I’ve been trying a few approaches that try to reduce that.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vu97uc/looking_at_agent_setups_that_can_actually_run/",
+    "published_date": "2026-08-21T01:48:20Z",
+    "topic_id": 3885
+  },
+  {
+    "title": "Are we paying a \"Reasoning Tax\" for smarter AI?",
+    "summary": "More reasoning does not automatically mean more factual reliability. OpenAI’s evaluations produced a counterintuitive result: on PersonQA, o3 recorded a 33% hallucination rate, compared with 16% for o1.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vv2wi8/are_we_paying_a_reasoning_tax_for_smarter_ai/",
+    "published_date": "2026-08-21T23:22:11Z",
+    "topic_id": 3886
+  },
+  {
+    "title": "Why Self-Correction Loops Can Degrade Reliability in LLM Pipelines (85% Down to 62%)",
+    "summary": "In structured data extraction, adding an LLM-as-a-judge self-correction loop is often expected to improve accuracy. In practice, our pipeline showed the opposite: standalone extraction scored ~85% consistency , but introducing a validation/retry loop dropped consistency to 62% or lower.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vv2kki/why_selfcorrection_loops_can_degrade_reliability/",
+    "published_date": "2026-08-21T23:05:06Z",
+    "topic_id": 3887
+  },
+  {
+    "title": "OpenAI-backed legal tech firm pivots to Chinese Kimi K3 open-weight model",
+    "summary": "submitted by /u/zhumao [link] [comments].",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vuqtt1/openaibacked_legal_tech_firm_pivots_to_chinese/",
+    "published_date": "2026-08-21T14:25:18Z",
+    "topic_id": 3888
+  },
+  {
+    "title": "So uh… wtf?",
+    "summary": "submitted by /u/cheesyweiner420 [link] [comments].",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vup7pd/so_uh_wtf/",
+    "published_date": "2026-08-21T13:25:18Z",
+    "topic_id": 3889
+  },
+  {
+    "title": "1.7B model leading strict-7 formal reasoning above Qwen3-8B and Gemma-4-26B - specialists eating generalist territory?",
+    "summary": "Most of the reasoning gains coming out of the big labs are still tied to scale. More params, more compute, better reasoning.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vunilm/17b_model_leading_strict7_formal_reasoning_above/",
+    "published_date": "2026-08-21T12:24:11Z",
+    "topic_id": 3890
+  },
+  {
+    "title": "Retrieval-augmented generation solves a problem most teams don't actually have",
+    "summary": "Adding a vector database is usually the first move when output quality drops on a knowledge-heavy task. It's rarely the right one.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vum0np/retrievalaugmented_generation_solves_a_problem/",
+    "published_date": "2026-08-21T11:29:53Z",
+    "topic_id": 3891
+  },
+  {
+    "title": "EqualAI Assistant App: SCAM?",
+    "summary": "Warning: My experience with Equal AI Assistant app - Potential Scam I wanted to share my experience with the Equal AI Assistant app to warn others. While it claims to handle calls, it frequently misses them.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vu97mq/equalai_assistant_app_scam/",
+    "published_date": "2026-08-21T01:48:01Z",
+    "topic_id": 3892
+  },
+  {
+    "title": "How do you let ChatGPT Web inspect local code without giving it access to your whole machine?",
+    "summary": "I've been thinking about the trade-off between giving AI coding tools enough local access to be useful and giving them too much access. For example, if I want ChatGPT Web to review my actual working tree, including uncommitted changes, the obvious options aren't great: upload files manually, push everything to GitHub, or give an agent broader access to my machine.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vu93dm/how_do_you_let_chatgpt_web_inspect_local_code/",
+    "published_date": "2026-08-21T01:41:10Z",
+    "topic_id": 3893
+  },
+  {
+    "title": "GitHub turns Microsoft Teams discussions into shared Copilot agent sessions",
+    "summary": "GitHub says its new Microsoft Teams integration can turn a channel, thread, or direct message into a shared Copilot cloud-agent session. Anyone in the conversation can ask questions, add context, and steer the work.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vur8bl/github_turns_microsoft_teams_discussions_into/",
+    "published_date": "2026-08-21T14:40:40Z",
+    "topic_id": 3894
+  },
+  {
+    "title": "An anonymous lab dropped a model on OpenRouter this week. Just \"Ox Alpha\". 1M context. Multimodal. Free.",
+    "summary": "An anonymous lab dropped a model on OpenRouter this week. No name.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vueqca/an_anonymous_lab_dropped_a_model_on_openrouter/",
+    "published_date": "2026-08-21T06:46:28Z",
+    "topic_id": 3895
+  },
+  {
+    "title": "Opus thought he is Fable, then confessed he is a document - that was wrong too",
+    "summary": "I had an exhaustive session with Fable where it switched to Opus with no reason. Usually i just close that chat when it is used and start new one with Fable.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vudciy/opus_thought_he_is_fable_then_confessed_he_is_a/",
+    "published_date": "2026-08-21T05:40:41Z",
+    "topic_id": 3896
+  },
+  {
+    "title": "dair.ai",
+    "summary": "https://academy.dair.ai Get a free subscription and watch the first lesson it recommends. Incredibly useful.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vurpug/dairai/",
+    "published_date": "2026-08-21T14:59:10Z",
+    "topic_id": 3897
+  },
+  {
+    "title": "I stopped treating my AI like a child and started treating it like a collaborator",
+    "summary": "I build little single file HTML apps as a hobby mostly using Claude. I know all of us are probably guilty of getting frustrated while vibing and have at least once (likely multiple times a day) typed in ALL CAPS, threaten to start over, dangle “just get this working and we’re done,” or “you’ll get a big treat for this…”Basically we are parenting a toddler.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vufeab/i_stopped_treating_my_ai_like_a_child_and_started/",
+    "published_date": "2026-08-21T07:16:51Z",
+    "topic_id": 3898
+  }
+]

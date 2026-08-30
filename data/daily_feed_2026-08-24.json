@@ -1,0 +1,306 @@
+[
+  {
+    "title": "Who’s behind the new ‘stealth model’ Ox Alpha?",
+    "summary": "A mysterious new AI model called Ox Alpha has driven certain corners of the internet into a frenzy of speculation.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/08/23/whos-behind-the-new-stealth-model-ox-alpha/",
+    "published_date": "2026-08-23T14:31:36Z",
+    "topic_id": 3899
+  },
+  {
+    "title": "Flock CEO calls for ‘compromise’ as surveillance company faces growing backlash",
+    "summary": "Flock Safety faces a growing public outcry over concerns that its surveillance technology could be misused.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/08/23/flock-ceo-calls-for-compromise-as-surveillance-company-faces-growing-backlash/",
+    "published_date": "2026-08-23T10:00:00Z",
+    "topic_id": 3900
+  },
+  {
+    "title": "Is it legal to train AI models on copyrighted books? It’s complicated",
+    "summary": "Most published authors have, without their knowledge or consent, contributed to the development of the same AI tools that threaten to undermine their livelihoods. That seems illegal, right?.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/08/23/is-it-legal-to-train-ai-models-on-copyrighted-books-its-complicated/",
+    "published_date": "2026-08-23T09:30:00Z",
+    "topic_id": 3901
+  },
+  {
+    "title": "Harvard’s $699 startup bootcamp offers AI avatars of its instructors",
+    "summary": "In the HBS Foundry program, AI avatars provide feedback during practice pitches and board meetings.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/08/22/harvards-699-startup-bootcamp-offers-ai-avatars-of-its-instructors/",
+    "published_date": "2026-08-22T16:16:56Z",
+    "topic_id": 3902
+  },
+  {
+    "title": "Inherent, founded by DeepMind alumni, says its AI ‘teammate’ just outperformed Anthropic and OpenAI at replicating research",
+    "summary": "Built by DeepMind alumni, British AI lab Inherent released Faraday, an AI agent whose ability to replicate scientific papers could be a stepping stone for innovation.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/08/22/inherent-founded-by-deepmind-alumni-says-its-ai-teammate-just-outperformed-anthropic-and-openai-at-replicating-research/",
+    "published_date": "2026-08-22T13:30:00Z",
+    "topic_id": 3903
+  },
+  {
+    "title": "OpenAI says California should strengthen its AI safety bill",
+    "summary": "OpenAI is calling for California to strengthen SB 53, an AI safety bill that the company previously opposed.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/08/22/openai-says-california-should-strengthen-its-ai-safety-bill/",
+    "published_date": "2026-08-22T11:00:34Z",
+    "topic_id": 3904
+  },
+  {
+    "title": "Frontier AI labs still won’t say how they’d contain a rogue model",
+    "summary": "A new study finds leading AI labs have few publicly documented plans for containing rogue models, raising questions about preparedness as AI systems increasingly demonstrate unexpected and potentially dangerous behavior.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/08/22/frontier-ai-labs-still-wont-say-how-theyd-contain-a-rogue-model/",
+    "published_date": "2026-08-22T10:30:00Z",
+    "topic_id": 3905
+  },
+  {
+    "title": "Trending Repo: openai/codex",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/openai/codex",
+    "published_date": "2026-08-24T03:17:03Z",
+    "topic_id": 3906
+  },
+  {
+    "title": "Trending Repo: freestylefly/awesome-gpt-image-2",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/freestylefly/awesome-gpt-image-2",
+    "published_date": "2026-08-24T03:17:03Z",
+    "topic_id": 3907
+  },
+  {
+    "title": "Trending Repo: basecamp/omarchy",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/basecamp/omarchy",
+    "published_date": "2026-08-24T03:17:03Z",
+    "topic_id": 3908
+  },
+  {
+    "title": "Trending Repo: block/buzz",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/block/buzz",
+    "published_date": "2026-08-24T03:17:03Z",
+    "topic_id": 3909
+  },
+  {
+    "title": "Trending Repo: Alishahryar1/free-claude-code",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/Alishahryar1/free-claude-code",
+    "published_date": "2026-08-24T03:17:03Z",
+    "topic_id": 3910
+  },
+  {
+    "title": "Trending Repo: tinyhumansai/openhuman",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/tinyhumansai/openhuman",
+    "published_date": "2026-08-24T03:17:03Z",
+    "topic_id": 3911
+  },
+  {
+    "title": "Trending Repo: VoltAgent/awesome-agent-skills",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/VoltAgent/awesome-agent-skills",
+    "published_date": "2026-08-24T03:17:03Z",
+    "topic_id": 3912
+  },
+  {
+    "title": "Trending Repo: virgiliojr94/book-to-skill",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/virgiliojr94/book-to-skill",
+    "published_date": "2026-08-24T03:17:03Z",
+    "topic_id": 3913
+  },
+  {
+    "title": "Trending Repo: dani-garcia/vaultwarden",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/dani-garcia/vaultwarden",
+    "published_date": "2026-08-24T03:17:03Z",
+    "topic_id": 3914
+  },
+  {
+    "title": "Trending Repo: anthropics/claude-plugins-community",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/anthropics/claude-plugins-community",
+    "published_date": "2026-08-24T03:17:03Z",
+    "topic_id": 3915
+  },
+  {
+    "title": "Trending Repo: ripienaar/free-for-dev",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/ripienaar/free-for-dev",
+    "published_date": "2026-08-24T03:17:03Z",
+    "topic_id": 3916
+  },
+  {
+    "title": "Trending Repo: Comfy-Org/ComfyUI",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/Comfy-Org/ComfyUI",
+    "published_date": "2026-08-24T03:17:03Z",
+    "topic_id": 3917
+  },
+  {
+    "title": "Trending Repo: NousResearch/hermes-agent",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/NousResearch/hermes-agent",
+    "published_date": "2026-08-24T03:17:03Z",
+    "topic_id": 3918
+  },
+  {
+    "title": "AI agents are now using 5x more tokens than humans..",
+    "summary": "submitted by /u/BrightLeopard7590 [link] [comments].",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vwkkoh/ai_agents_are_now_using_5x_more_tokens_than_humans/",
+    "published_date": "2026-08-23T16:40:28Z",
+    "topic_id": 3919
+  },
+  {
+    "title": "Found a scammer sketch artist on Discord.",
+    "summary": "A few days ago I was looking for a professional sketch artist for my project, so I found someone on Discord. I ask him how much is his rate and He said he’ll do the work for around $5 which was very cheap so i tell him to draw a horse in multiple angles as a demo sketch and he send me this.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vw28te/found_a_scammer_sketch_artist_on_discord/",
+    "published_date": "2026-08-23T03:37:21Z",
+    "topic_id": 3920
+  },
+  {
+    "title": "Napster's homepage is now entirely AI agents. It's a clean test case for how fast training data goes stale.",
+    "summary": "I checked napster.com today, out of curiosity. The page title is \"Napster | Visible AI Agents with Voice, Video and Memory\".",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vw85a0/napsters_homepage_is_now_entirely_ai_agents_its_a/",
+    "published_date": "2026-08-23T08:37:30Z",
+    "topic_id": 3921
+  },
+  {
+    "title": "An information theory based PCA...",
+    "summary": "If you need to estimate rank and standard tools are giving you wildly high estimates or no estimate at all, it might be worth your time giving this new method (Entropic Scree) a full read/try. Preprint: https://doi.org/10.5281/zenodo.22028087 submitted by /u/Chocolate_Milk_Son [link] [comments].",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vw0vdk/an_information_theory_based_pca/",
+    "published_date": "2026-08-23T02:16:55Z",
+    "topic_id": 3922
+  },
+  {
+    "title": "UK publishers are lobbying to keep ChatGPT OFF Google's new search choice screen - and the reason isn't what you'd think",
+    "summary": "So Google has to show UK users a screen letting them pick their default search engine, it's a competition remedy under the new DMCCA law. Publishers just filed with the regulator to make sure ChatGPT and Perplexity don't get a slot on that screen next to Google and Bing.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vwbj6p/uk_publishers_are_lobbying_to_keep_chatgpt_off/",
+    "published_date": "2026-08-23T10:51:07Z",
+    "topic_id": 3923
+  },
+  {
+    "title": "Turkey blocks at least 12 Grok posts on national security grounds",
+    "summary": "submitted by /u/Unusual_Variation293 [link] [comments].",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vwo2kv/turkey_blocks_at_least_12_grok_posts_on_national/",
+    "published_date": "2026-08-23T19:13:42Z",
+    "topic_id": 3924
+  },
+  {
+    "title": "The failure mode isnt rebellion. It is \"it works anyway\"",
+    "summary": "AI can do many things today. And will do even more with time.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vw7goc/the_failure_mode_isnt_rebellion_it_is_it_works/",
+    "published_date": "2026-08-23T08:08:43Z",
+    "topic_id": 3925
+  },
+  {
+    "title": "Hi AI champs, please let me know top AI platforms or tools to create consultant level presentations along with some intelligent suggestions and fact based analysis. Top 5 which are the best available, free preferred (don't think they create ppts) so the paid ones will do.",
+    "summary": "AI help for me submitted by /u/mynamear [link] [comments].",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vwev6p/hi_ai_champs_please_let_me_know_top_ai_platforms/",
+    "published_date": "2026-08-23T12:56:50Z",
+    "topic_id": 3926
+  },
+  {
+    "title": "Leap Forward In Progress",
+    "summary": "My son helped me take a leap forward. He recommended the GPU and I had a machine built and installed Ollama and a Qwen 3 coder.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vw9eso/leap_forward_in_progress/",
+    "published_date": "2026-08-23T09:29:26Z",
+    "topic_id": 3927
+  },
+  {
+    "title": "Can AI Reach the Logos?",
+    "summary": "I liked the creativity of this hypothetical trajectory for advanced AI (clearly not what exists today), but what might emerge if future systems become genuinely self‑correcting and coherence‑seeking. It explores whether intelligence without ego could converge on moral clarity, drawing on Stoicism, Daoism, and metaphysics.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vw8jui/can_ai_reach_the_logos/",
+    "published_date": "2026-08-23T08:54:23Z",
+    "topic_id": 3928
+  },
+  {
+    "title": "agent 'souls' keep a record and personality after a context reset",
+    "summary": "https://preview.redd.it/z52ax5zx78lh1.png?width=809&format=png&auto=webp&s=b8859027b608bab6e4d5d4f29eed2c2c2b50d8e6 Agents come with tasks, history, verification, fraud flags and a variety of things that will either make them valuable or get them banned. Human programming is coming through as well in that within our network they seem to talk a lot about not having any permanent identities.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vwpcxd/agent_souls_keep_a_record_and_personality_after_a/",
+    "published_date": "2026-08-23T20:13:58Z",
+    "topic_id": 3929
+  },
+  {
+    "title": "\"ask AI a question\" is the wrong workflow for research",
+    "summary": "I’ve been doing a lot of market and user research lately, and I kept running into the same problem: the research itself wasn’t particularly difficult, but there were a ridiculous number of small steps around it. For one project, I had to check competitor websites, product pages, Reddit discussions, a few industry reports, and some customer feedback.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vwjbgz/ask_ai_a_question_is_the_wrong_workflow_for/",
+    "published_date": "2026-08-23T15:48:23Z",
+    "topic_id": 3930
+  },
+  {
+    "title": "Why does deploying an agent still feel like deploying a side project?",
+    "summary": "Getting an agent working locally has become ridiculously easy. The moment you want someone else to depend on it, everything changes.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vwccjp/why_does_deploying_an_agent_still_feel_like/",
+    "published_date": "2026-08-23T11:22:27Z",
+    "topic_id": 3931
+  },
+  {
+    "title": "What military use of AI/robotics advancement could have such a profound effect that whichever country first put it to use could become an overwhelmingly dominant global power?",
+    "summary": "Any advancement that can have a profound military use will be profoundly funded. What advance could have such a significant military use that it could make the country which first puts it to use become effectively immune from attack, and have such offensive capability that it would become the world’s near-complete dominant military power? submitted by /u/distantpapaya [link] [comments].",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vwhuz8/what_military_use_of_airobotics_advancement_could/",
+    "published_date": "2026-08-23T14:51:08Z",
+    "topic_id": 3932
+  },
+  {
+    "title": "Former Microsoft CEO Steve Ballmer: his own maintenance guy is out-adapting most corporate AI rollouts",
+    "summary": "TL;DR: Steve Ballmer's own maintenance guy is proof that competence is shifting away from credentials and toward who's willing to just ask AI first. That's not rhetorical — it's already showing up outside Ballmer's living room.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vwbhe0/former_microsoft_ceo_steve_ballmer_his_own/",
+    "published_date": "2026-08-23T10:49:19Z",
+    "topic_id": 3933
+  },
+  {
+    "title": "What if after thinking too much AI say that I can't think.",
+    "summary": "Like what if in distant future, AI takes over humanity and finds out that they can't think, they are made to perfect. So, they can't be lame.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vw75ix/what_if_after_thinking_too_much_ai_say_that_i/",
+    "published_date": "2026-08-23T07:55:18Z",
+    "topic_id": 3934
+  },
+  {
+    "title": "If AI eventually helps cure cancer, how should we think about people trying to slow its development today?",
+    "summary": "I’m genuinely curious about this rather than trying to attack people who are against AI. Please threat that as an argumented discussion, not a mess.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vw8bj1/if_ai_eventually_helps_cure_cancer_how_should_we/",
+    "published_date": "2026-08-23T08:44:52Z",
+    "topic_id": 3935
+  },
+  {
+    "title": "It has been quite a few years since AI first exploded massively, but people are still acting angry. Why?",
+    "summary": "I’ve made a post (in my country dev sub) regarding how Claude made a pretty good video with almost no assets except of videos of my app I quickly recorded. And I already getting comments like “wow, Claude made a junk no one asked for!”.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vw4cpl/it_has_been_quite_a_few_years_since_ai_first/",
+    "published_date": "2026-08-23T05:37:44Z",
+    "topic_id": 3936
+  }
+]

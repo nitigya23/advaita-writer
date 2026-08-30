@@ -1,0 +1,82 @@
+[
+  {
+    "rank": 1,
+    "score": 90.9,
+    "title": "How to manage AI investments in the agentic era",
+    "summary": "Learn how enterprises can manage AI investments in the agentic era by measuring useful work per dollar, improving efficiency, and scaling high-value workflows.",
+    "source_url": "https://openai.com/index/managing-ai-investments-in-agentic-era",
+    "content_pillar": "AI News",
+    "angle": "Argue that the 'useful work per dollar' metric is the key to justifying AI automation investments for SMEs, and show how Advaita can help clients implement this framework.",
+    "post": "Hook: Stop measuring AI by cost per token—start measuring useful work per dollar.\n\nInsight: OpenAI's latest piece on managing AI investments in the agentic era introduces a practical metric: useful work per dollar. Instead of obsessing over model prices or token volumes, this framework tracks actual value delivered—tasks completed, workflows automated, bottlenecks eliminated. For SMEs, it shifts the conversation from \"Can we afford AI?\" to \"How much productivity is AI unlocking per dollar spent?\"\n\nWhy it matters: SMEs often struggle to justify automation because they lack a clear ROI language. The useful work per dollar metric cuts through the hype. It lets you benchmark an AI agent that processes 200 invoices per hour against one that writes 50 custom emails—and decide where to scale. Without it, you risk investing in expensive, underutilized tools or missing high-value opportunities entirely.\n\nAdvaita perspective: At Advaita, we help clients implement this framework by mapping existing processes to measurable outcomes. We identify which workflows yield the highest useful work per dollar—whether it's automating candidate screening for recruiters or streamlining student onboarding for educational institutions. Our approach turns AI from a cost center into a verified efficiency engine.\n\nCTA: Ready to measure your AI investments differently? Let's find the workflows that deliver the most value per dollar.",
+    "topic_id": 201,
+    "draft_id": 17,
+    "brand_check": {
+      "verdict": "PASS",
+      "reasoning": "The draft is highly aligned with Advaita's 'AI + Automation + Applied Innovation' positioning, offering a strong, non-generic insight (useful work per dollar) that avoids being salesy while providing a clear, actionable framework for SMEs."
+    }
+  },
+  {
+    "rank": 2,
+    "score": 90.5,
+    "title": "How sales teams use ChatGPT Work",
+    "summary": "See how sales teams can use ChatGPT Work to create pipeline briefs, meeting prep packets, forecast reviews, account plans, and stalled-deal diagnoses from real work inputs.",
+    "source_url": "https://openai.com/academy/codex-for-work/how-sales-teams-use-codex",
+    "content_pillar": "Business Use Case",
+    "angle": "Show how sales teams can leverage ChatGPT Work to automate repetitive tasks like pipeline briefs and account plans, freeing up time for high-value selling—a direct competitive advantage for SMEs.",
+    "post": "Hook: Your sales team spends 40% of their week on admin—what if ChatGPT Work could give that time back?\n\nInsight: Sales teams are using ChatGPT Work to turn meeting notes, CRM data, and call transcripts into ready-to-use pipeline briefs, account plans, and forecast reviews. This isn't about replacing sellers—it's about automating the grunt work so reps spend more time building relationships and closing deals.\n\nWhy it matters: For SMEs, every sales hour counts when competing against larger rivals. Automating repetitive prep tasks means your team can respond faster to leads, spot stalled deals earlier, and focus on high-value strategy. That's a direct competitive advantage without hiring more headcount.\n\nAdvaita perspective: Most tools collect data but leave synthesis to humans. ChatGPT Work shifts the burden to AI, letting sales teams act on insights instantly—perfect for lean, agile operations.\n\nCTA: What sales task would you automate first? Comment below.",
+    "topic_id": 203,
+    "draft_id": 18,
+    "brand_check": {
+      "verdict": "PASS",
+      "reasoning": "The draft is specifically aligned with Advaita's 'AI + Automation + Applied Innovation' positioning, avoids generic fluff by grounding insights in the source's concrete use cases (pipeline briefs, account plans, etc.), and is not overly salesy—it offers a clear, actionable perspective without unsupported claims."
+    }
+  },
+  {
+    "rank": 3,
+    "score": 88.0,
+    "title": "The real AI race may no longer be at the frontier",
+    "summary": "Hugging Face CEO Clem Delangue says enterprises increasingly want open models, due to cost, accessibility, and ownership. Do frontier models still matter if most production AI ends up running on open models?.",
+    "source_url": "https://techcrunch.com/2026/07/14/the-real-ai-race-may-no-longer-be-at-the-frontier-open-models-hugging-face/",
+    "content_pillar": "AI News",
+    "angle": "Argue that the real AI opportunity for SMEs and automation businesses lies in open models, not frontier ones, because open models offer lower cost, greater accessibility, and full ownership—enabling practical, scalable automation without vendor lock-in.",
+    "post": "Hook: The frontier AI race is a spectator sport. The real game is happening where most businesses actually operate.\n\nInsight: Hugging Face CEO Clem Delangue confirms what many of us see in the trenches: enterprises are prioritizing open models over frontier ones. Why? Cost is slashed. Accessibility is unlocked. And crucially, ownership stays in-house.\n\nWhy it matters: For SMEs, educational institutions, and recruitment agencies, this isn't just a trend—it's a lifeline. Leasing access to a $100 million model to automate a few workflows is financial suicide. Open models let you build scalable automation that you actually control, without vendor lock-in or spiraling tokens fees.\n\nAdvaita perspective: The real AI moat isn't who has the biggest model; it's who can operationalize a smart, smaller one. We help our clients harness open models for practical, production-grade automation that actually moves the needle—without betting the farm on the latest headline.\n\nCTA: Are you betting on the frontier, or building with what's already in your hands?",
+    "topic_id": 218,
+    "draft_id": 19,
+    "brand_check": {
+      "verdict": "PASS",
+      "reasoning": "The draft is highly aligned with Advaita's 'AI + Automation + Applied Innovation' positioning, offering a strong, non-generic insight about open models vs. frontier models, and it avoids being overly promotional by focusing on practical value and a thought-provoking CTA."
+    }
+  },
+  {
+    "rank": 4,
+    "score": 84.5,
+    "title": "How data science teams use ChatGPT Work",
+    "summary": "See how data science teams can use ChatGPT Work to build root-cause briefs, impact readouts, KPI memos, scoped analyses, and dashboard specs from real work inputs.",
+    "source_url": "https://openai.com/academy/codex-for-work/how-data-science-teams-use-codex",
+    "content_pillar": "Business Use Case",
+    "angle": "Show how ChatGPT Work transforms data science workflows into automated deliverables, making a case for SMEs to adopt AI for internal reporting and analysis without hiring additional data scientists.",
+    "post": "Hook: Your data team is drowning in reports they shouldn't be writing.\n\nInsight: OpenAI's ChatGPT Work shows how data science teams can auto-convert live data into root-cause briefs, KPI memos, and dashboard specs. Instead of spending hours formatting findings, analysts build deliverables from their real work inputs in minutes—not days.\n\nWhy it matters: Most SMEs don't need more data scientists. They need to stop bottlenecking insights through manual reporting. ChatGPT Work automates the production layer, letting existing teams scale impact without hiring. Your weekly reporting backlog? That's the first place AI automation pays for itself.\n\nAdvaita perspective: We see this as a blueprint for 'bulletproof reporting'—where accuracy meets speed. The real unlock isn't just saving time; it's that automated briefs reduce human error and let SMEs make faster, data-backed decisions.\n\nCTA: Is manual reporting slowing your team's impact? Let's talk automation.",
+    "topic_id": 202,
+    "draft_id": 20,
+    "brand_check": {
+      "verdict": "PASS",
+      "reasoning": "The draft is highly aligned with Advaita's 'AI + Automation + Applied Innovation' positioning, offers a strong insight about automating reporting to reduce bottlenecks, and avoids being generic or overly salesy while staying grounded in the source material."
+    }
+  },
+  {
+    "rank": 5,
+    "score": 84.5,
+    "title": "Superhuman’s new auto-draft feature almost makes me like AI replies",
+    "summary": "Superhuman’s latest AI email drafting feature is its most convincing yet, generating replies that often required little to no editing in our testing.",
+    "source_url": "https://techcrunch.com/2026/07/14/superhumans-new-auto-draft-feature-almost-makes-me-like-ai-replies/",
+    "content_pillar": "AI News",
+    "angle": "Position Superhuman's auto-draft as a benchmark for AI email automation that actually works, and argue that this signals a shift from generic AI replies to context-aware, high-quality drafts that save time without sacrificing personalization.",
+    "post": "Hook: The era of “delete and rewrite” AI replies may finally be ending.\n\nInsight: Superhuman’s new auto-draft feature generates email responses that testers report needing little to no editing. This isn’t a marginal improvement — it suggests a design shift from generic formatting to context-aware, tone-matched drafting that respects the recipient.\n\nWhy it matters: For SMEs and educators managing high email volumes, every minute saved on drafting is real cost avoided. But more important: this signals that AI email automation can now preserve personalization at scale — a prerequisite for adoption in client-facing and admissions workflows where form replies damage trust.\n\nAdvaita perspective: The bar for “good enough” AI has moved from speed to accuracy. Superhuman proves that when context richness and drafting precision align, the technology becomes a genuine productivity lever rather than a novelty.\n\nCTA: Is your team ready to evaluate AI that actually edits itself less than you do?",
+    "topic_id": 220,
+    "draft_id": 21,
+    "brand_check": {
+      "verdict": "PASS",
+      "reasoning": "The draft is tightly aligned with Advaita's 'AI + Automation + Applied Innovation' positioning, offering a specific, non-generic insight about Superhuman's context-aware drafting shift, and avoids being promotional or making unsupported claims beyond the source summary."
+    }
+  }
+]

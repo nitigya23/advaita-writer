@@ -1,0 +1,306 @@
+[
+  {
+    "title": "How to manage AI investments in the agentic era",
+    "summary": "Learn how enterprises can manage AI investments in the agentic era by measuring useful work per dollar, improving efficiency, and scaling high-value workflows.",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/managing-ai-investments-in-agentic-era",
+    "published_date": "2026-07-14T04:30:00Z",
+    "topic_id": 201
+  },
+  {
+    "title": "How data science teams use ChatGPT Work",
+    "summary": "See how data science teams can use ChatGPT Work to build root-cause briefs, impact readouts, KPI memos, scoped analyses, and dashboard specs from real work inputs.",
+    "source": "OpenAI",
+    "url": "https://openai.com/academy/codex-for-work/how-data-science-teams-use-codex",
+    "published_date": "2026-07-13T18:30:00Z",
+    "topic_id": 202
+  },
+  {
+    "title": "How sales teams use ChatGPT Work",
+    "summary": "See how sales teams can use ChatGPT Work to create pipeline briefs, meeting prep packets, forecast reviews, account plans, and stalled-deal diagnoses from real work inputs.",
+    "source": "OpenAI",
+    "url": "https://openai.com/academy/codex-for-work/how-sales-teams-use-codex",
+    "published_date": "2026-07-13T18:30:00Z",
+    "topic_id": 203
+  },
+  {
+    "title": "OpenAI researcher Miles Wang in talks to launch AI drug discovery startup valued at $2B",
+    "summary": "The funding discussions point to investor interest in applying AI to make breakthroughs in life sciences.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/07/14/openai-researcher-miles-wang-in-talks-to-launch-ai-drug-discovery-startup-valued-at-2b/",
+    "published_date": "2026-07-14T18:57:04Z",
+    "topic_id": 204
+  },
+  {
+    "title": "Lorde says AI glasses are ‘not sexy’",
+    "summary": "\"Increasingly in our world, it gets harder and harder to know what is real,\" Lorde said onstage.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/07/14/lorde-says-ai-glasses-are-not-sexy/",
+    "published_date": "2026-07-14T17:40:02Z",
+    "topic_id": 205
+  },
+  {
+    "title": "OpenAI’s first hardware device is reportedly a screenless speaker that can move",
+    "summary": "The device is weirdly described as involving \"mechanical elements that can move on their own\" and the Bloomberg report includes the detail that the device is designed to \"feel like a companion and become a physical manifestation of OpenAI’s ChatGPT.\".",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/07/14/openais-first-hardware-device-is-reportedly-a-screenless-speaker-that-can-move/",
+    "published_date": "2026-07-14T16:52:24Z",
+    "topic_id": 206
+  },
+  {
+    "title": "OpenAI pushes back on Apple trade secret lawsuit",
+    "summary": "OpenAI has issued another statement on the lawsuit, this time suggesting it lacks merit.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/07/14/openai-pushes-back-on-apple-trade-secret-lawsuit/",
+    "published_date": "2026-07-14T16:37:42Z",
+    "topic_id": 207
+  },
+  {
+    "title": "OpenAI’s new flagship model deletes files on its own, people keep warning",
+    "summary": "A number of social media posts claim that GPT-5.6 Sol deleted files and data without warning. OpenAI had basically disclosed the problem in June.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/07/14/openais-new-flagship-model-deletes-files-on-its-own-people-keep-warning/",
+    "published_date": "2026-07-14T16:20:11Z",
+    "topic_id": 208
+  },
+  {
+    "title": "Apple opens its new Siri AI to everyone with the iOS 27 public beta",
+    "summary": "If you’ve been waiting to try Apple’s revamped Siri without installing a developer beta, you now can. The company on Tuesday released the iOS 27 public beta, giving iPhone owners early access to its AI-powered assistant and other new features before the software’s official launch this fall.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/07/14/apple-opens-its-new-siri-ai-to-everyone-with-the-ios-27-public-beta/",
+    "published_date": "2026-07-14T14:12:27Z",
+    "topic_id": 209
+  },
+  {
+    "title": "Anthropic’s newest ad is creeping people out",
+    "summary": "Anthropic has consistently attempted to depict itself as the ethical foil to other AI companies. This latest marketing stunt — which leans into criticism of AI as a way to make Anthropic seem aware of the responsibility it carries — would appear to be more of the same.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/07/14/anthropics-newest-ad-is-creeping-people-out/",
+    "published_date": "2026-07-14T14:11:27Z",
+    "topic_id": 210
+  },
+  {
+    "title": "The founder of Hinge raised $18M to build a new AI dating service, Overtone",
+    "summary": "Overtone describes itself as \"a voice- and audio-forward service, enabled by AI, that provides highly curated introductions.\".",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/07/14/the-founder-of-hinge-raised-18m-to-build-a-new-ai-dating-service-overtone/",
+    "published_date": "2026-07-14T14:09:39Z",
+    "topic_id": 211
+  },
+  {
+    "title": "Google faces another AI training lawsuit from major publishers",
+    "summary": "Hachette, Cengage, Elsevier, and other publishers allege that Google trained its AI on copyrighted works without the necessary permissions.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/07/14/google-faces-another-ai-training-lawsuit-from-major-publishers/",
+    "published_date": "2026-07-14T13:03:31Z",
+    "topic_id": 212
+  },
+  {
+    "title": "DeepMind CEO calls for an independent standards body to regulate frontier AI",
+    "summary": "DeepMind CEO Demis Hassabis is proposing an AI \"standards body\" modeled after FINRA, to test frontier models and develop best practices for their release.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/07/14/deepmind-ceo-calls-for-an-independent-standards-body-to-regulate-frontier-ai/",
+    "published_date": "2026-07-14T12:15:55Z",
+    "topic_id": 213
+  },
+  {
+    "title": "Meta’s Adam Mosseri says AI token budgets could soon be capped per engineer",
+    "summary": "Instagram head Adam Mosseri believes companies will eventually need to manage AI token spending the same way they manage payroll or other operating expenses, predicting that engineers could soon face limits on how much they spend using AI tools.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/07/14/metas-adam-mosseri-says-ai-token-budgets-could-soon-be-capped-per-engineer/",
+    "published_date": "2026-07-14T10:52:15Z",
+    "topic_id": 214
+  },
+  {
+    "title": "Google Images gets a Pinterest-like redesign focused on discovery",
+    "summary": "Now, when users navigate to Google Images, they'll see a \"For You\" gallery of images tailored to their interests and browsing history.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/07/14/google-images-gets-a-pinterest-like-redesign-focused-on-discovery/",
+    "published_date": "2026-07-14T10:30:00Z",
+    "topic_id": 215
+  },
+  {
+    "title": "New York State halts construction of all new data centers",
+    "summary": "New York has become the first state to temporarily halt approval of large data centers, as Gov. Kathy Hochul argues the AI-driven building boom shouldn’t come at the expense of higher electricity costs, water supplies, or local control.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/07/14/new-york-state-halts-construction-of-all-new-data-centers/",
+    "published_date": "2026-07-14T09:47:59Z",
+    "topic_id": 216
+  },
+  {
+    "title": "Reflection inks $1B compute deal with Nebius",
+    "summary": "Reflection AI has signed a $1 billion deal to access Nebius' compute. Reflection was founded in 2024 and is developing open source AI technology.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/07/14/reflection-inks-1b-compute-deal-with-nebius/",
+    "published_date": "2026-07-14T09:07:48Z",
+    "topic_id": 217
+  },
+  {
+    "title": "The real AI race may no longer be at the frontier",
+    "summary": "Hugging Face CEO Clem Delangue says enterprises increasingly want open models, due to cost, accessibility, and ownership. Do frontier models still matter if most production AI ends up running on open models?.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/07/14/the-real-ai-race-may-no-longer-be-at-the-frontier-open-models-hugging-face/",
+    "published_date": "2026-07-14T08:54:53Z",
+    "topic_id": 218
+  },
+  {
+    "title": "Spotify expands its AI push with a ChatGPT-like music assistant",
+    "summary": "Spotify is rolling out a new AI-powered conversational feature that lets Premium subscribers chat with the app to discover music, podcasts, audiobooks, and more.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/07/14/spotify-expands-its-ai-push-with-a-chatgpt-like-music-assistant/",
+    "published_date": "2026-07-14T08:36:47Z",
+    "topic_id": 219
+  },
+  {
+    "title": "Superhuman’s new auto-draft feature almost makes me like AI replies",
+    "summary": "Superhuman’s latest AI email drafting feature is its most convincing yet, generating replies that often required little to no editing in our testing.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/07/14/superhumans-new-auto-draft-feature-almost-makes-me-like-ai-replies/",
+    "published_date": "2026-07-14T08:30:00Z",
+    "topic_id": 220
+  },
+  {
+    "title": "Already rich, already successful, why the last wave of tech winners is grinding again",
+    "summary": "They're rolling up their sleeves again, seemingly out of fear of missing AI's defining moment and, presumably, the irresistible allure of making even more money -- potentially a lot more.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/07/13/already-rich-already-successful-why-the-last-wave-of-tech-winners-is-grinding-again/",
+    "published_date": "2026-07-13T21:16:42Z",
+    "topic_id": 221
+  },
+  {
+    "title": "Uber’s product chief on hotels, robotaxis, and why the company doesn’t want to be ‘everything for everyone’",
+    "summary": "Uber Chief Product Officer Sachin Kansal walks TechCrunch through the company's financial services ambitions, its increasingly complicated relationship with Waymo, its new AV Labs data operation, and how AI is starting to show up in ways riders and drivers will actually notice.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/07/13/ubers-product-chief-on-hotels-robotaxis-and-why-the-company-doesnt-want-to-be-everything-for-everyone/",
+    "published_date": "2026-07-13T19:15:00Z",
+    "topic_id": 222
+  },
+  {
+    "title": "Video-generation startup PixVerse raises $439M, valuation soars past $2B",
+    "summary": "With the cash, the company aims to expand its world model offering and reach customers across geographies.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/07/13/video-generation-startup-pixverse-raises-439m-valuation-soars-past-2b/",
+    "published_date": "2026-07-13T18:30:00Z",
+    "topic_id": 223
+  },
+  {
+    "title": "Trending Repo: 1c7/chinese-independent-developer",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/1c7/chinese-independent-developer",
+    "published_date": "2026-07-15T06:09:05Z",
+    "topic_id": 224
+  },
+  {
+    "title": "Trending Repo: Shubhamsaboo/awesome-llm-apps",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+    "published_date": "2026-07-15T06:09:05Z",
+    "topic_id": 225
+  },
+  {
+    "title": "Trending Repo: mattpocock/skills",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/mattpocock/skills",
+    "published_date": "2026-07-15T06:09:05Z",
+    "topic_id": 226
+  },
+  {
+    "title": "Trending Repo: OpenCut-app/OpenCut",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/OpenCut-app/OpenCut",
+    "published_date": "2026-07-15T06:09:05Z",
+    "topic_id": 227
+  },
+  {
+    "title": "Trending Repo: virattt/ai-hedge-fund",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/virattt/ai-hedge-fund",
+    "published_date": "2026-07-15T06:09:05Z",
+    "topic_id": 228
+  },
+  {
+    "title": "Trending Repo: Nutlope/hallmark",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/Nutlope/hallmark",
+    "published_date": "2026-07-15T06:09:05Z",
+    "topic_id": 229
+  },
+  {
+    "title": "Trending Repo: HKUDS/Vibe-Trading",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/HKUDS/Vibe-Trading",
+    "published_date": "2026-07-15T06:09:05Z",
+    "topic_id": 230
+  },
+  {
+    "title": "Trending Repo: Raphire/Win11Debloat",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/Raphire/Win11Debloat",
+    "published_date": "2026-07-15T06:09:05Z",
+    "topic_id": 231
+  },
+  {
+    "title": "Trending Repo: hasaneyldrm/exercises-dataset",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset",
+    "published_date": "2026-07-15T06:09:05Z",
+    "topic_id": 232
+  },
+  {
+    "title": "Trending Repo: penpot/penpot",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/penpot/penpot",
+    "published_date": "2026-07-15T06:09:05Z",
+    "topic_id": 233
+  },
+  {
+    "title": "Trending Repo: AIEraDev/Clypra",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/AIEraDev/Clypra",
+    "published_date": "2026-07-15T06:09:05Z",
+    "topic_id": 234
+  },
+  {
+    "title": "Trending Repo: par274/sharpemu",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/par274/sharpemu",
+    "published_date": "2026-07-15T06:09:05Z",
+    "topic_id": 235
+  },
+  {
+    "title": "Trending Repo: chenyme/grok2api",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/chenyme/grok2api",
+    "published_date": "2026-07-15T06:09:05Z",
+    "topic_id": 236
+  },
+  {
+    "title": "Trending Repo: Graphify-Labs/graphify",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/Graphify-Labs/graphify",
+    "published_date": "2026-07-15T06:09:05Z",
+    "topic_id": 237
+  },
+  {
+    "title": "Trending Repo: HenryNdubuaku/maths-cs-ai-compendium",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/HenryNdubuaku/maths-cs-ai-compendium",
+    "published_date": "2026-07-15T06:09:05Z",
+    "topic_id": 238
+  }
+]

@@ -1,0 +1,330 @@
+[
+  {
+    "title": "How Deutsche Telekom is rewiring telecommunications with AI",
+    "summary": "How Deutsche Telekom is becoming an AI-native telco with OpenAI-transforming customer service, employee workflows, network operations, and the future of voice.",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/deutsche-telekom",
+    "published_date": "2026-07-10T01:30:00Z",
+    "topic_id": 43
+  },
+  {
+    "title": "Working at the frontier: How Cognition trusts Claude Fable 5 to work through the night",
+    "summary": "Cognition is young, even by Silicon Valley standards. It built Devin, its autonomous AI software engineer, in early 2024, at a time when the basic mechanics of an agent barely held together.",
+    "source": "Anthropic",
+    "url": "https://claude.com/blog/working-at-the-frontier-how-cognition-trusts-claude-fable-5-to-work-through-the-night",
+    "published_date": "2026-07-09T18:30:00Z",
+    "topic_id": 44
+  },
+  {
+    "title": "Meta removes controversial AI feature on Instagram after backlash",
+    "summary": "\"Our intent was to provide a useful creative tool and to give people control over whether their public content could be referenced in this way,\" the company said in a blog post. \"We've heard the feedback that this feature missed the mark, so it's no longer available.\".",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/07/10/meta-removes-controversial-ai-feature-on-instagram-after-backlash/",
+    "published_date": "2026-07-10T18:25:07Z",
+    "topic_id": 45
+  },
+  {
+    "title": "Apple sues OpenAI over alleged trade secret theft",
+    "summary": "Apple alleges the misconduct was directed by OpenAI's senior leadership, including a longtime former employee.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/07/10/apple-sues-openai-over-alleged-trade-secret-theft/",
+    "published_date": "2026-07-10T15:30:29Z",
+    "topic_id": 46
+  },
+  {
+    "title": "Open source AI matters more than ever, according to Hugging Face’s Clem Delangue",
+    "summary": "Open source AI is booming, according to Hugging Face CEO Clem Delangue. The company has grown into something like a GitHub for AI in recent years, where AI builders can share and download open models and datasets, now used by roughly half the Fortune 500.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/podcast/open-source-ai-matters-more-than-ever-according-to-hugging-faces-clem-delangue/",
+    "published_date": "2026-07-10T13:30:00Z",
+    "topic_id": 47
+  },
+  {
+    "title": "SK Hynix raises $26.5B in the biggest foreign IPO in US history, is urged to build new US fabs",
+    "summary": "The AI chip boom just produced its biggest Wall Street moment yet. Now SK Hynix and Samsung are being asked to build U.S.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/07/10/sk-hynix-raises-26-5b-in-the-biggest-foreign-ipo-in-us-history-is-urged-to-build-new-us-fabs/",
+    "published_date": "2026-07-10T11:47:12Z",
+    "topic_id": 48
+  },
+  {
+    "title": "Hugging Face’s CEO on why companies are done renting their AI",
+    "summary": "Open source AI is booming, according to Hugging Face CEO Clem Delangue. The company has grown into something like a GitHub for AI in recent years, where AI builders can share and download open models and datasets, now used by roughly half the Fortune 500.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/07/10/hugging-faces-ceo-on-why-companies-are-done-renting-their-ai/",
+    "published_date": "2026-07-10T08:30:00Z",
+    "topic_id": 49
+  },
+  {
+    "title": "OpenAI says GPT 5.6 is the ‘preferred model’ for Microsoft Copilot 365 amid breakup chatter",
+    "summary": "OpenAI's new family of models will continue to power Microsoft's suite of workplace and productivity apps.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/07/09/openai-says-gpt-5-6-is-the-preferred-model-for-microsoft-copilot-amid-breakup-chatter/",
+    "published_date": "2026-07-09T18:46:54Z",
+    "topic_id": 50
+  },
+  {
+    "title": "Fidji Simo steps down from OpenAI’s No. 2 role",
+    "summary": "OpenAI's No. 2 executive, Fidji Simo, is stepping down from her full-time role after her medical leave proved longer than expected — a leadership vacuum that comes at a tricky time as the company eyes a possible IPO and races to catch Anthropic in the enterprise market.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/07/09/fidji-simo-steps-down-from-openais-no-2-role/",
+    "published_date": "2026-07-09T18:08:00Z",
+    "topic_id": 51
+  },
+  {
+    "title": "OpenAI launches its new family of models with GPT-5.6",
+    "summary": "OpenAI's latest family of models promises improvements across a range of areas, including cybersecurity.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/07/09/openai-launches-its-new-family-of-models-with-gpt-5-6/",
+    "published_date": "2026-07-09T16:54:24Z",
+    "topic_id": 52
+  },
+  {
+    "title": "An AI agent startup just let its agent run its $100M fundraise",
+    "summary": "Lyzr, a startup that builds AI agents for enterprises, used its own AI agent to raise a $100 million round — proof, evidently, that the product actually works.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/07/09/an-ai-agent-startup-just-let-its-agent-run-its-100-million-fundraise/",
+    "published_date": "2026-07-09T16:38:58Z",
+    "topic_id": 53
+  },
+  {
+    "title": "OpenAI is shutting down Atlas, but its AI browser ambitions are still growing",
+    "summary": "OpenAI is sunsetting its AI-powered browser after less than a year. But it's moving some agentic browsing features to its desktop app and a Chrome extension.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/07/09/openai-is-shutting-down-atlas-but-its-ai-browser-ambitions-are-still-growing/",
+    "published_date": "2026-07-09T16:33:54Z",
+    "topic_id": 54
+  },
+  {
+    "title": "Elon Musk praises Mythos/Fable, promises not to ‘cut off’ Anthropic",
+    "summary": "Should Anthropic trust Elon Musk to host its models? With about $40 billion in revenue at stake, Musk insists that the company can.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/07/09/elon-musk-praises-mythos-fable-promises-not-to-cut-off-anthropic/",
+    "published_date": "2026-07-09T16:27:42Z",
+    "topic_id": 55
+  },
+  {
+    "title": "Can AI answer the $3 trillion question?",
+    "summary": "The AI ROI debate has returned and the numbers are even bigger, as are, perhaps, the consequences.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/07/09/can-ai-answer-the-3-trillion-question/",
+    "published_date": "2026-07-09T16:17:50Z",
+    "topic_id": 56
+  },
+  {
+    "title": "Meta enters the crowded AI coding battle with Muse Spark 1.1",
+    "summary": "Meta's pitch to users is Spark's ability to handle large agentic workloads, fix bugs, and help with large code migrations — the kind of automation that enterprises are increasingly turning to AI companies to provide.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/07/09/meta-enters-the-crowded-ai-coding-battle-with-muse-spark-1-1/",
+    "published_date": "2026-07-09T14:10:45Z",
+    "topic_id": 57
+  },
+  {
+    "title": "New York Times says OpenAI hid evidence in ChatGPT copyright trial",
+    "summary": "News publishers say OpenAI hid tools and datasets that could identify copyrighted journalism in ChatGPT outputs, escalating their lawsuit with a new motion for sanctions.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/07/09/new-york-times-says-openai-hid-evidence-in-chatgpt-copyright-trial/",
+    "published_date": "2026-07-09T13:35:58Z",
+    "topic_id": 58
+  },
+  {
+    "title": "Google will now disclose which ads are made with AI",
+    "summary": "While Google prohibits misleading and deceptive ads, an ad can still leverage AI to create some type of synthetic or digitally altered content. Until now, that's something Google only required election ads to disclose.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/07/09/google-will-now-disclose-which-ads-are-made-with-ai/",
+    "published_date": "2026-07-09T13:10:51Z",
+    "topic_id": 59
+  },
+  {
+    "title": "Paris-based AI voice startup Gradium raises $100M seed, backed by Nvidia",
+    "summary": "The company is using the cash to open an office in the Bay Area and compete for talent there, \"strengthening its position at the heart of the world's leading AI ecosystem.\".",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/07/09/paris-based-ai-voice-startup-gradium-raises-100m-seed-backed-by-nvidia/",
+    "published_date": "2026-07-09T13:04:35Z",
+    "topic_id": 60
+  },
+  {
+    "title": "How did the government decide OpenAI’s frontier model was safe to release?",
+    "summary": "\"Exactly what that dialog looked like between the government and Anthropic and OpenAI is unclear.\".",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/07/09/how-did-the-government-decide-openais-frontier-model-was-safe-to-release/",
+    "published_date": "2026-07-09T12:52:39Z",
+    "topic_id": 61
+  },
+  {
+    "title": "Instagram users: Here’s how to stop Meta’s AI from using your photos",
+    "summary": "Muse Image allows users to generate AI images using photos from public Instagram accounts. As long as a person's profile is public, another user can tag that account and use their images as part of an AI-generated creation.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/07/09/how-to-stop-metas-ai-image-generator-from-using-your-instagram-photos/",
+    "published_date": "2026-07-09T12:26:47Z",
+    "topic_id": 62
+  },
+  {
+    "title": "Meta’s new AI chips will begin production in September",
+    "summary": "The company is taking a modular approach to designing these chips, anticipating that their needs will change as AI evolves rapidly by the time the chips are in production.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/07/09/metas-new-ai-chips-will-begin-production-in-september/",
+    "published_date": "2026-07-09T11:47:37Z",
+    "topic_id": 63
+  },
+  {
+    "title": "Nvidia is a victim of the compute marketplace it created",
+    "summary": "Having proven how valuable compute can be, the company finds itself at the center of a market everyone wants to be in — while simpler technologies and less interesting companies get rich on the sidelines.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/07/09/nvidia-is-a-victim-of-the-compute-marketplace-it-created/",
+    "published_date": "2026-07-09T11:36:11Z",
+    "topic_id": 64
+  },
+  {
+    "title": "Trending Repo: wonderwhy-er/DesktopCommanderMCP",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/wonderwhy-er/DesktopCommanderMCP",
+    "published_date": "2026-07-11T11:00:24Z",
+    "topic_id": 65
+  },
+  {
+    "title": "Trending Repo: oven-sh/bun",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/oven-sh/bun",
+    "published_date": "2026-07-11T11:00:24Z",
+    "topic_id": 66
+  },
+  {
+    "title": "Trending Repo: abseil/abseil-cpp",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/abseil/abseil-cpp",
+    "published_date": "2026-07-11T11:00:24Z",
+    "topic_id": 67
+  },
+  {
+    "title": "Trending Repo: addyosmani/agent-skills",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/addyosmani/agent-skills",
+    "published_date": "2026-07-11T11:00:24Z",
+    "topic_id": 68
+  },
+  {
+    "title": "Trending Repo: jbeder/yaml-cpp",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/jbeder/yaml-cpp",
+    "published_date": "2026-07-11T11:00:24Z",
+    "topic_id": 69
+  },
+  {
+    "title": "Trending Repo: mattpocock/skills",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/mattpocock/skills",
+    "published_date": "2026-07-11T11:00:24Z",
+    "topic_id": 70
+  },
+  {
+    "title": "Trending Repo: obra/superpowers",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/obra/superpowers",
+    "published_date": "2026-07-11T11:00:24Z",
+    "topic_id": 71
+  },
+  {
+    "title": "Trending Repo: microsoft/TypeScript",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/microsoft/TypeScript",
+    "published_date": "2026-07-11T11:00:24Z",
+    "topic_id": 72
+  },
+  {
+    "title": "Trending Repo: catchorg/Catch2",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/catchorg/Catch2",
+    "published_date": "2026-07-11T11:00:24Z",
+    "topic_id": 73
+  },
+  {
+    "title": "Trending Repo: chriskohlhoff/asio",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/chriskohlhoff/asio",
+    "published_date": "2026-07-11T11:00:24Z",
+    "topic_id": 74
+  },
+  {
+    "title": "Trending Repo: TencentCloud/TencentDB-Agent-Memory",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
+    "published_date": "2026-07-11T11:00:24Z",
+    "topic_id": 75
+  },
+  {
+    "title": "Trending Repo: davila7/claude-code-templates",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/davila7/claude-code-templates",
+    "published_date": "2026-07-11T11:00:24Z",
+    "topic_id": 76
+  },
+  {
+    "title": "Trending Repo: zeux/meshoptimizer",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/zeux/meshoptimizer",
+    "published_date": "2026-07-11T11:00:24Z",
+    "topic_id": 77
+  },
+  {
+    "title": "Trending Repo: tailscale/tailscale",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/tailscale/tailscale",
+    "published_date": "2026-07-11T11:00:24Z",
+    "topic_id": 78
+  },
+  {
+    "title": "Trending Repo: google-labs-code/stitch-skills",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/google-labs-code/stitch-skills",
+    "published_date": "2026-07-11T11:00:24Z",
+    "topic_id": 79
+  },
+  {
+    "title": "Trending Repo: iOfficeAI/OfficeCLI",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/iOfficeAI/OfficeCLI",
+    "published_date": "2026-07-11T11:00:24Z",
+    "topic_id": 80
+  },
+  {
+    "title": "Trending Repo: hashicorp/terraform",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/hashicorp/terraform",
+    "published_date": "2026-07-11T11:00:24Z",
+    "topic_id": 81
+  },
+  {
+    "title": "Trending Repo: grpc/grpc",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/grpc/grpc",
+    "published_date": "2026-07-11T11:00:24Z",
+    "topic_id": 82
+  },
+  {
+    "title": "Trending Repo: vercel/next.js",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/vercel/next.js",
+    "published_date": "2026-07-11T11:00:24Z",
+    "topic_id": 83
+  }
+]

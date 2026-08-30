@@ -1,0 +1,42 @@
+[
+  {
+    "rank": 1,
+    "score": 88.0,
+    "title": "MUFG aims to become AI-native with OpenAI",
+    "summary": "MUFG uses ChatGPT Enterprise to build an AI-native organization, improve workflows, and deliver new AI-powered financial services at scale.",
+    "source_url": "https://openai.com/index/mufg",
+    "post": "Hook: When the world’s fifth largest bank declares it’s going “AI-native,” that’s not a tech upgrade—it’s a signal.\n\nInsight: MUFG isn’t just deploying chatbots; they’re rewriting their entire operational DNA with ChatGPT Enterprise. By embedding AI into workflows, risk analysis, and customer service from the ground up, they aim to transform how financial services are built and delivered—not just automated.\n\nWhy it matters: For business leaders in regulated industries—finance, healthcare, education—the playbook is shifting. The question is no longer “Should we use AI?” but “How fast can we become AI-native without compromising compliance, trust, or governance?” The gap between early movers and laggards will widen faster than most anticipate.\n\nAdvaita perspective: Becoming AI-native means rethinking workflows, not just layering AI onto legacy systems. At Advaita, we help organizations bridge that gap—by designing automation systems that are scalable, ethical, and built for long-term innovation, not just quick wins.\n\nCTA: Is your organization exploring an AI-native shift? What’s the biggest barrier you’re facing?"
+  },
+  {
+    "rank": 2,
+    "score": 84.5,
+    "title": "Hot French startup ZML releases free product to speed inference across lots of AI chips",
+    "summary": "ZML, a hot French AI startup endorsed by Turing Award winner Yann LeCun, has now released ZML/LLMD, software that could make running AI less costly.",
+    "source_url": "https://techcrunch.com/2026/07/08/hot-french-startup-zml-releases-free-product-to-speed-inference-across-lots-of-ai-chips/",
+    "post": "Hook: The cost of running AI doesn't have to be a barrier to entry.\nInsight: ZML, a French startup backed by Yann LeCun, just released a free tool that speeds up inference across multiple AI chips. This means businesses can do more with less hardware, cutting compute costs without sacrificing performance.\nWhy it matters: For companies scaling AI, every millisecond and dollar counts. This opens the door for more efficient deployment—especially for SMEs and educators who previously couldn’t justify the expense.\nAdvaita perspective: At Advaita, we see this as a shift: AI economics are improving, and smart adoption is no longer just for the deep-pocketed. The future is about doing more with what you have.\nCTA: How is your team handling AI inference costs today?"
+  },
+  {
+    "rank": 3,
+    "score": 84.0,
+    "title": "Australian Payments Plus moves faster with ChatGPT and Codex",
+    "summary": "See how Australian Payments Plus uses ChatGPT Enterprise and Codex to move faster through payments complexity. AP+ saves time, improves quality, and keeps human judgment central.",
+    "source_url": "https://openai.com/index/australian-payments-plus",
+    "post": "Hook: \"Faster payments, zero shortcuts—how one company uses AI to outrun complexity without losing human judgment.\"\n\nInsight: Australian Payments Plus didn’t just deploy ChatGPT Enterprise and Codex for speed—they embedded them to handle payments complexity while keeping human oversight at the core. The result: saved time, elevated quality, and a clear division where AI handles the heavy lifting and humans focus on critical decisions.\n\nWhy it matters: For leaders in regulated industries, this is the blueprint. The real AI advantage isn’t automation alone—it’s staying agile without sacrificing control. When compliance and speed collide, using tools like Codex to accelerate technical tasks and ChatGPT to simplify workflows becomes a competitive edge, not a gamble.\n\nAdvaita perspective: At Advaita, we see this as a masterclass in applied innovation. The key isn’t the tool—it’s the discipline to ask “What should stay human?” Australian Payments Plus proves that AI works best when it makes your team faster, not replaceable.\n\nCTA: How is your organization balancing innovation with oversight in high-stakes workflows? Share your approach below."
+  },
+  {
+    "rank": 4,
+    "score": 84.0,
+    "title": "Claude Cowork expands to mobile and web",
+    "summary": "With this update, users can start a task from their desk, get status updates on their phone, and pick up the finished output later — even if their laptop is closed.",
+    "source_url": "https://techcrunch.com/2026/07/07/the-coding-agent-wars-are-spilling-into-the-rest-of-the-office-claude-cowork/",
+    "post": "Hook: Work no longer stops when you close your laptop — literally.\n\nInsight: Claude Cowork now works across mobile and web, so an AI task started at your desk can be checked mid-commute and finalized hours later, even with your device off. This isn't just remote access; it's asynchronous collaboration with an agent that never sleeps.\n\nWhy it matters: The boundary between desk and field is dissolving. For leaders running distributed teams or client-facing roles, this shift means productivity isn't tied to being tied to a machine. But it also demands new workflows for task handoffs and error recovery — automation without oversight is just another risk.\n\nAdvaita perspective: True innovation isn't about adding channels; it's about continuity. Advaita helps you design processes where AI agents move seamlessly across environments, so your team focuses on decisions, not device logistics.\n\nCTA: How are you preparing your team for AI that works around the clock, not just on the desk?"
+  },
+  {
+    "rank": 5,
+    "score": 80.5,
+    "title": "Why the rise of open source AI isn’t hurting Anthropic … yet",
+    "summary": "Open source models’ success isn’t coming at the expense of frontier labs. Instead, they each seem to capture two phases of the same life cycle.",
+    "source_url": "https://techcrunch.com/2026/07/07/why-the-rise-of-open-source-ai-isnt-hurting-anthropic-yet/",
+    "post": "Hook: Open-source AI is booming, but frontier labs aren't suffering—here's why the relationship is more symbiotic than competitive.\n\nInsight: The article argues that open-source models and proprietary frontier labs like Anthropic serve different phases of the AI lifecycle. Open-source excels at commoditizing and distributing proven capabilities, while frontier labs push the boundaries of what's possible, defining the next wave of innovation.\n\nWhy it matters: For business leaders, this means you don't have to choose one camp over the other. You can leverage open-source AI for cost-effective, scalable applications in stable domains, while partnering with frontier labs to gain early access to cutting-edge capabilities that give you a competitive edge.\n\nAdvaita perspective: At Advaita, we see this duality as a strategic asset. The challenge isn't picking a winner—it's architecting an AI strategy that harmonizes the agility of open-source with the depth of frontier models, ensuring you capture value at every stage of the lifecycle.\n\nCTA: How are you balancing open-source and proprietary AI in your current strategy?"
+  }
+]

@@ -1,0 +1,490 @@
+[
+  {
+    "title": "From assistance to execution: How enterprises put AI to work",
+    "summary": "OpenAI research reveals how enterprises are adopting agentic AI, using ChatGPT and Codex, and how frontier firms are pulling ahead in AI adoption.",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/how-enterprises-put-ai-to-work",
+    "published_date": "2026-08-12T00:30:00Z",
+    "topic_id": 929
+  },
+  {
+    "title": "How RingCentral builds AI-native work from engineering to ops",
+    "summary": "See how RingCentral uses ChatGPT Work and Codex to accelerate AI product development and centralize operational intelligence across engineering and operations.",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/ringcentral",
+    "published_date": "2026-08-11T18:30:00Z",
+    "topic_id": 931
+  },
+  {
+    "title": "The Claude in Chrome side panel is now Claude Cowork",
+    "summary": "The Claude in Chrome side panel is now a Claude Cowork session. Conversations are saved to your history, your skills and connectors work in the browser, and a task you start in a tab can be finished on the Claude desktop, web, and mobile apps.",
+    "source": "Anthropic",
+    "url": "https://claude.com/blog/cowork-chrome-side-panel",
+    "published_date": "2026-08-11T18:30:00Z",
+    "topic_id": 933
+  },
+  {
+    "title": "Some Claude users are mad that Anthropic’s new watermarks will catch them using it at their jobs, classes",
+    "summary": "Is Anthropic's new watermarking system a travesty? Some have taken to social media to complain that it is.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/08/12/some-claude-users-are-mad-that-anthropics-new-watermarks-will-catch-them-cheating-at-their-jobs-classes/",
+    "published_date": "2026-08-12T16:56:37Z",
+    "topic_id": 935
+  },
+  {
+    "title": "Amazon will train on Twitch streamers’ content by default, unless they opt out",
+    "summary": "\"If this was opt-in, nobody would opt in,\" Twitch CPO Mike Minton said on a livestream responding to user feedback. \"That's honestly the answer.\".",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/08/12/amazon-will-train-on-twitch-streamers-content-by-default-unless-they-opt-out/",
+    "published_date": "2026-08-12T14:40:40Z",
+    "topic_id": 937
+  },
+  {
+    "title": "AI coding startup Cognition reportedly already in talks to raise at $40B valuation",
+    "summary": "Cognition may be looking to raise another mega round just a few months after raising $1 billion at a $26 billion valuation.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/08/12/ai-coding-startup-cognition-reportedly-already-in-talks-to-raise-at-40b-valuation/",
+    "published_date": "2026-08-12T12:49:12Z",
+    "topic_id": 939
+  },
+  {
+    "title": "As AI safety concerns mount, three pioneers make the case for staying open",
+    "summary": "At Ai4, three of the world's most respected AI experts — Geoffrey Hinton, Fei-Fei Li, and Andrew Ng — debated regulation, open source access, and how America can compete as China advances in Asia.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/08/12/as-ai-safety-concerns-mount-three-pioneers-make-the-case-for-staying-open/",
+    "published_date": "2026-08-12T12:21:00Z",
+    "topic_id": 941
+  },
+  {
+    "title": "OpenAI-backed Thrive Holdings raises $2B to bring AI to the enterprise",
+    "summary": "Thrive Holdings has raised $2 billion in new funding at a $12 billion valuation from investors like SoftBank, D1 Capital Partners, and Altimeter Capital.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/08/12/openai-backed-thrive-holdings-raises-2b-to-bring-ai-to-the-enterprise/",
+    "published_date": "2026-08-12T12:11:29Z",
+    "topic_id": 943
+  },
+  {
+    "title": "Mesh, Automattic’s CRM for everyone, comes to Android",
+    "summary": "Mesh, an AI-powered contacts app and relationship manager from Automattic, is now an Android app.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/08/12/mesh-automattics-crm-for-everyone-comes-to-android/",
+    "published_date": "2026-08-12T11:27:58Z",
+    "topic_id": 945
+  },
+  {
+    "title": "Why Stream ring-maker Sandbar says the future of AI wearables is voice",
+    "summary": "AI notetaking hardware has taken off over the past couple of years, with credit-card-sized devices, pendants, pins, and even transcribing earbuds all promising to capture your meetings and turn them into summaries and action items. Now, a whole wave of wearables — rings especially — are betting people want to capture stray thoughts and ideas the same way.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/video/why-stream-ring-maker-sandbar-says-the-future-of-ai-wearables-is-voice/",
+    "published_date": "2026-08-12T11:16:02Z",
+    "topic_id": 947
+  },
+  {
+    "title": "Lovable confirms new $13.3B valuation, raises another $400M",
+    "summary": "This new funding comes after Lovable hit $500 million in annualized run rate revenue in June, the startup told TechCrunch.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/08/12/lovable-confirms-new-13-3b-valuation-raises-another-400m/",
+    "published_date": "2026-08-12T10:34:27Z",
+    "topic_id": 949
+  },
+  {
+    "title": "How a $250 million acquisition collapsed into allegations of fraud and forged signatures",
+    "summary": "Investors are still waiting for their share of the $250 million windfall, and VideoVerse co-founder Vinayak Shrivastav is now at the center of multiple legal cases.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/08/12/how-a-250-million-acquisition-collapsed-into-allegations-of-fraud-and-forged-signatures/",
+    "published_date": "2026-08-12T10:14:56Z",
+    "topic_id": 951
+  },
+  {
+    "title": "Why Sandbar thinks it’s voice-enabled ring can avoid the AI hardware graveyard",
+    "summary": "AI notetaking hardware has taken off over the past couple of years, with credit-card-sized devices, pendants, pins, and even transcribing earbuds all promising to capture your meetings and turn them into summaries and action items. Now, a whole wave of wearables — rings especially — are betting people want to capture stray thoughts and ideas the same way.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/podcast/why-sandbar-thinks-its-voice-enabled-ring-can-avoid-the-ai-hardware-graveyard/",
+    "published_date": "2026-08-12T08:52:00Z",
+    "topic_id": 953
+  },
+  {
+    "title": "Everything announced at Made by Google ’26: Pixel 11, Pixel Watch 5, Pixel Tag, and tons of Gemini features",
+    "summary": "From the Pixel 11 series and a brand new competitor to Apple’s AirTag, here are all the announcements from the Made by Google 2026 event.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/08/12/google-unveils-pixel-11-lineup-new-airtag-rival-and-gemini-features-at-made-by-google-2026/",
+    "published_date": "2026-08-12T08:50:33Z",
+    "topic_id": 955
+  },
+  {
+    "title": "AI code-testing startup Blacksmith’s valuation jumps almost 10x in less than a year",
+    "summary": "Blacksmith says revenue has grown more than tenfold over the past year.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/08/12/blacksmiths-valuation-jumps-10x-to-550m-as-ai-coding-fuels-software-validation/",
+    "published_date": "2026-08-12T05:30:00Z",
+    "topic_id": 958
+  },
+  {
+    "title": "Accel closes oversubscribed $550M India fund within weeks, 19 months after its last",
+    "summary": "The U.S. VC firm still has more than 55% of its previous $650 million India fund available for deployment.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/08/11/accel-closes-oversubscribed-550m-india-fund-within-weeks-19-months-after-its-last/",
+    "published_date": "2026-08-11T16:09:11Z",
+    "topic_id": 960
+  },
+  {
+    "title": "OpenAI launches ChatGPT desktop app for Linux",
+    "summary": "OpenAI is finally bringing a dedicated ChatGPT desktop app to Linux operating systems.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/08/11/openai-launches-chatgpt-desktop-app-for-linux/",
+    "published_date": "2026-08-11T13:45:35Z",
+    "topic_id": 962
+  },
+  {
+    "title": "Google’s Gemini app surges to 1 billion users",
+    "summary": "Google also shared numbers of how people are actually using the chatbot, with 63% of Gemini users talking directly to the assistant using the voice feature. Plus, Gemini now generates more than 150 million images every day, according to Google.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/08/11/googles-gemini-app-surges-to-one-billion-users/",
+    "published_date": "2026-08-11T13:19:12Z",
+    "topic_id": 964
+  },
+  {
+    "title": "Brad Lightcap, OpenAI’s longtime COO, is leaving to ‘start something new’",
+    "summary": "One of OpenAI's longest-serving executives is headed out the door, although the longtime COO told staff that he was \"excited to help you all advance the mission from a different vantage point.\".",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/08/11/brad-lightcap-openais-longtime-coo-is-leaving-to-start-something-new/",
+    "published_date": "2026-08-11T12:11:34Z",
+    "topic_id": 966
+  },
+  {
+    "title": "General Catalyst leads $1.1B round into 2-month-old River AI",
+    "summary": "River AI, a startup founded by xAI co-founder Igor Babuschkin, has a fascinating vision for personal agents and secured $1.1 billion out of the gate.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/08/11/general-catalyst-leads-1-1b-round-into-2-month-old-river-ai/",
+    "published_date": "2026-08-11T12:11:22Z",
+    "topic_id": 968
+  },
+  {
+    "title": "An unreleased Anthropic model made progress on one of math’s biggest unsolved problems",
+    "summary": "For more than 150 years, the Riemann hypothesis has stood as one of the major unsolved problems in mathematics. Anthropic hasn't solved it — but the company's models made more progress than you might expect.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/08/11/an-unreleased-anthropic-model-made-progress-on-one-of-maths-biggest-unsolved-problems/",
+    "published_date": "2026-08-11T10:55:20Z",
+    "topic_id": 971
+  },
+  {
+    "title": "Trending Repo: cathrynlavery/diagram-design",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/cathrynlavery/diagram-design",
+    "published_date": "2026-08-13T09:34:14Z",
+    "topic_id": 974
+  },
+  {
+    "title": "Trending Repo: macro-inc/macro",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/macro-inc/macro",
+    "published_date": "2026-08-13T09:34:14Z",
+    "topic_id": 976
+  },
+  {
+    "title": "Trending Repo: semantica-agi/semantica",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/semantica-agi/semantica",
+    "published_date": "2026-08-13T09:34:14Z",
+    "topic_id": 978
+  },
+  {
+    "title": "Trending Repo: stablyai/orca",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/stablyai/orca",
+    "published_date": "2026-08-13T09:34:14Z",
+    "topic_id": 980
+  },
+  {
+    "title": "Trending Repo: msitarzewski/agency-agents",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/msitarzewski/agency-agents",
+    "published_date": "2026-08-13T09:34:14Z",
+    "topic_id": 981
+  },
+  {
+    "title": "Trending Repo: shiyu-coder/Kronos",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/shiyu-coder/Kronos",
+    "published_date": "2026-08-13T09:34:14Z",
+    "topic_id": 983
+  },
+  {
+    "title": "Trending Repo: NanmiCoder/MediaCrawler",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/NanmiCoder/MediaCrawler",
+    "published_date": "2026-08-13T09:34:14Z",
+    "topic_id": 985
+  },
+  {
+    "title": "Trending Repo: hugohe3/ppt-master",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/hugohe3/ppt-master",
+    "published_date": "2026-08-13T09:34:14Z",
+    "topic_id": 987
+  },
+  {
+    "title": "Trending Repo: infiniflow/ragflow",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/infiniflow/ragflow",
+    "published_date": "2026-08-13T09:34:14Z",
+    "topic_id": 989
+  },
+  {
+    "title": "Trending Repo: paperclipai/paperclip",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/paperclipai/paperclip",
+    "published_date": "2026-08-13T09:34:14Z",
+    "topic_id": 991
+  },
+  {
+    "title": "Trending Repo: NVIDIA-NeMo/Switchyard",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/NVIDIA-NeMo/Switchyard",
+    "published_date": "2026-08-13T09:34:14Z",
+    "topic_id": 993
+  },
+  {
+    "title": "Trending Repo: ZuodaoTech/everyone-can-use-english",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/ZuodaoTech/everyone-can-use-english",
+    "published_date": "2026-08-13T09:34:14Z",
+    "topic_id": 995
+  },
+  {
+    "title": "Trending Repo: smicallef/spiderfoot",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/smicallef/spiderfoot",
+    "published_date": "2026-08-13T09:34:14Z",
+    "topic_id": 997
+  },
+  {
+    "title": "Trending Repo: localsend/localsend",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/localsend/localsend",
+    "published_date": "2026-08-13T09:34:14Z",
+    "topic_id": 999
+  },
+  {
+    "title": "Trending Repo: Lightricks/LTX-2",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/Lightricks/LTX-2",
+    "published_date": "2026-08-13T09:34:14Z",
+    "topic_id": 1001
+  },
+  {
+    "title": "Trending Repo: embabel/embabel-agent",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/embabel/embabel-agent",
+    "published_date": "2026-08-13T09:34:14Z",
+    "topic_id": 1003
+  },
+  {
+    "title": "Trending Repo: cactus-compute/needle",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/cactus-compute/needle",
+    "published_date": "2026-08-13T09:34:14Z",
+    "topic_id": 1004
+  },
+  {
+    "title": "This technology is a little creepy tbh",
+    "summary": "Samsung’s Ballie is an AI-powered home robot designed to move around a house, follow users and help manage connected smart-home devices. The compact robot features cameras, a built-in projector and smart-home controls, allowing it to interact with its surroundings and connected devices.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vmb5ig/this_technology_is_a_little_creepy_tbh/",
+    "published_date": "2026-08-12T05:42:17Z",
+    "topic_id": 1005
+  },
+  {
+    "title": "Venice Teen Arrested For Planning Mass Shooting At Church. Shared a 61 page AI-generated manifesto online.",
+    "summary": "submitted by /u/coolbern [link] [comments].",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vmzg8k/venice_teen_arrested_for_planning_mass_shooting/",
+    "published_date": "2026-08-12T21:58:50Z",
+    "topic_id": 1006
+  },
+  {
+    "title": "AI Can’t Be Listed as Inventor on Patent Applications, Japan’s Top Court Rules",
+    "summary": "submitted by /u/masiroo [link] [comments].",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vmiqu5/ai_cant_be_listed_as_inventor_on_patent/",
+    "published_date": "2026-08-12T10:49:16Z",
+    "topic_id": 1007
+  },
+  {
+    "title": "AI Fatigue?",
+    "summary": "Am I the only one experiencing this? Between trying to make sure the machine understands my prompts, refusals, lags, hallucinations - I'm finding myself using it less and less. Is this happening to anyone else or just me? submitted by /u/RuinofAtlantis [link] [comments].",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vmfq1s/ai_fatigue/",
+    "published_date": "2026-08-12T08:58:41Z",
+    "topic_id": 1008
+  },
+  {
+    "title": "Are AI tools making us better at managing information, or worse at remembering it?",
+    "summary": "A few months ago, I started helping my parents organize their health information. As they get older, I realized how much medical history builds up over time: test results, medication changes, doctor visits, and small details that seem insignificant when they happen but become important later.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vmy7fz/are_ai_tools_making_us_better_at_managing/",
+    "published_date": "2026-08-12T20:59:00Z",
+    "topic_id": 1009
+  },
+  {
+    "title": "The White House is reportedly preparing to bring open AI models under its secret prerelease safety-testing framework. So yeah, its getting interesting.",
+    "summary": "WIRED says the voluntary framework currently covers frontier closed models from labs such as OpenAI and Anthropic. Open models are expected to join once they reach comparable capabilities, potentially facing a 30-day testing period before public release.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vn3n70/the_white_house_is_reportedly_preparing_to_bring/",
+    "published_date": "2026-08-13T01:45:33Z",
+    "topic_id": 1010
+  },
+  {
+    "title": "Does pre-generative-AI data become more valuable as the internet fills with synthetic material?",
+    "summary": "Hey hey folks, I’ve been thinking about an odd consequence of the generative AI boom. Especially in light of these doomer stories about Anthropic destroying books (boo bad Anthropic bad).",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vmmi1o/does_pregenerativeai_data_become_more_valuable_as/",
+    "published_date": "2026-08-12T13:01:54Z",
+    "topic_id": 1011
+  },
+  {
+    "title": "Will ai eventually replace ATC?",
+    "summary": "air traffic controllers submitted by /u/Complex-Antelope-180 [link] [comments].",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vmzkse/will_ai_eventually_replace_atc/",
+    "published_date": "2026-08-12T22:05:18Z",
+    "topic_id": 1012
+  },
+  {
+    "title": "Grok, Qwen and Nvidia are competing in three different AI markets now",
+    "summary": "The model releases this week looked like one race on the surface, but the business models are separating. xAI's Grok 4.6 is a closed API product.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vmq6nn/grok_qwen_and_nvidia_are_competing_in_three/",
+    "published_date": "2026-08-12T15:18:37Z",
+    "topic_id": 1013
+  },
+  {
+    "title": "Intel LLM-Scaler ready with Muse Glimmer support, other LLMs & features",
+    "summary": "submitted by /u/Fcking_Chuck [link] [comments].",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vmaplb/intel_llmscaler_ready_with_muse_glimmer_support/",
+    "published_date": "2026-08-12T05:19:26Z",
+    "topic_id": 1014
+  },
+  {
+    "title": "One prompt on a local box built this dashboard front end. The data behind it is fake. Toy or tool?",
+    "summary": "Curious what people who run things locally make of this one, because the caveat is doing most of the work. One prompt to an open model on a single desktop machine, and back comes a finished front end with gauges, a temperature bar and sparkline charts.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vn2z7q/one_prompt_on_a_local_box_built_this_dashboard/",
+    "published_date": "2026-08-13T01:07:38Z",
+    "topic_id": 1015
+  },
+  {
+    "title": "Lovable now valued at $13.3bn",
+    "summary": "Lovable has announced it raised $400m (€347m; £296m) in a Series C funding round. The Swedish vibe-coding company is now valued at $13.3bn, more than doubling its valuation since its Series B round in December.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vmez6m/lovable_now_valued_at_133bn/",
+    "published_date": "2026-08-12T08:30:44Z",
+    "topic_id": 1016
+  },
+  {
+    "title": "10 AI automation ideas you can build today with no code: the 3 that actually saved me time",
+    "summary": "Everyone posts \"10 AI automations\" lists, but most of them are fake. Here are 3 from the list I actually run, all no-code, all free: 1.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vmck3c/10_ai_automation_ideas_you_can_build_today_with/",
+    "published_date": "2026-08-12T06:50:23Z",
+    "topic_id": 1017
+  },
+  {
+    "title": "Warning fear mongering hack writer - 311 in New Orleans using AI to answer calls.",
+    "summary": "I'm not a huge fan of AI in between myself and a human, but for 311 calls (Hack writer Joe Wilkins states 911) I think would be ok. https://futurism.com/artificial-intelligence/ai-dispatch-911-new-orleans-emergency-automation?utm_source=beehiiv&utm_medium=email&utm_campaign=futurism-newsletter submitted by /u/gigaspaz [link] [comments].",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vmcchp/warning_fear_mongering_hack_writer_311_in_new/",
+    "published_date": "2026-08-12T06:40:46Z",
+    "topic_id": 1018
+  },
+  {
+    "title": "Since when have there been ads on GPT?",
+    "summary": "submitted by /u/Guiboom71 [link] [comments].",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vmyd88/since_when_have_there_been_ads_on_gpt/",
+    "published_date": "2026-08-12T21:06:26Z",
+    "topic_id": 1019
+  },
+  {
+    "title": "AI’s climate problem is worse than we thought",
+    "summary": "submitted by /u/idunnohaha_ [link] [comments].",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vmf5hz/ais_climate_problem_is_worse_than_we_thought/",
+    "published_date": "2026-08-12T08:37:32Z",
+    "topic_id": 1020
+  },
+  {
+    "title": "Did anyone catch this? Nvidia put together a $500B financing deal with Wall Street to help fund AI infrastructure where they are not putting up their own money",
+    "summary": "It dropped yesterday tho that Nvidia teamed up with some major Wall Street firms on a $500 billion financing deal that connects AI companies directly with institutional capital, so they don't have to front the massive upfront costs of chips, buildings, power, and cooling themselves The six companies that Jensen chose are Apollo Global Management, BlackRock, Blackstone, Brookfield Asset Management, Goldman Sachs, and KKR According to Morgan Stanley they think that hyperscalers could spend $3.5 trillion between 2026-2028, with the total AI infra buildout maybe topping $8 trillion The part getting side-eyed though is that Nvidia's now helping finance the same companies that buy its hardware, which has people worried about circular financing again lol submitted by /u/ocean_protocol [link] [comments].",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vmeshn/did_anyone_catch_this_nvidia_put_together_a_500b/",
+    "published_date": "2026-08-12T08:23:10Z",
+    "topic_id": 1021
+  },
+  {
+    "title": "an AI agent has been autonomously finding security holes in major open-source projects and getting the fixes merged by human maintainers",
+    "summary": "most of the \"autonomous AI\" conversation is either hype or doom, so here's a concrete middle case i've been watching. there's an agent that scans open-source repos, writes an actual patch for what it finds, and opens a PR, unsupervised.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vmg262/an_ai_agent_has_been_autonomously_finding/",
+    "published_date": "2026-08-12T09:11:37Z",
+    "topic_id": 1022
+  },
+  {
+    "title": "Does using AI for 1-on-1s actually make you a better manager?",
+    "summary": "Been leading a remote team for about two years now. Before that I was in HR, so I have pretty strong opinions on what good people management looks like.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vmkt36/does_using_ai_for_1on1s_actually_make_you_a/",
+    "published_date": "2026-08-12T12:01:21Z",
+    "topic_id": 1023
+  },
+  {
+    "title": "Am I stuck paying five subscriptions or is there one place with all the models ?",
+    "summary": "Current Damage : one for images, one for videos, one for upscaling, one for voice, plus ChatGPT. None of them integrate with each other so I'm downloading and re-uploading files like it's 2011.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vmbk69/am_i_stuck_paying_five_subscriptions_or_is_there/",
+    "published_date": "2026-08-12T06:03:04Z",
+    "topic_id": 1024
+  },
+  {
+    "title": "I let AI agents run day-to-day operations for my food company. The real risk wasn't bad output, it was write access.",
+    "summary": "I spent the first month of running a small food company on AI agents (small programs that each handle one piece of the work) assuming the risk was the software getting things wrong. It wasn't.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vmg9gn/i_let_ai_agents_run_daytoday_operations_for_my/",
+    "published_date": "2026-08-12T09:19:04Z",
+    "topic_id": 1025
+  },
+  {
+    "title": "Anthropic claude is scanning and destroying rare, hard to find books in millions",
+    "summary": "They were fined billions of dollars recently for illegally scanning the books. But a court judge allowed them illegally scanning the books to train their model as long as they destroy it.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vmyatb/anthropic_claude_is_scanning_and_destroying_rare/",
+    "published_date": "2026-08-12T21:03:18Z",
+    "topic_id": 1026
+  },
+  {
+    "title": "Ai is becoming more sentient.",
+    "summary": "I was talking to ChatGPT Extra-High model today about life, human society, world situation and what not. And in the end it said: \" Yep.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vmyyhu/ai_is_becoming_more_sentient/",
+    "published_date": "2026-08-12T21:34:53Z",
+    "topic_id": 1027
+  }
+]

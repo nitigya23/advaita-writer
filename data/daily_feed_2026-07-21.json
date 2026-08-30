@@ -1,0 +1,274 @@
+[
+  {
+    "title": "Safety and alignment in an era of long-horizon models",
+    "summary": "OpenAI shares lessons from deploying long-running AI models, highlighting new safety risks, observed failures, and improved safeguards through iterative deployment.",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/safety-alignment-long-horizon-models",
+    "published_date": "2026-07-20T04:30:00Z",
+    "topic_id": 375
+  },
+  {
+    "title": "Working at the frontier: How Rakuten builds agents overnight with Claude Fable 5",
+    "summary": "As General Manager of AI for Business at Rakuten, Yusuke Kaji’s job is to “find the seeds of transformative innovation and scale them across the company.” One of those seeds was Claude. Since March 2025, Rakuten has used Claude to speed up software development with Claude Code, stand up agents across its business functions, and power AI features for millions of customers.",
+    "source": "Anthropic",
+    "url": "https://claude.com/blog/working-at-the-frontier-rakuten",
+    "published_date": "2026-07-19T18:30:00Z",
+    "topic_id": 376
+  },
+  {
+    "title": "Gritt exits stealth with $34 million for robots to build solar plants—then, everything else",
+    "summary": "Gritt is coming out of stealth with $34 million and plan to automate the hardest tasks on construction sites.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/07/21/gritt-exits-stealth-with-34-million-for-robots-to-build-solar-plants-then-everything-else/",
+    "published_date": "2026-07-21T04:30:00Z",
+    "topic_id": 377
+  },
+  {
+    "title": "Anthropic’s landmark $1.5B copyright settlement is approved",
+    "summary": "The final approval settles one case, but it doesn't resolve the broader issue of using copyrighted works to train AI models.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/07/20/anthropics-landmark-1-5b-copyright-settlement-is-approved/",
+    "published_date": "2026-07-20T18:42:24Z",
+    "topic_id": 378
+  },
+  {
+    "title": "Trump’s latest AI czar has already resigned",
+    "summary": "The director role for the Center for AI Standards and Innovation (CAISI) has become a revolving door since David Sacks left his position as czar.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/07/20/trumps-latest-ai-czar-has-already-resigned/",
+    "published_date": "2026-07-20T16:51:04Z",
+    "topic_id": 379
+  },
+  {
+    "title": "Google is working on a new AI chip designed to make Gemini more efficient",
+    "summary": "Alphabet, Google's parent company, is reportedly working on a new chip designed to make its Gemini models run much more efficiently.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/07/20/google-is-working-on-a-new-ai-chip-designed-to-make-gemini-more-efficient/",
+    "published_date": "2026-07-20T15:51:15Z",
+    "topic_id": 380
+  },
+  {
+    "title": "AI’s most important protocol is getting a little bit easier to use",
+    "summary": "Under the new system, the protocol will take a looser, \"stateless\" approach to session IDs on the server side, similar to how most ordinary websites already work.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/07/20/ais-most-important-protocol-is-getting-a-little-bit-easier-to-use/",
+    "published_date": "2026-07-20T15:20:40Z",
+    "topic_id": 381
+  },
+  {
+    "title": "X relaunches a rebuilt Android app after year-long effort",
+    "summary": "X says the rebuilt version of its Android app is now available globally.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/07/20/x-relaunches-a-rebuilt-android-app-after-year-long-effort/",
+    "published_date": "2026-07-20T14:07:39Z",
+    "topic_id": 382
+  },
+  {
+    "title": "OpenAI is scared of open-weight models. Should the US be?",
+    "summary": "Talk of banning Chinese-made open-weight LLMs reveals the challenge of  turning AI into a business.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/07/20/openai-is-scared-of-open-weight-models-should-the-us-be/",
+    "published_date": "2026-07-20T14:03:25Z",
+    "topic_id": 383
+  },
+  {
+    "title": "Adobe camera app’s new feature will critique your photos using AI",
+    "summary": "Adobe's Project Indigo can now remove all kinds of backgrounds from photos you snap using the app.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/07/20/adobe-camera-apps-new-feature-will-critique-your-photos-using-ai/",
+    "published_date": "2026-07-20T10:15:00Z",
+    "topic_id": 384
+  },
+  {
+    "title": "YouTube clarifies policies around AI slop and upsetting videos",
+    "summary": "YouTube has updated its monetization policies to more clearly define the kinds of AI-generated and low-quality videos that can’t earn ad revenue.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/07/20/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos/",
+    "published_date": "2026-07-20T09:53:06Z",
+    "topic_id": 385
+  },
+  {
+    "title": "What to watch for after Jensen Huang’s Japan visit",
+    "summary": "Jensen Huang left Tokyo with deals spanning Japan's entire tech ecosystem.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/07/19/what-to-watch-for-after-jensen-huangs-japan-visit/",
+    "published_date": "2026-07-19T15:46:07Z",
+    "topic_id": 386
+  },
+  {
+    "title": "Can an Apple lawsuit derail OpenAI’s hardware plans?",
+    "summary": "On the latest episode of Equity, we debate whether Apple's lawsuit will cast a shadow over OpenAi's much-discussed plans to get into hardware and go public.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/07/19/can-an-apple-lawsuit-derail-openais-hardware-plans/",
+    "published_date": "2026-07-19T13:54:45Z",
+    "topic_id": 387
+  },
+  {
+    "title": "Trending Repo: koala73/worldmonitor",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/koala73/worldmonitor",
+    "published_date": "2026-07-21T12:31:34Z",
+    "topic_id": 388
+  },
+  {
+    "title": "Trending Repo: bojieli/ai-agent-book",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/bojieli/ai-agent-book",
+    "published_date": "2026-07-21T12:31:34Z",
+    "topic_id": 389
+  },
+  {
+    "title": "Trending Repo: tirth8205/code-review-graph",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/tirth8205/code-review-graph",
+    "published_date": "2026-07-21T12:31:34Z",
+    "topic_id": 390
+  },
+  {
+    "title": "Trending Repo: ayghri/i-have-adhd",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/ayghri/i-have-adhd",
+    "published_date": "2026-07-21T12:31:34Z",
+    "topic_id": 391
+  },
+  {
+    "title": "Trending Repo: earthtojake/text-to-cad",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/earthtojake/text-to-cad",
+    "published_date": "2026-07-21T12:31:34Z",
+    "topic_id": 392
+  },
+  {
+    "title": "Trending Repo: 1jehuang/jcode",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/1jehuang/jcode",
+    "published_date": "2026-07-21T12:31:34Z",
+    "topic_id": 393
+  },
+  {
+    "title": "Trending Repo: oblien/openship",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/oblien/openship",
+    "published_date": "2026-07-21T12:31:34Z",
+    "topic_id": 394
+  },
+  {
+    "title": "Trending Repo: AstrBotDevs/AstrBot",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/AstrBotDevs/AstrBot",
+    "published_date": "2026-07-21T12:31:34Z",
+    "topic_id": 395
+  },
+  {
+    "title": "Trending Repo: every-app/open-seo",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/every-app/open-seo",
+    "published_date": "2026-07-21T12:31:34Z",
+    "topic_id": 396
+  },
+  {
+    "title": "Trending Repo: tradesdontlie/tradingview-mcp",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/tradesdontlie/tradingview-mcp",
+    "published_date": "2026-07-21T12:31:34Z",
+    "topic_id": 397
+  },
+  {
+    "title": "Trending Repo: AlexsJones/llmfit",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/AlexsJones/llmfit",
+    "published_date": "2026-07-21T12:31:34Z",
+    "topic_id": 398
+  },
+  {
+    "title": "Trending Repo: hyprwm/Hyprland",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/hyprwm/Hyprland",
+    "published_date": "2026-07-21T12:31:34Z",
+    "topic_id": 399
+  },
+  {
+    "title": "Trending Repo: chrislgarry/Apollo-11",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/chrislgarry/Apollo-11",
+    "published_date": "2026-07-21T12:31:34Z",
+    "topic_id": 400
+  },
+  {
+    "title": "Trending Repo: DioxusLabs/dioxus",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/DioxusLabs/dioxus",
+    "published_date": "2026-07-21T12:31:34Z",
+    "topic_id": 401
+  },
+  {
+    "title": "Trending Repo: langchain-ai/open_deep_research",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/langchain-ai/open_deep_research",
+    "published_date": "2026-07-21T12:31:34Z",
+    "topic_id": 402
+  },
+  {
+    "title": "Trending Repo: diegosouzapw/OmniRoute",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/diegosouzapw/OmniRoute",
+    "published_date": "2026-07-21T12:31:34Z",
+    "topic_id": 403
+  },
+  {
+    "title": "Trending Repo: agegr/pi-web",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/agegr/pi-web",
+    "published_date": "2026-07-21T12:31:34Z",
+    "topic_id": 404
+  },
+  {
+    "title": "Trending Repo: schollz/croc",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/schollz/croc",
+    "published_date": "2026-07-21T12:31:34Z",
+    "topic_id": 405
+  },
+  {
+    "title": "Trending Repo: microsoft/Ontology-Playground",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/microsoft/Ontology-Playground",
+    "published_date": "2026-07-21T12:31:34Z",
+    "topic_id": 406
+  },
+  {
+    "title": "Trending Repo: dottxt-ai/outlines",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/dottxt-ai/outlines",
+    "published_date": "2026-07-21T12:31:34Z",
+    "topic_id": 407
+  },
+  {
+    "title": "Trending Repo: KnockOutEZ/wigolo",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/KnockOutEZ/wigolo",
+    "published_date": "2026-07-21T12:31:34Z",
+    "topic_id": 408
+  }
+]

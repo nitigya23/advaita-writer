@@ -1,0 +1,66 @@
+[
+  {
+    "rank": 1,
+    "score": 92.5,
+    "title": "An AI agent startup just let its agent run its $100M fundraise",
+    "summary": "Lyzr, a startup that builds AI agents for enterprises, used its own AI agent to raise a $100 million round — proof, evidently, that the product actually works.",
+    "source_url": "https://techcrunch.com/2026/07/09/an-ai-agent-startup-just-let-its-agent-run-its-100-million-fundraise/",
+    "content_pillar": "Case Study",
+    "angle": "This is a powerful proof-of-concept for AI agents in high-stakes business operations. The post should argue that if an AI agent can successfully manage a $100M fundraise, it can handle critical enterprise workflows, making a compelling case for SMEs to adopt AI automation now.",
+    "post": "Hook: Lyzr just let its AI agent handle a $100M fundraise. It worked. So, what’s still holding *your* business back?\n\nInsight: This isn’t a demo or a sandbox trial. Lyzr used its own product to negotiate and close a real, nine-figure funding round. The agent didn't just schedule meetings—it orchestrated a capital-critical process, proving that AI can own high-stakes outcomes, not just low-risk tasks.\n\nWhy it matters: If an agent can manage a $100M fundraise—a process loaded with due diligence, pricing pressure, and strategic nuance—it can absolutely run procurement workflows, vendor negotiations, or loan applications for your SME. The barrier isn’t capability anymore; it’s trust and willingness to delegate.\n\nAdvaita perspective: At Advaita, we call this \"proof of concept by action.\" Stop waiting for perfect. Start piloting an agent on one bottleneck process in your operations—the one where human error costs you most.\n\nCTA: What’s the first high-stakes workflow you would let an AI agent pilot in your firm this quarter?",
+    "topic_id": null,
+    "draft_id": null,
+    "brand_check": {
+      "verdict": "PASS",
+      "reasoning": "The draft is strongly aligned with Advaita's 'AI + Automation + Applied Innovation' positioning, using a concrete, high-stakes example to challenge businesses to move from theory to action, and it avoids being generic or overly promotional."
+    }
+  },
+  {
+    "rank": 2,
+    "score": 88.0,
+    "title": "Hugging Face’s CEO on why companies are done renting their AI",
+    "summary": "Open source AI is booming, according to Hugging Face CEO Clem Delangue. The company has grown into something like a GitHub for AI in recent years, where AI builders can share and download open models and datasets, now used by roughly half the Fortune 500.",
+    "source_url": "https://techcrunch.com/2026/07/10/hugging-faces-ceo-on-why-companies-are-done-renting-their-ai/",
+    "content_pillar": "AI News",
+    "angle": "The shift from renting proprietary AI to owning open-source models is a strategic move for SMEs and enterprises seeking cost efficiency and customization. This post will argue that open-source AI levels the playing field, enabling smaller players to compete with tech giants.",
+    "post": "Hook: Half the Fortune 500 is now building, not just renting, their AI.\n\nInsight: Hugging Face’s CEO confirms that open-source AI has crossed a tipping point. Companies are moving beyond expensive API calls toward owning models they can customize, control, and deploy on their own terms. This isn’t a trend — it’s a fundamental shift in AI economics.\n\nWhy it matters: For SMEs and enterprises, renting proprietary AI locks them into vendor pricing and generic outputs. Open-source models offer a cost-efficient alternative that lets them fine-tune on proprietary data, reduce ongoing token costs, and build competitive moats. Smaller players can now match the customization that once only tech giants could afford.\n\nAdvaita perspective: The playing field is leveling fastest for those who treat AI as a buildable asset, not a rented service. Adopting open-source models requires new engineering and governance muscle, but the ROI in agility and ownership is clear.\n\nCTA: Are you still renting AI, or building your own moat?",
+    "topic_id": null,
+    "draft_id": null,
+    "brand_check": {
+      "verdict": "PASS",
+      "reasoning": "The draft is highly aligned with Advaita's 'AI + Automation + Applied Innovation' positioning, offering a strong, non-generic insight about the shift from renting to owning AI, supported by the source's claim about Fortune 500 adoption, and avoids being overly promotional."
+    }
+  },
+  {
+    "rank": 3,
+    "score": 88.0,
+    "title": "OpenAI says GPT 5.6 is the ‘preferred model’ for Microsoft Copilot 365 amid breakup chatter",
+    "summary": "OpenAI's new family of models will continue to power Microsoft's suite of workplace and productivity apps.",
+    "source_url": "https://techcrunch.com/2026/07/09/openai-says-gpt-5-6-is-the-preferred-model-for-microsoft-copilot-amid-breakup-chatter/",
+    "content_pillar": "AI News",
+    "angle": "This news signals a deepening of the OpenAI-Microsoft partnership, which has direct implications for businesses relying on Copilot 365 for automation. The post should argue that this consolidation means enterprises can expect more seamless AI integration but also raises questions about vendor lock-in and the strategic risks of relying on a single AI provider.",
+    "post": "Hook: OpenAI deepens its Microsoft partnership even as breakup rumors swirl — here’s what it means for your enterprise AI strategy.\nInsight: GPT-5.6 being named the “preferred model” for Microsoft Copilot 365 signals more than just a technical update. It’s a strategic consolidation that locks both companies into a tighter integration loop, ensuring Copilot users get the latest OpenAI capabilities without interruption.\nWhy it matters: For businesses, this means more seamless, powerful automation across the Microsoft 365 suite — but it also deepens dependency on a single AI provider. The risk? If the partnership direction shifts or pricing models change, your workflows may lose flexibility.\nAdvaita perspective: Smart AI adoption isn’t just about picking the best model — it’s about architecting for optionality. Relying on a single AI backbone can accelerate short-term wins, but expose long-term operational risk if the partnership evolves.\nCTA: How is your team balancing AI innovation with provider dependency?",
+    "topic_id": null,
+    "draft_id": null,
+    "brand_check": {
+      "verdict": "PASS",
+      "reasoning": "The draft is highly aligned with Advaita's 'AI + Automation + Applied Innovation' positioning, offering a non-generic, strategic insight about enterprise AI dependency rather than a superficial or salesy pitch. It builds on the source content with a clear, supported perspective on balancing innovation with provider risk."
+    }
+  },
+  {
+    "rank": 4,
+    "score": 88.0,
+    "title": "Can AI answer the $3 trillion question?",
+    "summary": "The AI ROI debate has returned and the numbers are even bigger, as are, perhaps, the consequences.",
+    "source_url": "https://techcrunch.com/2026/07/09/can-ai-answer-the-3-trillion-question/",
+    "content_pillar": "AI News",
+    "angle": "The $3 trillion question isn't just about cost—it's about rethinking how SMEs measure ROI in automation. We need to move beyond hype to practical, measurable outcomes.",
+    "post": "Hook: The $3 trillion question isn't about how much AI costs—it's about how you measure its return.\n\nInsight: Every new wave of AI brings a fresh round of ROI anxiety. The numbers are bigger, but the core tension is the same: hype-driven adoption versus outcomes that actually move the needle. For SMEs, the trap is thinking in absolutes—either transformational savings or a write-off—when the real answer lies in incremental, measurable gains in specific workflows.\n\nWhy it matters: Most SMEs lack the data infrastructure to track automation ROI in real-time, so they default to vague benchmarks or vendor pitches. This leads to over-investment in flashy tools and under-investment in the integration work that actually delivers value. The $3 trillion debate misses this: ROI isn't a number you find, it's a system you build.\n\nAdvaita perspective: We help clients design automation strategies where every outcome is measured against a business metric—not a headline. The goal isn't to answer the $3 trillion question; it's to ask better ones about your own operations.\n\nCTA: How is your organization tracking automation ROI today? We’d love to hear what metrics actually move the needle for your team.",
+    "topic_id": null,
+    "draft_id": null,
+    "brand_check": {
+      "verdict": "PASS",
+      "reasoning": "The draft is highly aligned with Advaita's 'AI + Automation + Applied Innovation' positioning, offering a specific, non-generic insight about ROI measurement for SMEs rather than a superficial or salesy pitch. It avoids unsupported claims by building on the source's theme of ROI debate without fabricating specifics, and it frames the CTA as a thoughtful question rather than a hard sell."
+    }
+  }
+]

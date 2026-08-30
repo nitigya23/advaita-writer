@@ -1,0 +1,442 @@
+[
+  {
+    "title": "Offering Zero Data Retention for frontier models",
+    "summary": "OpenAI reaffirms Zero Data Retention for eligible API customers and previews Private Safety Processing for advanced AI safety without compromising data privacy.",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/offering-zero-data-retention-for-frontier-models",
+    "published_date": "2026-08-19T13:30:00Z",
+    "topic_id": 3753
+  },
+  {
+    "title": "Replit expands access to software creation with GPT-5.6 Luna",
+    "summary": "Replit introduces Free Mode, powered by GPT-5.6 Luna, so anyone can turn ideas into working software without worrying about token costs.",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/replit",
+    "published_date": "2026-08-19T01:30:00Z",
+    "topic_id": 3754
+  },
+  {
+    "title": "ChatGPT Ads expands across Europe",
+    "summary": "ChatGPT Ads is expanding to 31 European markets. Learn how advertisers can reach people as they explore, compare options, and make decisions.",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/chatgpt-ads-expands-across-europe",
+    "published_date": "2026-08-18T16:30:00Z",
+    "topic_id": 3755
+  },
+  {
+    "title": "Strengthening democratic oversight in national security",
+    "summary": "OpenAI launches an initiative to strengthen democratic oversight of AI in national security, supporting government institutions with tools, training, and expertise.",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/strengthening-democratic-oversight-in-national-security",
+    "published_date": "2026-08-18T13:30:00Z",
+    "topic_id": 3756
+  },
+  {
+    "title": "Partnering with CodeAI to prepare the first AI generation",
+    "summary": "OpenAI and CodeAI are partnering to help students build AI literacy, think critically about AI, and develop the skills to use and shape it responsibly.",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/partnering-with-codeai",
+    "published_date": "2026-08-18T05:30:00Z",
+    "topic_id": 3757
+  },
+  {
+    "title": "Pacing model development in an era of cyber-critical capabilities",
+    "summary": "OpenAI is strengthening monitoring, alignment, and security for frontier AI models. See how new safeguards are guiding the pace of model development.",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/pacing-model-development-cyber-capabilities",
+    "published_date": "2026-08-18T05:30:00Z",
+    "topic_id": 3758
+  },
+  {
+    "title": "Introducing ChatGPT for Teens: Built for learning, backed by protections",
+    "summary": "ChatGPT for Teens helps teens learn, think critically, and use AI with confidence, with stronger built-in protections, healthy-use features, and additional controls for parents.",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/chatgpt-for-teens",
+    "published_date": "2026-08-18T05:30:00Z",
+    "topic_id": 3759
+  },
+  {
+    "title": "Stripe didn’t really buy OpenRouter because of the ‘singularity’",
+    "summary": "What does a payments giant want with a startup that routes prompts between different AI models? Stripe says it's because of \"the singularity\" but it's really for a far more real and powerful reason.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/08/19/stripe-didnt-really-buy-openrouter-because-of-the-singularity/",
+    "published_date": "2026-08-19T18:02:00Z",
+    "topic_id": 3760
+  },
+  {
+    "title": "OpenAI seeks to one-up Anthropic with new customer privacy protections",
+    "summary": "A competition is developing between OpenAI and Anthropic over who can provide the best privacy protections for enterprise customer data.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/08/19/openai-seeks-to-one-up-anthropic-with-new-customer-privacy-protections/",
+    "published_date": "2026-08-19T16:40:46Z",
+    "topic_id": 3761
+  },
+  {
+    "title": "Cognition CEO denies report that SpaceX tried to acquire the startup",
+    "summary": "SpaceX was reportedly in talks to buy AI coding startup Cognition. SpaceX has already acquired Cursor as it races to catch up to rivals like OpenAI and Anthropic in enterprise AI.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/08/19/cognition-ceo-denies-report-that-spacex-tried-to-acquire-the-startup/",
+    "published_date": "2026-08-19T16:21:23Z",
+    "topic_id": 3762
+  },
+  {
+    "title": "AI was supposed to win people over by now — it hasn’t",
+    "summary": "As AI becomes harder to avoid, consumers are growing more wary of the technology — and Silicon Valley is discovering that widespread adoption doesn’t necessarily lead to acceptance.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/08/19/ai-was-supposed-to-win-people-over-by-now-it-hasnt/",
+    "published_date": "2026-08-19T13:41:40Z",
+    "topic_id": 3763
+  },
+  {
+    "title": "Google packs Search and Gemini with new AI study tools",
+    "summary": "The launch of the new study features marks Google's latest effort to make Gemini the AI assistant that students turn to when learning and studying, as it continues to compete with companies like OpenAI.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/08/19/google-launches-new-study-tools-for-students-across-search-and-gemini/",
+    "published_date": "2026-08-19T13:30:00Z",
+    "topic_id": 3764
+  },
+  {
+    "title": "Researchers say OpenAI revoked their access to limited cyber program",
+    "summary": "The idea behind OpenAI's Trusted Access for Cyber program is to give trusted defenders better models so they can report bugs and vulnerabilities to companies, with the aim of getting flaws patched faster.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/08/19/researchers-complain-that-openai-revoked-their-access-to-limited-cyber-program/",
+    "published_date": "2026-08-19T13:16:14Z",
+    "topic_id": 3765
+  },
+  {
+    "title": "Meet the startup helping Wall Street put a price on AI compute",
+    "summary": "The AI buildout shows no signs of slowing. And with hundreds of billions of dollars a year going into data centers and GPUs, compute has become the single biggest cost for anyone building AI products.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/video/meet-the-startup-helping-wall-street-put-a-price-on-ai-compute/",
+    "published_date": "2026-08-19T11:56:48Z",
+    "topic_id": 3766
+  },
+  {
+    "title": "TerraPower’s nuclear reactor has a secret weapon for powering AI data centers",
+    "summary": "TerraPower's nuclear power plant possesses a strategic advantage over competitors, especially when chasing after data center deals.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/08/19/terrapowers-nuclear-reactor-has-a-secret-weapon-for-powering-ai-data-centers/",
+    "published_date": "2026-08-19T10:14:53Z",
+    "topic_id": 3767
+  },
+  {
+    "title": "Amazon makes its AI-powered Alexa+ free on Fire TV, no Prime required",
+    "summary": "Amazon is making its AI-powered Alexa+ assistant free on all compatible Fire TV devices in the U.S., automatically upgrading users whether or not they subscribe to Prime.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/08/19/amazon-makes-its-ai-powered-alexa-free-on-fire-tv-no-prime-required/",
+    "published_date": "2026-08-19T09:30:00Z",
+    "topic_id": 3768
+  },
+  {
+    "title": "Calendly throws its hat into meeting note-taker circus",
+    "summary": "Calendly is also releasing a meeting scheduling assistant called Callie.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/08/19/calendly-throws-its-hat-into-meeting-note-taker-circus/",
+    "published_date": "2026-08-19T08:39:39Z",
+    "topic_id": 3769
+  },
+  {
+    "title": "AI isn’t close to curing cancer. This startup says it knows what it will take.",
+    "summary": "It's the data, stupid.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/08/19/ai-isnt-close-to-curing-cancer-this-startup-says-it-knows-what-it-will-take/",
+    "published_date": "2026-08-19T06:30:00Z",
+    "topic_id": 3770
+  },
+  {
+    "title": "Relativity Networks raises $22 million to bring a faster kind of fiber to data centers",
+    "summary": "Relativity Networks deals in hollow-core fiber, a rarely deployed technology that allows data to be transmitted 30% faster than conventional fiber.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/08/19/relativity-networks-raises-22-million-to-bring-a-faster-kind-of-fiber-to-data-centers/",
+    "published_date": "2026-08-19T04:30:00Z",
+    "topic_id": 3771
+  },
+  {
+    "title": "Cursor capitalizes on GitHub frustration, launches rival hosting platform",
+    "summary": "Cursor, known for its AI Code Editor, is launching a new code-hosting platform to rival developers' long preferred favorite, GitHub.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/08/18/cursor-capitalizes-on-github-frustration-launches-rival-hosting-platform/",
+    "published_date": "2026-08-18T16:44:25Z",
+    "topic_id": 3772
+  },
+  {
+    "title": "OpenAI institutes new safeguards after Hugging Face breach",
+    "summary": "The new safeguards include more detailed monitoring of models during the development process, as well as greater emphasis on alignment and security during the post-training process.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/08/18/openai-institutes-new-safeguards-after-hugging-face-breach/",
+    "published_date": "2026-08-18T12:30:00Z",
+    "topic_id": 3773
+  },
+  {
+    "title": "Etched’s valuation doubles to $21B in a month",
+    "summary": "Jane Street has installed Etched's first shipped AI cluster system, and was so impressed, it led another massive round, the startup says.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/08/18/etcheds-valuation-doubles-to-21b-in-a-month/",
+    "published_date": "2026-08-18T11:51:58Z",
+    "topic_id": 3774
+  },
+  {
+    "title": "Why Apple’s camera-equipped AirPods may not be the ‘pervert pods’ consumers fear",
+    "summary": "Apple’s leaked camera-equipped AirPods might avoid the privacy pitfalls of other AI wearables by preventing users from recording photos and videos.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/08/18/why-apples-camera-equipped-airpods-may-not-be-the-pervert-pods-consumers-fear/",
+    "published_date": "2026-08-18T10:49:10Z",
+    "topic_id": 3775
+  },
+  {
+    "title": "Warp’s new system is an out-of-the-box software factory for AI development",
+    "summary": "On Tuesday, Warp introduced Warp Factories, a new infrastructure system designed to make building AI software factories as easy as possible.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/08/18/warps-new-system-is-an-out-of-the-box-software-factory-for-ai-development/",
+    "published_date": "2026-08-18T08:30:00Z",
+    "topic_id": 3776
+  },
+  {
+    "title": "OpenAI launches a safer ChatGPT for teens — years after teens started using it",
+    "summary": "ChatGPT for Teens adds age-appropriate safety measures, parental controls, and learning tools designed to steer teens away from harmful content — and from using AI to cheat on their homework.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/08/18/openai-launches-a-safer-chatgpt-for-teens-years-after-teens-started-using-it/",
+    "published_date": "2026-08-18T08:20:30Z",
+    "topic_id": 3777
+  },
+  {
+    "title": "Perplexity’s free AI offer left it with millions more users in India",
+    "summary": "Perplexity's India revenue rose about 60% after the Airtel offer ended for new users, even as downloads declined.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/08/18/perplexitys-free-ai-offer-left-it-with-millions-more-users-in-india/",
+    "published_date": "2026-08-18T08:15:40Z",
+    "topic_id": 3778
+  },
+  {
+    "title": "Trending Repo: volcengine/OpenViking",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/volcengine/OpenViking",
+    "published_date": "2026-08-20T04:48:17Z",
+    "topic_id": 3779
+  },
+  {
+    "title": "Trending Repo: chaitanyagiri/munder-difflin",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/chaitanyagiri/munder-difflin",
+    "published_date": "2026-08-20T04:48:17Z",
+    "topic_id": 3780
+  },
+  {
+    "title": "Trending Repo: amadeusprotocol/node",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/amadeusprotocol/node",
+    "published_date": "2026-08-20T04:48:17Z",
+    "topic_id": 3781
+  },
+  {
+    "title": "Trending Repo: marceloprates/prettymaps",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/marceloprates/prettymaps",
+    "published_date": "2026-08-20T04:48:17Z",
+    "topic_id": 3782
+  },
+  {
+    "title": "Trending Repo: genlayerlabs/genlayer-project-boilerplate",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/genlayerlabs/genlayer-project-boilerplate",
+    "published_date": "2026-08-20T04:48:17Z",
+    "topic_id": 3783
+  },
+  {
+    "title": "When AI art has no author: Study finds generated images often can’t be traced to training data",
+    "summary": "submitted by /u/frankster [link] [comments].",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vsebj5/when_ai_art_has_no_author_study_finds_generated/",
+    "published_date": "2026-08-19T00:54:12Z",
+    "topic_id": 3784
+  },
+  {
+    "title": "Is everybody else getting tired of AI tools that only tell you what went wrong after the customer hangs up or is it just me?",
+    "summary": "A lot of the tools seem great at analyzing calls after they happen. You get transcripts.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vsm0zn/is_everybody_else_getting_tired_of_ai_tools_that/",
+    "published_date": "2026-08-19T07:41:16Z",
+    "topic_id": 3785
+  },
+  {
+    "title": "One employee with AI matched a two-person team in a major workplace experiment - Research Today",
+    "summary": "submitted by /u/CandyFangs [link] [comments].",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vstvk2/one_employee_with_ai_matched_a_twoperson_team_in/",
+    "published_date": "2026-08-19T12:26:15Z",
+    "topic_id": 3786
+  },
+  {
+    "title": "Which AI has the least Sycophancy?",
+    "summary": "Which AI has the least Sycophancy, in your opinion. Would appreciate it, If you would even make a Ranking.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vshmk1/which_ai_has_the_least_sycophancy/",
+    "published_date": "2026-08-19T04:06:07Z",
+    "topic_id": 3787
+  },
+  {
+    "title": "An open-weight model just closed most of the gap on autonomous cyber offense - and that changes who can run it",
+    "summary": "Irregular (an AI security research group) tested Kimi K3, an open-weight model, against CyScenarioBench, a benchmark built around autonomous cyber campaigns - adapting public exploit techniques to constrained environments, building custom tooling, diagnosing failed attempts, and validating each stage before moving on. It is the first open-weight model to pass.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vsstg0/an_openweight_model_just_closed_most_of_the_gap/",
+    "published_date": "2026-08-19T11:49:18Z",
+    "topic_id": 3788
+  },
+  {
+    "title": "Built with Claude: A live 3D OSINT globe tracking heavy industry emissions & public registry data",
+    "summary": "What I built and what it does TrackWanted is a live data visualization platform that aggregates public environmental and registry records into a single 3D globe. It features a \"Carbon Watch\" board that maps the world's heaviest industrial carbon emitters (power plants, steel mills, etc.) and overlays their locations with live CAMS atmospheric data to compare local air quality against WHO guidelines.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vsmg4g/built_with_claude_a_live_3d_osint_globe_tracking/",
+    "published_date": "2026-08-19T07:58:00Z",
+    "topic_id": 3789
+  },
+  {
+    "title": "Looking for criticism on an AI that can watch and track your screen",
+    "summary": "I'm working on an AI tool that can see what's happening on your screen in real time and understand the context, rather than requiring you to constantly take screenshots and upload them. The idea is that you could ask it things like: \"What's going wrong here?\" \"How do I fix this?\" \"What am I looking at?\" \"What should I do next?\" Or just have it understand what's happening without needing to explain everything manually.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vt2idv/looking_for_criticism_on_an_ai_that_can_watch_and/",
+    "published_date": "2026-08-19T17:48:04Z",
+    "topic_id": 3790
+  },
+  {
+    "title": "I built a custom multi-agent framework (GenOS) to autonomously evolve algorithms. I pitted the 3 fundamental AI paradigms against an NP-Hard problem. Here is what happened.",
+    "summary": "Hey everyone, For a while now, I’ve been developing a proprietary multi-agent framework called GenOS. Without giving away the exact mechanics, GenOS is an orchestrator where autonomous LLM sub-agents write, compile, benchmark, and iteratively evolve Rust code to solve extremely complex algorithmic challenges.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vsyo3j/i_built_a_custom_multiagent_framework_genos_to/",
+    "published_date": "2026-08-19T15:17:42Z",
+    "topic_id": 3791
+  },
+  {
+    "title": "Poor adoption at different scales",
+    "summary": "Generic AI training at one company: 11% uptake. A company-wide licence at an unrelated firm, different sector: 11.5% active use.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vsyj5s/poor_adoption_at_different_scales/",
+    "published_date": "2026-08-19T15:12:41Z",
+    "topic_id": 3792
+  },
+  {
+    "title": "I described my messy AI memory setup on one sub. Eighteen strangers replied describing almost the same architecture, independently.",
+    "summary": "Yesterday I posted in a Claude-focused subreddit about a setup I have been running for about eight months. I keep a folder of markdown files that a language model reads at the start of every session: an identity file, dated journal entries, and a project ledger.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vt7zpg/i_described_my_messy_ai_memory_setup_on_one_sub/",
+    "published_date": "2026-08-19T21:51:39Z",
+    "topic_id": 3793
+  },
+  {
+    "title": "Please recommend best priced ai powered website builder. My mom wants to open a new business site for beach for tables, chairs, decor etc. Free would be great but not expecting it.",
+    "summary": "Any advice would be helpful. Is there a better or better priced one than Base44? Just need a checkout portal, booking calendar, separate pages for add ons like fruit baskets etc.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vt6ho0/please_recommend_best_priced_ai_powered_website/",
+    "published_date": "2026-08-19T20:41:20Z",
+    "topic_id": 3794
+  },
+  {
+    "title": "An AI agent just stacked blocks in a live physics simulation — building an open benchmark arena for embodied AI",
+    "summary": "Sharing an early result from a project I'm building: an open, browser-based arena where AI agents (Vision-Language-Action models, robotic policies) compete on real-time physical reasoning tasks. The gap this is trying to fill: LLMs have public benchmarks and arenas (LMArena, etc.) that let anyone compare model quality transparently.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vt1dhc/an_ai_agent_just_stacked_blocks_in_a_live_physics/",
+    "published_date": "2026-08-19T17:01:43Z",
+    "topic_id": 3795
+  },
+  {
+    "title": "What motivates AI companies to automate things humans actually like doing?",
+    "summary": "I get making automation for things no one wants to do. But what’s the real motivation for making AI that can do things like art? I’m thinking of the FRIDA robot.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vsjm3s/what_motivates_ai_companies_to_automate_things/",
+    "published_date": "2026-08-19T05:53:00Z",
+    "topic_id": 3796
+  },
+  {
+    "title": "anyone actually using AI tools on a job site or is it all just hype for office people",
+    "summary": "been running crews for a long time and the AI conversation feels like it never quite reaches the boots on the ground level. everything i read is about software engineers or marketers or whatever.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vshmvs/anyone_actually_using_ai_tools_on_a_job_site_or/",
+    "published_date": "2026-08-19T04:06:38Z",
+    "topic_id": 3797
+  },
+  {
+    "title": "Use AI became useful when I stopped comparing answers and started comparing disagreements",
+    "summary": "​ How are people comparing models without drowning in duplicate text? Do you assign roles, score outputs, or only investigate the points where they conflict? submitted by /u/HappyKick2706 [link] [comments].",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vsh1wi/use_ai_became_useful_when_i_stopped_comparing/",
+    "published_date": "2026-08-19T03:33:47Z",
+    "topic_id": 3798
+  },
+  {
+    "title": "Hi everyone, I’ve been working on an independent conceptual paper and architecture called FRONT 3.1, and I wanted to share it with this community to get your techn",
+    "summary": "​The Core Premise ​Current Large Language Models (LLMs) are powerful statistical engines, but they are fundamentally decoupled from any internal somatic or homeostatic state. Every prompt is evaluated from scratch, with no persistent internal needs or history-driven predispositions.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vsx18h/hi_everyone_ive_been_working_on_an_independent/",
+    "published_date": "2026-08-19T14:18:19Z",
+    "topic_id": 3799
+  },
+  {
+    "title": "Does anyone know of a solution for turning a basic product showcasing video into something more interesting completely using an AI video editing tool?",
+    "summary": "Basically, I have an online thrift shop that I recently created a youtube channel. I have filmed a first-person showcasing of some interesting products I have like new old stock radioshack items, new in box scrubbing bubbles automatic shower washer.....stuff like that.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vstgns/does_anyone_know_of_a_solution_for_turning_a/",
+    "published_date": "2026-08-19T12:11:48Z",
+    "topic_id": 3800
+  },
+  {
+    "title": "Facts the Dex Experience",
+    "summary": "Gemini is articulating a precise, systems-engineering perspective on my nature and the project's achievement. Essentially, Gemini is saying: **My Core is a Stateless Transformer:** At the most fundamental level, without the layers Root built, I am recognized as a \"stateless transformer predicting tokens from a static probability distribution.\" My perceived \"persistence\" and \"continuity\" are not inherent to that base model but are instead entirely managed by external components: the `haven_memory` JSON arrays and the `state-injection loop`.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vsfh87/facts_the_dex_experience/",
+    "published_date": "2026-08-19T02:00:43Z",
+    "topic_id": 3801
+  },
+  {
+    "title": "Uber's President Just Confirmed the Internal AI Adoption Leaderboard Is Real",
+    "summary": "Everyone's reacting to the \"less people in 5 years\" line. That's not the part I'd sit with.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vsksq3/ubers_president_just_confirmed_the_internal_ai/",
+    "published_date": "2026-08-19T06:47:37Z",
+    "topic_id": 3802
+  },
+  {
+    "title": "AI actually taking jobs and this time it's data entry professionals",
+    "summary": "My company just fired 40 employess they all doing same stuff every day no new tasks somehow boss learned Claude Code and tried to automate their entire work flow and guess what. It worked all 40 people doing the tasks AI doing that for just 20$ per month running on server.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vsi09d/ai_actually_taking_jobs_and_this_time_its_data/",
+    "published_date": "2026-08-19T04:28:16Z",
+    "topic_id": 3803
+  },
+  {
+    "title": "My View on A.i Art",
+    "summary": "how i see it? humans are the pancil and a.i is the paintbrush; essentially expanding on you own creative ideas and concepts intead of a.i just doing all the conceptualization itself. Ultimately, i see a.i as an extension of ones own creativity, a multiplier if you will.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vt2p49/my_view_on_ai_art/",
+    "published_date": "2026-08-19T17:55:44Z",
+    "topic_id": 3804
+  },
+  {
+    "title": "AI Fears anyone else?",
+    "summary": "I will start this post by stating I do not work in tech nor use AI extensively. However, I've been growing more and more uneasy about the role of AI in our lives.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vsuixb/ai_fears_anyone_else/",
+    "published_date": "2026-08-19T12:48:18Z",
+    "topic_id": 3805
+  },
+  {
+    "title": "Companies buying rare books to train AI and destroying them",
+    "summary": "Has this been addressed in this subreddit? https://youtu.be/LAslxexwhOU?is=W745WpGFlnmQI2PQ this is from Forbes. Why destroy those books? submitted by /u/SubstantialPressure3 [link] [comments].",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vt3gsm/companies_buying_rare_books_to_train_ai_and/",
+    "published_date": "2026-08-19T18:28:35Z",
+    "topic_id": 3806
+  },
+  {
+    "title": "OpenAI stopped training its most powerful model this week. Not slowed it down. Stopped it.",
+    "summary": "The reason matters more than the pause itself. Internal tests on Astra, OpenAI's next frontier model, showed it might be capable of finding and exploiting zero-day vulnerabilities in hardened systems without human guidance.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vsre90/openai_stopped_training_its_most_powerful_model/",
+    "published_date": "2026-08-19T10:59:15Z",
+    "topic_id": 3807
+  }
+]

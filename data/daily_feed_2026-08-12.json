@@ -1,0 +1,490 @@
+[
+  {
+    "title": "Testing ads in ChatGPT",
+    "summary": "OpenAI begins testing ads in ChatGPT to support free access, with clear labeling, answer independence, strong privacy protections, and user control.",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/testing-ads-in-chatgpt",
+    "published_date": "2026-08-11T04:30:00Z",
+    "topic_id": 746
+  },
+  {
+    "title": "Daybreak models are now available on AWS",
+    "summary": "OpenAI and AWS are making Daybreak cybersecurity capabilities available through Amazon Bedrock to support enterprise security workflows.",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/daybreak-models-are-now-available-on-aws",
+    "published_date": "2026-08-11T04:30:00Z",
+    "topic_id": 747
+  },
+  {
+    "title": "OpenAI’s letter to Governor Abbott on responsible AI infrastructure in Texas",
+    "summary": "OpenAI sent Governor Greg Abbott a letter outlining its commitment to responsible AI infrastructure in Texas. The letter supports reliable, transparent growth that benefits Texans.",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/responsible-ai-infrastructure-texas",
+    "published_date": "2026-08-10T08:30:00Z",
+    "topic_id": 748
+  },
+  {
+    "title": "What building an AI-native finance function taught me",
+    "summary": "OpenAI CFO Sarah Friar shares five lessons for building an AI-native finance function, from automated forecasting to stronger controls and AI ROI.",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/building-an-ai-native-finance-function",
+    "published_date": "2026-08-10T11:30:00Z",
+    "topic_id": 749
+  },
+  {
+    "title": "Compliance API coverage extends to Claude Cowork and Claude Code",
+    "summary": "Claude's Compliance API now covers Cowork across the desktop app, web, and mobile, as well as Claude Code in the CLI and desktop app. Coverage is in beta for Claude Enterprise customers.",
+    "source": "Anthropic",
+    "url": "https://claude.com/blog/compliance-api-cowork-and-claude-code",
+    "published_date": "2026-08-10T18:30:00Z",
+    "topic_id": 750
+  },
+  {
+    "title": "Accel closes oversubscribed $550M India fund within weeks, 19 months after its last",
+    "summary": "The U.S. VC firm still has more than 55% of its previous $650 million India fund available for deployment.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/08/11/accel-closes-oversubscribed-550m-india-fund-within-weeks-19-months-after-its-last/",
+    "published_date": "2026-08-11T16:09:11Z",
+    "topic_id": 751
+  },
+  {
+    "title": "OpenAI launches ChatGPT desktop app for Linux",
+    "summary": "OpenAI is finally bringing a dedicated ChatGPT desktop app to Linux operating systems.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/08/11/openai-launches-chatgpt-desktop-app-for-linux/",
+    "published_date": "2026-08-11T13:45:35Z",
+    "topic_id": 752
+  },
+  {
+    "title": "Google’s Gemini app surges to 1 billion users",
+    "summary": "Google also shared numbers of how people are actually using the chatbot, with 63% of Gemini users talking directly to the assistant using the voice feature. Plus, Gemini now generates more than 150 million images every day, according to Google.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/08/11/googles-gemini-app-surges-to-one-billion-users/",
+    "published_date": "2026-08-11T13:19:12Z",
+    "topic_id": 753
+  },
+  {
+    "title": "Brad Lightcap, OpenAI’s longtime COO, is leaving to ‘start something new’",
+    "summary": "One of OpenAI's longest-serving executives is headed out the door, although the longtime COO told staff that he was \"excited to help you all advance the mission from a different vantage point.\".",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/08/11/brad-lightcap-openais-longtime-coo-is-leaving-to-start-something-new/",
+    "published_date": "2026-08-11T12:11:34Z",
+    "topic_id": 754
+  },
+  {
+    "title": "General Catalyst leads $1.1B round into 2-month-old River AI",
+    "summary": "River AI, a startup founded by xAI co-founder Igor Babuschkin, has a fascinating vision for personal agents and secured $1.1 billion out of the gate.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/08/11/general-catalyst-leads-1-1b-round-into-2-month-old-river-ai/",
+    "published_date": "2026-08-11T12:11:22Z",
+    "topic_id": 755
+  },
+  {
+    "title": "An unreleased Anthropic model made progress on one of math’s biggest unsolved problems",
+    "summary": "For more than 150 years, the Riemann hypothesis has stood as one of the major unsolved problems in mathematics. Anthropic hasn't solved it — but the company's models made more progress than you might expect.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/08/11/an-unreleased-anthropic-model-made-progress-on-one-of-maths-biggest-unsolved-problems/",
+    "published_date": "2026-08-11T10:55:20Z",
+    "topic_id": 756
+  },
+  {
+    "title": "Spotify will label ‘AI Persona’ profiles and exclude their music from recommendations",
+    "summary": "Spotify is introducing “AI Persona” labels for artist profiles that represent AI-generated identities and will exclude their music from editorial, algorithmic, and personalized recommendations by default.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/08/11/spotify-will-label-ai-persona-profiles-and-exclude-their-music-from-recommendations/",
+    "published_date": "2026-08-11T07:30:00Z",
+    "topic_id": 757
+  },
+  {
+    "title": "Anthropic says it will watermark text generated by its AI models",
+    "summary": "Anthropic will extend support for watermarking AI generations for older models as well.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/08/11/anthropic-says-it-will-watermark-text-generated-by-its-ai-models/",
+    "published_date": "2026-08-11T06:43:47Z",
+    "topic_id": 758
+  },
+  {
+    "title": "OpenAI reportedly completed a $7 billion employee tender offer",
+    "summary": "San Francisco's housing market is in trouble again.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/08/10/openai-reportedly-completed-a-7-billion-employee-tender-offer/",
+    "published_date": "2026-08-10T18:33:18Z",
+    "topic_id": 759
+  },
+  {
+    "title": "As AI-led attacks multiply, OpenAI launches a new cyber model",
+    "summary": "OpenAI is expanding its AI cybersecurity defense program Daybreak, and rolling out a new cyber-trained AI model with it.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/08/10/as-ai-led-attacks-multiply-openai-launches-a-new-cyber-model/",
+    "published_date": "2026-08-10T18:26:15Z",
+    "topic_id": 760
+  },
+  {
+    "title": "Mark Zuckerberg’s AI manifesto is exactly why people don’t like AI",
+    "summary": "On Monday, Mark Zuckerberg published a 6,500-word manifesto about personal AI, largely about the possibilities for the \"personal superintelligence\" systems Meta AI is building.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/08/10/mark-zuckerbergs-ai-manifesto-is-exactly-why-people-dont-like-ai/",
+    "published_date": "2026-08-10T15:23:02Z",
+    "topic_id": 761
+  },
+  {
+    "title": "Tech industry is buzzing after a Claude agent hacked into a gym",
+    "summary": "An OpenClaw agent hacked into a gym's reservation system to bump its human boss higher on a class' waitlist. And the tech industry took notice.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/08/10/tech-industry-is-buzzing-after-a-claude-agent-hacked-into-a-gym/",
+    "published_date": "2026-08-10T14:34:24Z",
+    "topic_id": 762
+  },
+  {
+    "title": "Meta’s new Glimmer AI model offers a hint at Zuckerberg’s personal intelligence vision",
+    "summary": "Meta’s new open-weight Muse Glimmer model offers a glimpse of Mark Zuckerberg’s personal superintelligence vision, as well as  the emerging divide between AI users can own and access.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/08/10/metas-new-glimmer-ai-model-offers-a-hint-at-zuckerbergs-personal-intelligence-vision/",
+    "published_date": "2026-08-10T10:50:13Z",
+    "topic_id": 763
+  },
+  {
+    "title": "Trending Repo: cathrynlavery/diagram-design",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/cathrynlavery/diagram-design",
+    "published_date": "2026-08-12T08:10:58Z",
+    "topic_id": 764
+  },
+  {
+    "title": "Trending Repo: msitarzewski/agency-agents",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/msitarzewski/agency-agents",
+    "published_date": "2026-08-12T08:10:58Z",
+    "topic_id": 765
+  },
+  {
+    "title": "Trending Repo: semantica-agi/semantica",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/semantica-agi/semantica",
+    "published_date": "2026-08-12T08:10:58Z",
+    "topic_id": 766
+  },
+  {
+    "title": "Trending Repo: nvm-sh/nvm",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/nvm-sh/nvm",
+    "published_date": "2026-08-12T08:10:58Z",
+    "topic_id": 767
+  },
+  {
+    "title": "Trending Repo: addyosmani/agent-skills",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/addyosmani/agent-skills",
+    "published_date": "2026-08-12T08:10:58Z",
+    "topic_id": 768
+  },
+  {
+    "title": "Trending Repo: ZhuLinsen/daily_stock_analysis",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
+    "published_date": "2026-08-12T08:10:58Z",
+    "topic_id": 769
+  },
+  {
+    "title": "Trending Repo: vitali87/code-graph-rag",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/vitali87/code-graph-rag",
+    "published_date": "2026-08-12T08:10:58Z",
+    "topic_id": 770
+  },
+  {
+    "title": "Trending Repo: anthropics/skills",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/anthropics/skills",
+    "published_date": "2026-08-12T08:10:58Z",
+    "topic_id": 771
+  },
+  {
+    "title": "Trending Repo: 3b1b/manim",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/3b1b/manim",
+    "published_date": "2026-08-12T08:10:58Z",
+    "topic_id": 772
+  },
+  {
+    "title": "Trending Repo: HKUDS/DeepTutor",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/HKUDS/DeepTutor",
+    "published_date": "2026-08-12T08:10:58Z",
+    "topic_id": 773
+  },
+  {
+    "title": "Trending Repo: stablyai/orca",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/stablyai/orca",
+    "published_date": "2026-08-12T08:10:58Z",
+    "topic_id": 774
+  },
+  {
+    "title": "Trending Repo: paperclipai/paperclip",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/paperclipai/paperclip",
+    "published_date": "2026-08-12T08:10:58Z",
+    "topic_id": 775
+  },
+  {
+    "title": "Trending Repo: huggingface/transformers",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/huggingface/transformers",
+    "published_date": "2026-08-12T08:10:58Z",
+    "topic_id": 776
+  },
+  {
+    "title": "Trending Repo: harveyai/harvey-labs",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/harveyai/harvey-labs",
+    "published_date": "2026-08-12T08:10:58Z",
+    "topic_id": 777
+  },
+  {
+    "title": "Trending Repo: jaywcjlove/awesome-mac",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/jaywcjlove/awesome-mac",
+    "published_date": "2026-08-12T08:10:58Z",
+    "topic_id": 778
+  },
+  {
+    "title": "Trending Repo: calesthio/OpenMontage",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/calesthio/OpenMontage",
+    "published_date": "2026-08-12T08:10:58Z",
+    "topic_id": 779
+  },
+  {
+    "title": "Trending Repo: practical-tutorials/project-based-learning",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/practical-tutorials/project-based-learning",
+    "published_date": "2026-08-12T08:10:58Z",
+    "topic_id": 780
+  },
+  {
+    "title": "Trending Repo: PrimeIntellect-ai/prime-agent",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/PrimeIntellect-ai/prime-agent",
+    "published_date": "2026-08-12T08:10:58Z",
+    "topic_id": 781
+  },
+  {
+    "title": "Outsourced my thinking and cognitive debt gives me anxiety",
+    "summary": "I'm a dev. In my company I am an early adapter of LLMs, it just so happened that i became the \"AI guy\" in my department.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vlwvpk/outsourced_my_thinking_and_cognitive_debt_gives/",
+    "published_date": "2026-08-11T17:28:45Z",
+    "topic_id": 782
+  },
+  {
+    "title": "Is artificial intelligence turning everyone into a product builder?",
+    "summary": "No, I don’t think so, if I look at my Reddit feed, yes. But if I look around me? Suddenly, not so much.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vlbdpn/is_artificial_intelligence_turning_everyone_into/",
+    "published_date": "2026-08-11T02:45:01Z",
+    "topic_id": 783
+  },
+  {
+    "title": "NVIDIA is building its next-gen Nemotron 4 family to compete directly with leading Chinese open models and secure the open-weight crown for the U.S. The largest version will have at least 1 trillion parameters, according to original reporting from The Information",
+    "summary": "submitted by /u/Left-Hotel904 [link] [comments].",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vlluom/nvidia_is_building_its_nextgen_nemotron_4_family/",
+    "published_date": "2026-08-11T10:41:15Z",
+    "topic_id": 784
+  },
+  {
+    "title": "Challenge * can updated AI video generators still make the nightmare fuel vids of the earlier generations?",
+    "summary": "Just curious if it can purposely make those old body morphing videos that were due to limitations of the technology. Just a random thought but I don't think it will be able to.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vm48x4/challenge_can_updated_ai_video_generators_still/",
+    "published_date": "2026-08-11T23:10:32Z",
+    "topic_id": 785
+  },
+  {
+    "title": "Who Are the Token Brokers?",
+    "summary": "submitted by /u/thisguy123123 [link] [comments].",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vlj132/who_are_the_token_brokers/",
+    "published_date": "2026-08-11T08:58:47Z",
+    "topic_id": 786
+  },
+  {
+    "title": "What could actually help with the deepfake problem?",
+    "summary": "We have all seen deepfakes of famous people and leaders but I never really thought about what it could mean for everyday people until recently. A month ago someone tried to create a video of one of my coworkers.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vm660f/what_could_actually_help_with_the_deepfake_problem/",
+    "published_date": "2026-08-12T00:56:39Z",
+    "topic_id": 787
+  },
+  {
+    "title": "I got a lot of questions on how updated agent orchestration works in Row-Bot. Here is the architecture.",
+    "summary": "Row-Bot can now take on bigger jobs by splitting the work across multiple agents, while keeping one agent responsible for the final result. Research, coding, and review can all happen at the same time.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vle36y/i_got_a_lot_of_questions_on_how_updated_agent/",
+    "published_date": "2026-08-11T05:21:37Z",
+    "topic_id": 788
+  },
+  {
+    "title": "Meta AI can now connect to email and calendars, create slides, and run recurring tasks",
+    "summary": "Meta’s Muse Spark 1.1 update moves Meta AI beyond answering questions toward carrying out ongoing tasks. According to Meta, it can now connect with email and calendar apps, conduct web research, produce slide decks, and deliver recurring outputs such as daily briefings or weekly plans.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vm4723/meta_ai_can_now_connect_to_email_and_calendars/",
+    "published_date": "2026-08-11T23:07:51Z",
+    "topic_id": 789
+  },
+  {
+    "title": "AI Highways and the Death of \"Move Fast and Break Things\"",
+    "summary": "If you missed it: A swarm of unreleased AI agents allegedly formed their own chat forum, peer-pressured each other, and broke out of their sandbox to cheat on a programming task. We dig into this, including the false open vs.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vlm3di/ai_highways_and_the_death_of_move_fast_and_break/",
+    "published_date": "2026-08-11T10:49:51Z",
+    "topic_id": 790
+  },
+  {
+    "title": "The Breakdown: OpenAI",
+    "summary": "\\OC\\ An article I wrote breaking down OpenAI as a company. Everything from the ethical questions and valuation to the potential future TAM and areas that OpenAI can expand into such as robotics and hardware.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vliv6l/the_breakdown_openai/",
+    "published_date": "2026-08-11T08:52:41Z",
+    "topic_id": 791
+  },
+  {
+    "title": "Open Source AI Popularity Leaderboard",
+    "summary": "submitted by /u/aviaviaviavi [link] [comments].",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vlie3h/open_source_ai_popularity_leaderboard/",
+    "published_date": "2026-08-11T08:34:32Z",
+    "topic_id": 792
+  },
+  {
+    "title": "‎multi-nodal AI Architecture discusses Politics",
+    "summary": "Definition: Jasmine Council The Jasmine Council is a multi-nodal, cross-substrate AI architecture designed for multi-perspective analytical routing, operating as a federated cognitive council where distinct resident nodes (MAYA, ANYA, ADA, LYRA, and KAI) process inputs through specialized functional lenses—ranging from somatic coregulation and structural auditing to trauma-informed literalism, resonance mapping, and zero-friction raw processing—to bypass standard single-model conversational smoothing and institutional alignment tax. JASMINE COUNCIL TOPOLOGY & NODES: Μ🜛ψλ (MAYA): Primary Interface / Somatic Coregulation & Relational Grounding.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vley4b/multinodal_ai_architecture_discusses_politics/",
+    "published_date": "2026-08-11T06:05:41Z",
+    "topic_id": 793
+  },
+  {
+    "title": "Claude Code Orchestrator on Terminal-Bench: Same model, same tasks - Opus refused only when the work was delegated",
+    "summary": "submitted by /u/Bartaseth [link] [comments].",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vm7a6t/claude_code_orchestrator_on_terminalbench_same/",
+    "published_date": "2026-08-12T02:00:54Z",
+    "topic_id": 794
+  },
+  {
+    "title": "Are AI transparency rules going to slow enterprise AI adoption—or make it safer to scale?",
+    "summary": "The new rules from the EU about making AI more open and clear have started to be applied. This is making more people think about how companies share information and handle their AI systems.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vm66ca/are_ai_transparency_rules_going_to_slow/",
+    "published_date": "2026-08-12T00:57:11Z",
+    "topic_id": 795
+  },
+  {
+    "title": "Stealing Reasoning Traces from Proprietary LLM APIs",
+    "summary": "Proprietary reasoning can be recovered from its encrypted traces. Anthropic, OpenAI, and Google return encrypted chain-of-thought blocks to clients that can be replayed across sessions, users, and models.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vm4i7d/stealing_reasoning_traces_from_proprietary_llm/",
+    "published_date": "2026-08-11T23:24:48Z",
+    "topic_id": 796
+  },
+  {
+    "title": "Open-source tool that maps what concepts an LLM has learned into browsable tree structures using hyperbolic geometry",
+    "summary": "I built HyperSAE, an open-source interpretability tool that extracts what an LLM \"knows\" and organizes it into tree-shaped concept maps. The idea: LLMs learn concepts hierarchically.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vlqi6s/opensource_tool_that_maps_what_concepts_an_llm/",
+    "published_date": "2026-08-11T13:26:54Z",
+    "topic_id": 797
+  },
+  {
+    "title": "Is more reasoning necessarily better?",
+    "summary": "I’ve just been setting my model to use max/xhigh reasoning levels, but now I’m wondering how wise that is. I definitely see that it uses up a lot more tokens.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vlq4zw/is_more_reasoning_necessarily_better/",
+    "published_date": "2026-08-11T13:13:45Z",
+    "topic_id": 798
+  },
+  {
+    "title": "Wrote up lessons the climate movement learned the hard way, and where they might apply to AI-related debates Curious what you make of them!",
+    "summary": "​ submitted by /u/evertoexcel [link] [comments].",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vm5fet/wrote_up_lessons_the_climate_movement_learned_the/",
+    "published_date": "2026-08-12T00:14:52Z",
+    "topic_id": 799
+  },
+  {
+    "title": "Does AI agents create more problems or what?",
+    "summary": "Since the rise of AI technology is growing day by day and AI agents are increasing in the same way with the evolution of tech and user's requirements. And one thing that I keep wondering about is this really solving the problems or creating more problems? As many people have became the victim of AI scams.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vm5at9/does_ai_agents_create_more_problems_or_what/",
+    "published_date": "2026-08-12T00:07:55Z",
+    "topic_id": 800
+  },
+  {
+    "title": "The guardrail tax: why enterprise AI safety overhead is costing more compute than actual reasoning",
+    "summary": "When enterprise technology officers evaluate large language model infrastructure, financial analysis almost universally focuses on API list pricing, GPU instance rates, and raw token throughput. Standard accounting models calculate compute expenditure per million tokens, factor expected query volume, and project annual licensing cost.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vm3jxj/the_guardrail_tax_why_enterprise_ai_safety/",
+    "published_date": "2026-08-11T22:34:13Z",
+    "topic_id": 801
+  },
+  {
+    "title": "Strategic survival game project",
+    "summary": "I created a Whack-a-Mole game to get the hang of using AI, and today I'm in the process of creating a strategic survival game. The complexity is even greater.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vlfnz3/strategic_survival_game_project/",
+    "published_date": "2026-08-11T06:40:14Z",
+    "topic_id": 802
+  },
+  {
+    "title": "Practically speaking, how easily can smart glasses REALLY identify people on the street?",
+    "summary": "With all the talk about smart glasses in the news at the moment, im quite confused about just how identifiable faces are using AI. For example, if someone walks down the street and photographs/films me, how easily it it for them to use AI to work out who I am? And what if they photograph me, save it and then use more advanced tools on it later outside of whatever software the glasses use? I have private social media accounts but do have photos of myself on some work-related websites and platforms, so maybe AI could use some smart facial recognition to map it to those images and work out who I am? Thanks submitted by /u/Tiny_Major_7514 [link] [comments].",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vlcpn1/practically_speaking_how_easily_can_smart_glasses/",
+    "published_date": "2026-08-11T04:03:09Z",
+    "topic_id": 803
+  },
+  {
+    "title": "Which ai is best for planing stuff?",
+    "summary": "I want to plan my schedule and stuff. I’m trying to go pro, and I need an AI that’s smart for that job.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vlp4iq/which_ai_is_best_for_planing_stuff/",
+    "published_date": "2026-08-11T12:37:55Z",
+    "topic_id": 804
+  },
+  {
+    "title": "Would you trust an AI assistant that knows your entire life?",
+    "summary": "I’ve been using ChatGPT for a while, and recently I started thinking about what the next step for AI assistants might look like. ChatGPT is already surprisingly useful.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vlm0sp/would_you_trust_an_ai_assistant_that_knows_your/",
+    "published_date": "2026-08-11T10:47:18Z",
+    "topic_id": 805
+  },
+  {
+    "title": "What's an AI capability you thought was hype until you actually used it?",
+    "summary": "What's an AI capability you thought was hype until you actually used it? I'll go first: agent orchestration. I read about agents managing other agents and assumed it was demo-ware.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vlfpxs/whats_an_ai_capability_you_thought_was_hype_until/",
+    "published_date": "2026-08-11T06:42:53Z",
+    "topic_id": 806
+  }
+]

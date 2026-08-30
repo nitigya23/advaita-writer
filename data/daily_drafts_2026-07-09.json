@@ -1,0 +1,42 @@
+[
+  {
+    "rank": 1,
+    "score": 90.5,
+    "title": "Prime Intellect raises $130M Series A to help enterprises build their own AI agents",
+    "summary": "Founded in 2024, Prime Intellect’s goal is to give organizations capabilities to train their own agentic systems without relying on frontier AI labs.",
+    "source_url": "https://techcrunch.com/2026/07/08/prime-intellect-raises-130m-series-a-to-help-enterprises-build-their-own-ai-agents/",
+    "post": "Hook: Enterprises just got a $130M reason to reconsider outsourcing their AI strategy — Prime Intellect is betting big on in-house agentic systems.\n\nInsight: Prime Intellect’s Series A validates a shift: businesses no longer want to be API-dependent on frontier labs. They want the ability to train their own AI agents, tailored to proprietary data and workflows, not generic models. This is about control, customization, and competitive differentiation.\n\nWhy it matters: For business leaders and hiring professionals, this signals a new baseline. The question is no longer \"Which model should we buy access to?\" but \"How do we build and manage our own?\" That means reskilling teams, rethinking data pipelines, and preparing for agentic systems that operate autonomously — not just LLM wrappers.\n\nAdvaita perspective: At Advaita, we see this as the natural evolution of applied AI. Ownership of agentic intelligence is the next frontier of competitive advantage. But it requires more than capital — it demands a systematic approach to integration, governance, and human capability.\n\nCTA: How is your organization preparing to own its AI future — or are you still renting it?"
+  },
+  {
+    "rank": 2,
+    "score": 87.5,
+    "title": "Introducing GPT-Live",
+    "summary": "A new generation of voice models for natural human-AI interaction, now powering ChatGPT Voice.",
+    "source_url": "https://openai.com/index/introducing-gpt-live",
+    "post": "Hook: Voice isn’t the future of AI — it’s the interface of trust, speed, and scale.\n\nInsight: GPT-Live shifts AI interaction from typing to natural conversation — reducing cognitive load while increasing accessibility. This isn’t just better voice; it’s a new channel for decision-making, learning, and automation.\n\nWhy it matters: For leaders, this means workflows once gated by screens or typing can now happen hands-free, in real-time. Customer service, training, and internal ops will evolve faster than most teams have planned for.\n\nAdvaita perspective: We see this as a maturity signal — voice-first automation isn’t a gimmick; it’s a productivity multiplier. The question isn’t *if* you adopt it, but *how* you design for it without losing control.\n\nCTA: How is your organization preparing for voice-driven workflows? Let’s discuss below."
+  },
+  {
+    "rank": 3,
+    "score": 87.5,
+    "title": "These AI startups are growing  revenue at faster and faster rates",
+    "summary": "There are a lot of fast-growing AI startups, but some are growing even faster, they say.",
+    "source_url": "https://techcrunch.com/2026/07/08/these-ai-startups-are-growing-revenue-at-faster-and-faster-rates/",
+    "post": "Hook: Speed is becoming a new kind of competitive moat in AI — and the gap is widening fast.\nInsight: While rapid AI startup growth is the headline, the real story is about *velocity*. The difference between \"fast growing\" and \"fastest growing\" is emerging as a structural advantage, driven not by market hype but by repeatable systems, data loops, and automation stacks that compound growth.\nWhy it matters: For business leaders, this signals that the era of \"wait and see\" is over. AI-native companies are pulling away not just in tech, but in revenue generation cycles. Your competition isn't smarter — they are simply faster at turning AI capabilities into cash flow.\nAdvaita perspective: At Advaita, we see this acceleration as a systems design challenge, not a black box. The difference is in how tightly AI is wired into core business processes — from lead gen to delivery. Speed without integration is just noise.\nCTA: How fast is your AI adoption translating into revenue?"
+  },
+  {
+    "rank": 4,
+    "score": 84.5,
+    "title": "Hot French startup ZML releases free product to speed inference across lots of AI chips",
+    "summary": "ZML, a hot French AI startup endorsed by Turing Award winner Yann LeCun, has now released ZML/LLMD, software that could make running AI less costly.",
+    "source_url": "https://techcrunch.com/2026/07/08/hot-french-startup-zml-releases-free-product-to-speed-inference-across-lots-of-ai-chips/",
+    "post": "Hook: Yann LeCun-backed startup just made AI inference cheaper — and it’s free.\n\nInsight: ZML’s new LLMD software distributes inference workloads across multiple AI chips, slashing latency and cost. It’s an open-source play that challenges the proprietary dominance of Nvidia’s CUDA ecosystem.\n\nWhy it matters: For businesses building AI products, this means lower compute costs and less vendor lock-in. You can now run large models on commodity or mixed hardware — turning a once-fixed cost into a variable, optimizable one.\n\nAdvaita perspective: This is a wake-up call: the next competitive edge isn’t just better models — it’s smarter, cheaper inference infrastructure. Advaita helps clients identify and adopt these open-source efficiency breakthroughs before their rivals do.\n\nCTA: Is your AI stack ready for multi-chip inference? Let’s talk."
+  },
+  {
+    "rank": 5,
+    "score": 84.0,
+    "title": "Claude Cowork expands to mobile and web",
+    "summary": "With this update, users can start a task from their desk, get status updates on their phone, and pick up the finished output later — even if their laptop is closed.",
+    "source_url": "https://techcrunch.com/2026/07/07/the-coding-agent-wars-are-spilling-into-the-rest-of-the-office-claude-cowork/",
+    "post": "Hook: Your AI assistant just learned to work while you walk away.\n\nInsight: Claude Cowork now lets you start a task on desktop, check progress on mobile, and return to a finished output—even with your laptop closed. This is the first step toward persistent, asynchronous AI collaboration that doesn't need your constant attention.\n\nWhy it matters: For business leaders, this signals a shift from AI as a reactive tool to AI as a proactive team member. It frees knowledge workers from sitting at their desk waiting—enabling them to move between meetings, commute, or focus on deep work while AI handles routine tasks in the background.\n\nAdvaita perspective: True productivity gains come not from faster typing, but from decoupling human time from machine processing. Advaita sees this as a blueprint for how AI should work in enterprise: accessible across devices, persistent across sessions, and designed to complement—not compete with—human workflow.\n\nCTA: How often do you find yourself watching a task complete when your time could be spent elsewhere?"
+  }
+]

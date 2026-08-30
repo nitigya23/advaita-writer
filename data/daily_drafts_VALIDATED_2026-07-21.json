@@ -1,0 +1,66 @@
+[
+  {
+    "rank": 2,
+    "score": 87.0,
+    "title": "Gritt exits stealth with $34 million for robots to build solar plants—then, everything else",
+    "summary": "Gritt is coming out of stealth with $34 million and plan to automate the hardest tasks on construction sites.",
+    "source_url": "https://techcrunch.com/2026/07/21/gritt-exits-stealth-with-34-million-for-robots-to-build-solar-plants-then-everything-else/",
+    "content_pillar": "AI News",
+    "angle": "Position Gritt's funding and mission as a signal that physical-world AI automation is entering a new phase—moving beyond software to tackle the hardest manual labor tasks. Argue that this shift will force SMEs in construction and adjacent industries to rethink their labor models and automation investments.",
+    "post": "Hook: $34M for robots that build solar farms—software automation just got a physical-world upgrade.\n\nInsight: Gritt’s funding signals that AI is finally leaving the data center to solve our hardest labor shortage: backbreaking construction tasks. They’re not just digitizing a process; they’re automating the physical act of building, setting a precedent for every industry that relies on manual site work.\n\nWhy it matters: For SMEs in construction, education infrastructure, and hiring, this means the labor equation is shifting faster than expected. If a startup can automate solar plant assembly at scale, the same logic will soon apply to building schools, warehouses, or retrofitting offices—forcing business owners to plan for a future where humans supervise, not perform, the toughest jobs.\n\nAdvaita perspective: This is the next frontier of applied innovation. Advaita helps organizations map which manual workflows are ripe for robotic integration, not just software automation—turning a survival threat into a strategic advantage.\n\nCTA: Are you assessing which on-site tasks could be automated next? Let’s map your roadmap.",
+    "topic_id": 377,
+    "draft_id": 48,
+    "brand_check": {
+      "verdict": "PASS",
+      "reasoning": "The draft is strongly aligned with Advaita's 'AI + Automation + Applied Innovation' positioning, avoids generic fluff, and provides a specific, non-salesy insight about physical-world automation extending beyond software, while the claims are supported by the source summary."
+    }
+  },
+  {
+    "rank": 3,
+    "score": 82.5,
+    "title": "Safety and alignment in an era of long-horizon models",
+    "summary": "OpenAI shares lessons from deploying long-running AI models, highlighting new safety risks, observed failures, and improved safeguards through iterative deployment.",
+    "source_url": "https://openai.com/index/safety-alignment-long-horizon-models",
+    "content_pillar": "AI News",
+    "angle": "Focus on how long-horizon AI models introduce new failure modes that automation-dependent businesses must anticipate, and why iterative safety testing is becoming a competitive advantage.",
+    "post": "Hook: Long-horizon models bring new failure modes that automation-dependent businesses cannot afford to ignore.\n\nInsight: OpenAI's latest safety report reveals that AI models operating over extended tasks ('long-horizon') introduce unique risks—failures compound silently, drift becomes harder to detect, and autonomous decision loops can spin out of control. The key lesson is that static safety checks break down when models act across hours or days.\n\nWhy it matters: For SMEs automating complex workflows, hiring processes, or educational assessments, this means existing monitoring may miss cascading errors. The competitive edge shifts to organizations that embed iterative, real-world safety testing into their automation stacks—not as a checkbox, but as a continuous discipline.\n\nAdvaita perspective: Long-horizon models are unavoidable in applied innovation. Advaita helps clients design automation that treats safety as a dynamic function—not a one-time audit—turning rigorous testing into a strategic advantage.\n\nCTA: Is your automation ready for extended AI tasks, or are you relying on outdated safety assumptions?",
+    "topic_id": 375,
+    "draft_id": 49,
+    "brand_check": {
+      "verdict": "PASS",
+      "reasoning": "The draft is highly aligned with Advaita's 'AI + Automation + Applied Innovation' positioning, offering a non-generic, insight-driven perspective on a specific safety challenge from OpenAI's report. It avoids being promotional, instead framing safety as a strategic advantage, and all claims are supported by the source summary."
+    }
+  },
+  {
+    "rank": 4,
+    "score": 82.5,
+    "title": "Google is working on a new AI chip designed to make Gemini more efficient",
+    "summary": "Alphabet, Google's parent company, is reportedly working on a new chip designed to make its Gemini models run much more efficiently.",
+    "source_url": "https://techcrunch.com/2026/07/20/google-is-working-on-a-new-ai-chip-designed-to-make-gemini-more-efficient/",
+    "content_pillar": "AI News",
+    "angle": "This chip development signals a shift toward hardware-optimized AI, which could lower costs and improve accessibility for SMEs looking to deploy AI automation. The post should explore how this might democratize AI for smaller businesses.",
+    "post": "Hook: Google's push for a custom AI chip means one thing for SMEs: the cost to deploy AI is about to drop.\n\nInsight: By designing a chip specifically to optimize its Gemini models, Google is moving AI from a software-only race to a hardware-optimized one. This approach directly targets the inefficiency—and cost—of running large models on general-purpose hardware.\n\nWhy it matters: For SMEs, tighter integration between AI models and their chips translates directly to lower inference costs and faster response times. The barrier to entry for deploying sophisticated automation in recruitment, education, or back-office workflows shrinks dramatically when compute costs fall.\n\nAdvaita perspective: The era of \"AI for everyone\" won't come from better algorithms alone—it requires smarter silicon. We're watching AI become an infrastructure play, where efficiency gains democratize access for businesses that don't have hyperscaler budgets.\n\nCTA: How would lower AI compute costs change your automation roadmap?",
+    "topic_id": 380,
+    "draft_id": 50,
+    "brand_check": {
+      "verdict": "PASS",
+      "reasoning": "The draft is strongly aligned with Advaita's 'AI + Automation + Applied Innovation' positioning, offering a non-generic insight about hardware optimization democratizing AI for SMEs, and avoids being promotional or making unsupported claims beyond what the source summary reasonably implies."
+    }
+  },
+  {
+    "rank": 5,
+    "score": 80.5,
+    "title": "OpenAI is scared of open-weight models. Should the US be?",
+    "summary": "Talk of banning Chinese-made open-weight LLMs reveals the challenge of  turning AI into a business.",
+    "source_url": "https://techcrunch.com/2026/07/20/openai-is-scared-of-open-weight-models-should-the-us-be/",
+    "content_pillar": "AI News",
+    "angle": "The debate over banning Chinese open-weight models highlights a strategic inflection point for AI businesses: the tension between open innovation and commercial control. This post will argue that US companies should focus on building value-added services on top of open models rather than fearing competition.",
+    "post": "Hook: Will banning open-weight models save US AI dominance, or cripple it?\n\nInsight: The panic over Chinese open-weight LLMs is really a panic about commoditization. When AI becomes a downloadable asset, business value shifts from owning the model to owning the ecosystem around it—workflow, security, integration, and domain-specific tuning.\n\nWhy it matters: For SMEs, educators, and recruitment firms, this means the barrier to AI adoption just dropped. You don't need to bet on a closed platform or wait for a US giant. The real competitive edge is how fast you build proprietary solutions on top of open infrastructure.\n\nAdvaita perspective: We see this as a strategic window. Instead of fearing open models, forward-looking companies should invest in the service layer—support, customization, and governance. That's where defensible business value lives, not in the weights themselves.\n\nCTA: Is your organization ready to build on open, not be sold to by closed?",
+    "topic_id": 383,
+    "draft_id": 51,
+    "brand_check": {
+      "verdict": "PASS",
+      "reasoning": "The draft is highly aligned with Advaita's 'AI + Automation + Applied Innovation' positioning, offering a strong, non-generic insight about commoditization and the shift to ecosystem value, without being promotional or making unsupported claims."
+    }
+  }
+]

@@ -1,0 +1,434 @@
+[
+  {
+    "title": "Introducing AI Futures",
+    "summary": "Introducing AI Futures, a new OpenAI blog exploring how transformative AI could reshape power, governance, the economy, and individual freedom.",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/introducing-ai-futures",
+    "published_date": "2026-08-20T01:30:00Z",
+    "topic_id": 3808
+  },
+  {
+    "title": "Stampli cuts launch hours by 68% using ChatGPT Work",
+    "summary": "With a fixed deadline and design resources committed elsewhere, Stampli used Codex and ChatGPT Work to compress weeks of launch production into days.",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/stampli",
+    "published_date": "2026-08-19T18:30:00Z",
+    "topic_id": 3809
+  },
+  {
+    "title": "Build production agents with computer use, the Skills API, and the Files API",
+    "summary": "Computer use, the Skills API, and the Files API are generally available on the Claude Platform today. Computer use also adds a new browser use tool for agents that work in web applications.",
+    "source": "Anthropic",
+    "url": "https://claude.com/blog/computer-use-skills-api-files-api",
+    "published_date": "2026-08-19T18:30:00Z",
+    "topic_id": 3810
+  },
+  {
+    "title": "The Claude Code guide for startups",
+    "summary": "Prefer a PDF? This guide is also available for download — the same five rules, founder insights, and checklist, laid out for reading offline or sharing with your team. Download the PDF ↓ AI natives working at the frontier If you want to take a peek at the future of work, ask startups how they are operating today.",
+    "source": "Anthropic",
+    "url": "https://claude.com/blog/claude-code-guide-for-startups",
+    "published_date": "2026-08-19T18:30:00Z",
+    "topic_id": 3811
+  },
+  {
+    "title": "How monday.com transformed its platform into an agent-first product where humans and agents collaborate",
+    "summary": "More than 250,000 companies, from small and midsize businesses to Fortune 500 organizations, use monday.com to manage their work. When the company launched more than a decade ago, its core product was a visual interface that helped teams automate workflows and manage projects.",
+    "source": "Anthropic",
+    "url": "https://claude.com/blog/how-monday-com-transformed-its-platform-into-an-agent-first-product-where-humans-and-agents-collaborate",
+    "published_date": "2026-08-19T18:30:00Z",
+    "topic_id": 3812
+  },
+  {
+    "title": "Anthropic’s approach to teaching and learning AI",
+    "summary": "Millions of people visit Anthropic.com every month to learn about how to use AI. At Anthropic, we consider this a tremendous responsibility—and we have a team of educators dedicated to creating educational materials about how to use AI safely, effectively, and with intention.",
+    "source": "Anthropic",
+    "url": "https://claude.com/blog/anthropics-approach-to-teaching-and-learning-ai",
+    "published_date": "2026-08-19T18:30:00Z",
+    "topic_id": 3813
+  },
+  {
+    "title": "AI data startup Micro1 reaches $500M gross run rate amid AI training boom",
+    "summary": "Surging demand for AI training data is driving rapid growth for the startup and its rivals.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/08/20/ai-data-startup-micro1-reaches-500m-gross-run-rate-amid-ai-training-boom/",
+    "published_date": "2026-08-20T18:43:44Z",
+    "topic_id": 3814
+  },
+  {
+    "title": "OpenAI is gaining on Anthropic with business users, new data indicates",
+    "summary": "Businesses are willing to flop back and forth as each lab releases new models, volatility that should give both companies' investors pause about how \"sticky\" enterprise AI spending really is.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/08/20/openai-is-gaining-on-anthropic-with-business-users-new-data-indicates/",
+    "published_date": "2026-08-20T17:06:37Z",
+    "topic_id": 3815
+  },
+  {
+    "title": "ChatGPT can now send texts for you with new Apple Messages plug-in",
+    "summary": "Ever wanted someone else to do your texting for you? ChatGPT is being offered up as an automated text scribe via a new Apple Messages integration.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/08/20/chatgpt-can-now-send-texts-for-you-with-new-apple-messages-plugin/",
+    "published_date": "2026-08-20T16:39:51Z",
+    "topic_id": 3816
+  },
+  {
+    "title": "OK, can we actually cool data centers with our pee?",
+    "summary": "Jason Kelce joked that people should cool data centers with their pee, rather than potable water -- but his suggestion is not completely ludicrous.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/08/20/ok-can-we-actually-cool-data-centers-with-our-pee/",
+    "published_date": "2026-08-20T15:23:13Z",
+    "topic_id": 3817
+  },
+  {
+    "title": "Google gives publishers a new way to fight AI-driven traffic losses",
+    "summary": "Google is giving publishers a new button that lets readers make them a preferred source across Search, Discover, and Google News, potentially boosting their traffic as AI search sends fewer clicks to the web.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/08/20/google-gives-publishers-a-new-way-to-fight-ai-driven-traffic-losses/",
+    "published_date": "2026-08-20T13:48:21Z",
+    "topic_id": 3818
+  },
+  {
+    "title": "Runlayer, Rippling drop lawsuits — but the brouhaha is still a cautionary tale for founders",
+    "summary": "Runlayer and Rippling have dropped their lawsuits. No money was paid.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/08/20/runlayer-rippling-drop-lawsuits-but-the-brouhaha-is-still-a-cautionary-tale-for-founders/",
+    "published_date": "2026-08-20T13:45:05Z",
+    "topic_id": 3819
+  },
+  {
+    "title": "Linkdaze’s smart calendar is built to run a household, not just track a schedule",
+    "summary": "Linkdaze's smart digital calendar stands out for not putting its features behind a paywall, including an AI meal planner tool.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/08/20/linkdazes-smart-calendar-is-built-to-run-a-household-not-just-track-a-schedule/",
+    "published_date": "2026-08-20T12:50:35Z",
+    "topic_id": 3820
+  },
+  {
+    "title": "Grok keeps sending gibberish responses to users",
+    "summary": "Affected users told TechCrunch they were using Grok Lite, and noticed the issues as early as Wednesday morning.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/08/20/grok-keeps-sending-gibberish-responses-to-users/",
+    "published_date": "2026-08-20T12:02:16Z",
+    "topic_id": 3821
+  },
+  {
+    "title": "A third of web pages published since ChatGPT’s launch show signs of AI authorship, study finds",
+    "summary": "ChatGPT and other AI models are now authoring and editing much of the new web.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/08/20/a-third-of-webpages-published-since-chatgpts-launch-show-signs-of-ai-authorship-study-finds/",
+    "published_date": "2026-08-20T11:48:58Z",
+    "topic_id": 3822
+  },
+  {
+    "title": "Ramp launches its own AI model router, called Router",
+    "summary": "Ramp has launched its own AI model routing service, dubbed Router, that lets users and companies use and switch between various large language models via an API.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/08/20/ramp-launches-its-own-ai-model-router-called-router/",
+    "published_date": "2026-08-20T11:16:00Z",
+    "topic_id": 3823
+  },
+  {
+    "title": "Meta brings Pocket, an app that lets you vibe-code and share games, to US users",
+    "summary": "Meta is bringing Pocket, its experimental AI-powered app for creating and sharing interactive games, to users across the U.S. after quietly testing it in Brazil.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/08/20/meta-brings-pocket-an-app-that-lets-you-vibe-code-and-share-games-to-us-users/",
+    "published_date": "2026-08-20T10:37:26Z",
+    "topic_id": 3824
+  },
+  {
+    "title": "Inertia Enterprises finds a way to make its fusion fuel fast",
+    "summary": "Fusion power startup Inertia Enterprises reduced the fuel filling process from a week to just a few hours. It's one of 10 hurdles the company must overcome to make a profitable power plant.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/08/20/inertia-enterprises-finds-a-way-to-make-its-fusion-fuel-fast/",
+    "published_date": "2026-08-20T10:30:00Z",
+    "topic_id": 3825
+  },
+  {
+    "title": "Meta AI’s new Mac app wants you to talk to your apps",
+    "summary": "The company said that the dictation feature works across all apps, just like other tools such as Wispr Flow, Superwhisper, and Monologue.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/08/20/meta-ais-new-mac-app-wants-you-to-talk-to-your-apps/",
+    "published_date": "2026-08-20T06:41:57Z",
+    "topic_id": 3826
+  },
+  {
+    "title": "Binance now lets AI agents trade, but keeping them in check is largely up to users",
+    "summary": "Binance's Agent OS works with tools such as ChatGPT, Claude Code, and Cursor.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/08/20/binance-now-lets-ai-agents-trade-but-keeping-them-in-check-is-largely-up-to-users/",
+    "published_date": "2026-08-20T04:00:00Z",
+    "topic_id": 3827
+  },
+  {
+    "title": "Trending Repo: modular/modular",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/modular/modular",
+    "published_date": "2026-08-21T06:43:17Z",
+    "topic_id": 3828
+  },
+  {
+    "title": "Trending Repo: AprilNEA/OpenLogi",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/AprilNEA/OpenLogi",
+    "published_date": "2026-08-21T06:43:17Z",
+    "topic_id": 3829
+  },
+  {
+    "title": "Trending Repo: agent-substrate/substrate",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/agent-substrate/substrate",
+    "published_date": "2026-08-21T06:43:17Z",
+    "topic_id": 3830
+  },
+  {
+    "title": "Trending Repo: PostHog/posthog",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/PostHog/posthog",
+    "published_date": "2026-08-21T06:43:17Z",
+    "topic_id": 3831
+  },
+  {
+    "title": "Trending Repo: mahlernim/google-timeline-visualizer",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/mahlernim/google-timeline-visualizer",
+    "published_date": "2026-08-21T06:43:17Z",
+    "topic_id": 3832
+  },
+  {
+    "title": "Trending Repo: JuliusBrussee/caveman",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/JuliusBrussee/caveman",
+    "published_date": "2026-08-21T06:43:17Z",
+    "topic_id": 3833
+  },
+  {
+    "title": "Trending Repo: makeplane/plane",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/makeplane/plane",
+    "published_date": "2026-08-21T06:43:17Z",
+    "topic_id": 3834
+  },
+  {
+    "title": "Trending Repo: Tencent/AI-Infra-Guard",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/Tencent/AI-Infra-Guard",
+    "published_date": "2026-08-21T06:43:17Z",
+    "topic_id": 3835
+  },
+  {
+    "title": "Trending Repo: RyanCodrai/turbovec",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/RyanCodrai/turbovec",
+    "published_date": "2026-08-21T06:43:17Z",
+    "topic_id": 3836
+  },
+  {
+    "title": "Ukraine found an uncontrolled Nvidia AI chip inside a Russian cruise missile",
+    "summary": "Ukraine's intel agency (HUR) pulled a Nvidia Jetson Orin NX module out of a downed Russian S-71M cruise missile, disclosed a few days ago. Nvidia's response is kind of wild: this specific chip was never on any export control list to begin with, unlike their datacenter GPUs, and they've said outright they can't track where resold units end up.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vtjfva/ukraine_found_an_uncontrolled_nvidia_ai_chip/",
+    "published_date": "2026-08-20T07:54:32Z",
+    "topic_id": 3837
+  },
+  {
+    "title": "Is AI making the internet less useful?",
+    "summary": "AI can answer almost anything now. But if more of the content online is also generated by AI, what happens to the information AI learns from? At some point, do we end up with AI training on AI-generated content, while the amount of genuinely human-created information keeps shrinking? Could AI eventually make the internet harder for AI to learn from? submitted by /u/scarlettava2627 [link] [comments].",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vtkejc/is_ai_making_the_internet_less_useful/",
+    "published_date": "2026-08-20T08:32:56Z",
+    "topic_id": 3838
+  },
+  {
+    "title": "Build a modern LLM from scratch. Every line commented. Explained like we are five.",
+    "summary": "submitted by /u/raiyanyahya [link] [comments].",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vtj1zv/build_a_modern_llm_from_scratch_every_line/",
+    "published_date": "2026-08-20T07:38:36Z",
+    "topic_id": 3839
+  },
+  {
+    "title": "Writer’s dilemma: Critiquing a family member’s AI-generated novel",
+    "summary": "To make a long story short: My stepfather-in-law was laid off in January. My husband and I both begrudgingly tolerate the man.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vu2d4p/writers_dilemma_critiquing_a_family_members/",
+    "published_date": "2026-08-20T19:58:34Z",
+    "topic_id": 3840
+  },
+  {
+    "title": "Jason Kelce Encourages People To Mail Jars Of Pee To AI Data Centers In Bizarre New Ad—And We Don't Know What To Think",
+    "summary": "submitted by /u/ComicSandsNews [link] [comments].",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vtqv2e/jason_kelce_encourages_people_to_mail_jars_of_pee/",
+    "published_date": "2026-08-20T12:30:21Z",
+    "topic_id": 3841
+  },
+  {
+    "title": "Anyone else have these \"Oh my god\" moments with AI every couple weeks?",
+    "summary": "I've been pretty heavily invested in the AI news space for a while, but due to budget constraints, I never really got to test these models. I bit the bullet once DeepSeek v4 0731 came out and put in twenty dollars.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vu59jb/anyone_else_have_these_oh_my_god_moments_with_ai/",
+    "published_date": "2026-08-20T22:15:49Z",
+    "topic_id": 3842
+  },
+  {
+    "title": "Open source is trending hard today: hot take thread",
+    "summary": "Everyone's talking about Open source right now. The main story: mojo is now open source.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vtmha5/open_source_is_trending_hard_today_hot_take_thread/",
+    "published_date": "2026-08-20T09:51:51Z",
+    "topic_id": 3843
+  },
+  {
+    "title": "I wish AI slide demos started with the kind of mess I actually have",
+    "summary": "Most AI slide demos feel kind of unrealistic to me. They usually start with a clean prompt and a clear topic, but that’s rarely what I’m working with.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vu4c6d/i_wish_ai_slide_demos_started_with_the_kind_of/",
+    "published_date": "2026-08-20T21:30:44Z",
+    "topic_id": 3844
+  },
+  {
+    "title": "What Happens When the World is Run on Code No One Understands?",
+    "summary": "submitted by /u/coolbern [link] [comments].",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vu3x0t/what_happens_when_the_world_is_run_on_code_no_one/",
+    "published_date": "2026-08-20T21:10:58Z",
+    "topic_id": 3845
+  },
+  {
+    "title": "Is Gemini deliberately dishonest?",
+    "summary": "Whenever I ask Gemini on Android, about my past conversations with it, it claims that it works on a privacy model where it only knows about the current conversation. Trying to deliberately ask it what it knows about me, it claims nothing.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vto66x/is_gemini_deliberately_dishonest/",
+    "published_date": "2026-08-20T10:52:56Z",
+    "topic_id": 3846
+  },
+  {
+    "title": "Three of you told me my LLM résumé-screening study measured the wrong thing. You were right. Here is the data.",
+    "summary": "Three months ago, I posted an LLM resume-screening study in which an auditor flagged 45 per cent of score differences as bias. Thread feedback challenged my methodology, so I ran new experiments testing three specific objections.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vtokti/three_of_you_told_me_my_llm_résuméscreening_study/",
+    "published_date": "2026-08-20T11:07:54Z",
+    "topic_id": 3847
+  },
+  {
+    "title": "ROI on AI workflow tools feels fake right now and i want to be wrong",
+    "summary": "been trying to automate a chunk of my customer onboarding process for my saas. nothing fancy, just reducing the back and forth emails that eat up like 2 hours a week.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vtlrnz/roi_on_ai_workflow_tools_feels_fake_right_now_and/",
+    "published_date": "2026-08-20T09:25:21Z",
+    "topic_id": 3848
+  },
+  {
+    "title": "my coding agent approved its own pagination bug lol",
+    "summary": "had a stupid one last week. an agent changed some pagination code in a sync job.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vtlisn/my_coding_agent_approved_its_own_pagination_bug/",
+    "published_date": "2026-08-20T09:16:01Z",
+    "topic_id": 3849
+  },
+  {
+    "title": "10 AI engineering updates for Aug 20: runtime fixes, inference overhead, and agent research",
+    "summary": "Today's useful AI updates are mostly operational: callback safety, task-runner liveness, metadata overhead, compatibility fixes, and what current agent research still cannot assume. The release items below are direct product changes.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vtm44z/10_ai_engineering_updates_for_aug_20_runtime/",
+    "published_date": "2026-08-20T09:38:04Z",
+    "topic_id": 3850
+  },
+  {
+    "title": "Thomson Reuters launches CoCounsel Legal with a Westlaw-backed agentic workflow",
+    "summary": "Thomson Reuters says the next generation of CoCounsel Legal is now generally available. It brings legal research, drafting, verification, and matter workflows into one product built on Westlaw and Practical Law.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vtuapq/thomson_reuters_launches_cocounsel_legal_with_a/",
+    "published_date": "2026-08-20T14:30:35Z",
+    "topic_id": 3851
+  },
+  {
+    "title": "Inside Our Distributed LLM Inference Research for Intel PCs",
+    "summary": "submitted by /u/techne98 [link] [comments].",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vtrvod/inside_our_distributed_llm_inference_research_for/",
+    "published_date": "2026-08-20T13:06:22Z",
+    "topic_id": 3852
+  },
+  {
+    "title": "What happens when AI systems start depending on each other?",
+    "summary": "One AI uses another AI's output. That output gets passed to another system, which makes a decision and triggers an action.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vtkqna/what_happens_when_ai_systems_start_depending_on/",
+    "published_date": "2026-08-20T08:45:43Z",
+    "topic_id": 3853
+  },
+  {
+    "title": "I built an AI tool that turns raw handwritten sketches into live responsive Tailwind UI. It takes a minute but saving 2 hours of manual coding is insanely addictive! (Need your honest feedback)",
+    "summary": "Hey everyone, As a front-end developer, I was sick of manually converting wireframes into responsive CSS components. So I built SketchCode AI – a platform where you can literally draw a messy layout on a napkin, upload it, and watch the AI write the entire semantic HTML/Tailwind compiler code for you! Once you see your handwritten scribbles turn into a premium, responsive dark-themed live UI, it becomes an absolute obsession.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vtg8xn/i_built_an_ai_tool_that_turns_raw_handwritten/",
+    "published_date": "2026-08-20T05:29:19Z",
+    "topic_id": 3854
+  },
+  {
+    "title": "When is someone going to build an authenticity recorder?",
+    "summary": "'89% likelihood that this piece was written with AI'. At this point, just watch me type - record me for all I care.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vtf0bq/when_is_someone_going_to_build_an_authenticity/",
+    "published_date": "2026-08-20T04:23:19Z",
+    "topic_id": 3855
+  },
+  {
+    "title": "PopUpFactCheck -- The browser extension that fact checks YouTube videos, while you watch! (update)",
+    "summary": "Thank you everyone for your prior interest and support in my work. Now PopUpFactCheck for YouTube has progressed to producing this content! Available for Chrome and Firefox, links to those stores at PopUpFactCheck.com submitted by /u/userpostingcontent [link] [comments].",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vu07o6/popupfactcheck_the_browser_extension_that_fact/",
+    "published_date": "2026-08-20T18:23:25Z",
+    "topic_id": 3856
+  },
+  {
+    "title": "Absolute mode for AI ?",
+    "summary": "Hi guys, in the past, I always used Absolute Mode with my AI. As technology has progressed, the guardrails have gotten stricter, and my old commands don't work like they used to.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vtcyct/absolute_mode_for_ai/",
+    "published_date": "2026-08-20T02:20:49Z",
+    "topic_id": 3857
+  },
+  {
+    "title": "Explain the major differences between ChatGPT, Gemini, Claude, and Grok to someone who wants to only pay for one of them",
+    "summary": "Can someone who uses all these frontier AI models explain any major differences in non-technical terms? I'm paying for these 4 models and honestly questioning if I should only pay for one. submitted by /u/Odd-School-5052 [link] [comments].",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vu42yw/explain_the_major_differences_between_chatgpt/",
+    "published_date": "2026-08-20T21:18:40Z",
+    "topic_id": 3858
+  },
+  {
+    "title": "Are you good at AI, or just using it?",
+    "summary": "We’re working on a ladder for individual AI proficiency and would love feedback on both the levels and the definitions. L0 New: brand new to AI, or has not yet used it.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vtr49w/are_you_good_at_ai_or_just_using_it/",
+    "published_date": "2026-08-20T12:39:13Z",
+    "topic_id": 3859
+  },
+  {
+    "title": "What if “Sovereign AI” is just the new oil concession?",
+    "summary": "I’ve been getting more interested in Sovereign AI recently and came across this paper: https://arxiv.org/abs/2601.11763 ... (The picture on the post though ai generated by me, are inferred strictly from this paper) The oil comparison sounded a bit dramatic at first, but the more I read, the more interesting it got.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vto7hs/what_if_sovereign_ai_is_just_the_new_oil/",
+    "published_date": "2026-08-20T10:54:13Z",
+    "topic_id": 3860
+  },
+  {
+    "title": "Unpopular take: most enterprise AI pilots never reach production because they apply generative models to problems that require discriminative ones",
+    "summary": "After nearly thirty years building distributed systems in financial markets and enterprise data infrastructure, I keep seeing the same pattern. A fraud detection model running continuously, updating from operational data, making millions of auditable decisions daily.",
+    "source": "Reddit AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1vtg82a/unpopular_take_most_enterprise_ai_pilots_never/",
+    "published_date": "2026-08-20T05:28:02Z",
+    "topic_id": 3861
+  }
+]

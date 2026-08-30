@@ -1,0 +1,72 @@
+[
+  {
+    "rank": 1,
+    "score": 90.9,
+    "title": "Working at the frontier: How Thomson Reuters builds AI for high-stakes professional work",
+    "summary": "Thomson Reuters, a global content and technology company, has spent more than 175 years building trusted content and technology for professionals and institutions making consequential decisions. Today, that same mission is shaping how the company builds AI for legal, tax, accounting, compliance, and other high-stakes professional workflows.",
+    "source_url": "https://claude.com/blog/working-at-the-frontier-how-thomson-reuters-builds-ai-for-high--stakes-professional-work",
+    "content_pillar": "Business Use Case",
+    "angle": "How Thomson Reuters' approach to building AI for high-stakes professional workflows provides a blueprint for SMEs looking to deploy reliable automation in regulated or compliance-heavy industries.",
+    "post": "Hook: Trusted AI isn't built by accident—Thomson Reuters' 175-year blueprint for high-stakes automation.\n\nInsight: Thomson Reuters didn't rush into generative AI for legal, tax, and compliance workflows. They started with a foundation of verified content, then layered in automation where error costs are highest. Their approach proves that reliability in AI for regulated industries requires domain-specific training data, human-in-the-loop validation, and workflows designed for consequences—not just convenience.\n\nWhy it matters: For SMEs in compliance-heavy sectors (e.g., accounting, healthcare, legal), the lesson is clear: deploying AI without domain expertise and guardrails invites risk, not efficiency. Thomson Reuters shows that the real competitive edge isn't faster output—it's defensible, auditable decision support that meets regulatory scrutiny head-on.\n\nAdvaita perspective: At Advaita, we see this as the \"precision automation\" model—where AI augments expertise rather than replacing it. For regulated SMEs, the path forward is: start with your most high-risk, manual workflows, vet the AI with your domain experts, and scale only when trust is proven.\n\nCTA: How is your organization ensuring AI reliability in compliance-heavy operations? Let's compare notes.",
+    "brand_check": {
+      "verdict": "PASS",
+      "reasoning": "The draft is highly specific to Advaita's 'AI + Automation + Applied Innovation' positioning, drawing a clear, non-generic insight from the Thomson Reuters case and translating it into a practical 'precision automation' model for regulated SMEs, without making unsupported claims or being overly salesy."
+    }
+  },
+  {
+    "rank": 2,
+    "score": 90.5,
+    "title": "How Anthropic's marketing operations team uses Claude Cowork to automate reporting and campaign builds",
+    "summary": "Marketing operations teams spend a meaningful portion of their time keeping the systems behind marketing programs in step with the business. While automation sits firmly in their purview, a lot of the work is anything but: martech tools don’t integrate cleanly with each other, reports are consolidated manually, landing pages get spun up one at a time.",
+    "source_url": "https://claude.com/blog/how-anthropics-marketing-operations-team-uses-claude-cowork-to-automate-reporting-and-campaign-builds",
+    "content_pillar": "Case Study",
+    "angle": "This case study from Anthropic demonstrates how AI agents like Claude Cowork can eliminate manual, repetitive tasks in marketing operations, offering a blueprint for SMEs to automate reporting and campaign builds without complex integrations.",
+    "post": "Hook: Anthropic's marketing ops team just showed how AI agents can handle the grunt work of campaign builds and reporting—without a single new integration.\n\nInsight: Most marketing ops teams are stuck manually consolidating reports and spinning up landing pages one by one because their martech tools don’t talk to each other. Anthropic used Claude Cowork as an AI agent to automate these workflows—handling the repetitive, system-crossing tasks that typically eat up hours each week.\n\nWhy it matters: For SMEs without dedicated engineering support, this is a blueprint for slashing manual overhead without complex system overhauls. The lesson isn't about Claude itself—it's that AI agents can act as the \"glue\" between disconnected tools, letting ops teams focus on strategic campaigns instead of copy-paste drudgery.\n\nAdvaita perspective: At Advaita, we see this as a validation of our \"automate the middle\" approach: AI agents don't need perfect martech stacks to deliver real ROI—they just need clear workflows to automate.\n\nCTA: Which repetitive task in your marketing ops cycle would you automate first?",
+    "brand_check": {
+      "verdict": "PASS",
+      "reasoning": "The draft is highly aligned with Advaita's 'AI + Automation + Applied Innovation' positioning, offering a specific, non-generic insight about AI agents as 'glue' between disconnected tools, and avoids being salesy or making unsupported claims."
+    }
+  },
+  {
+    "rank": 3,
+    "score": 90.5,
+    "title": "Prime Intellect raises $130M Series A to help enterprises build their own AI agents",
+    "summary": "Founded in 2024, Prime Intellect’s goal is to give organizations capabilities to train their own agentic systems without relying on frontier AI labs.",
+    "source_url": "https://techcrunch.com/2026/07/08/prime-intellect-raises-130m-series-a-to-help-enterprises-build-their-own-ai-agents/",
+    "content_pillar": "AI News",
+    "angle": "This funding signals a shift toward enterprise-owned AI agents, reducing dependency on big labs. For SMEs, it means more accessible, customizable automation tools—but also raises questions about implementation complexity and ROI.",
+    "post": "Hook: $130M bet that enterprises don't need big labs to build AI agents—but do they need a different playbook?\n\nInsight: Prime Intellect's Series A signals a clear market demand: organizations want to own their agentic systems, not rent them. This isn't just about avoiding vendor lock-in—it's about tailoring AI to proprietary workflows and data. The funding validates that the infrastructure for \"homegrown\" agents is maturing fast.\n\nWhy it matters: For SMEs, this could democratize advanced automation without forcing dependence on frontier labs. But custom agents bring hidden costs: training expertise, integration overhead, and maintenance burden. The real question isn't \"Can we build it?\" but \"Should we build it vs. buying smart?\" ROI calculations now need to account for talent and iteration cycles, not just subscription fees.\n\nAdvaita perspective: We see this as a turning point where value shifts from model access to applied orchestration. The winners won't be those who train the largest agents, but those who integrate them into measurable outcomes with minimal friction.\n\nCTA: How is your organization deciding between buying vs. building AI agents?",
+    "brand_check": {
+      "verdict": "PASS",
+      "reasoning": "The draft is highly aligned with Advaita's 'AI + Automation + Applied Innovation' positioning, offering a non-generic, insightful perspective on the build vs. buy decision for AI agents, and avoids being promotional or making unsupported claims."
+    }
+  },
+  {
+    "rank": 4,
+    "score": 89.5,
+    "title": "Lovable reportedly in talks to double its valuation to $13.2B",
+    "summary": "The $300 million round is expected to be led by Menlo Ventures, Sifted reported.",
+    "source_url": "https://techcrunch.com/2026/07/08/lovable-reportedly-in-talks-to-double-its-valuation-to-13-2b/",
+    "content_pillar": "AI News",
+    "angle": "This massive valuation spike signals a gold rush mentality in AI, but for SMEs and automation buyers, it raises the question: are these valuations justified by real-world business impact, or are we in a hype cycle?",
+    "post": "Hook: A $13.2B valuation for an AI startup that most SMEs have never used — is the gold rush outpacing the actual value?\n\nInsight: Lovable is reportedly doubling its valuation to $13.2B on a $300M round led by Menlo Ventures. That’s a staggering number for an AI company that many businesses still see as a “nice to have” rather than a mission-critical tool. The market is betting big, but the question is: does the technology deliver measurable ROI for small and mid-sized enterprises yet?\n\nWhy it matters: For business leaders and automation buyers, these sky-high valuations create a dangerous illusion. They suggest that any AI product is worth the investment, simply because investors are throwing money at it. The reality is that most SMEs don’t have the infrastructure or data readiness to absorb this hype. You risk buying into a story, not a solution.\n\nAdvaita perspective: At Advaita, we see a gap between valuation and value. The real winners won’t be the companies with the biggest funding rounds — they’ll be the ones applying AI to solve specific, high-impact operational problems. Hype cycles don’t pay the bills; automation with a clear business case does.\n\nCTA: Are you seeing your industry’s AI tools deliver on their promises, or is the hype outweighing the results?",
+    "brand_check": {
+      "verdict": "PASS",
+      "reasoning": "The draft is highly aligned with Advaita's 'AI + Automation + Applied Innovation' positioning, offering a critical, non-generic perspective on AI valuation versus real-world value for SMEs, and avoids being promotional or making unsupported claims."
+    }
+  },
+  {
+    "rank": 5,
+    "score": 87.5,
+    "title": "Introducing GPT-Live",
+    "summary": "A new generation of voice models for natural human-AI interaction, now powering ChatGPT Voice.",
+    "source_url": "https://openai.com/index/introducing-gpt-live",
+    "content_pillar": "AI News",
+    "angle": "This launch signals a shift in how businesses can deploy voice-based automation for customer service and internal workflows, making human-AI interaction more seamless and scalable.",
+    "post": "Hook: Voice is no longer just a feature—it’s becoming an interface layer for business automation.\n\nInsight: OpenAI’s GPT-Live voicemodels mark a leap from robotic responses to natural, real-time dialogue. This isn't about flashy demos; it’s about reducing friction in human-AI interaction, enabling nuanced conversations without pre-scripted prompts.\n\nWhy it matters: For businesses, this means customer service and internal workflows can move beyond text-based chatbots to voice-driven automation that feels intuitive. The scalability shifts from typing to talking—reducing resolution times and enabling hands-free operations in logistics, healthcare, and support centers.\n\nAdvaita perspective: The real signal isn’t just better voice—it’s that voice can now replace manual handoffs in complex workflows. Companies should start auditing where conversational latency currently creates a bottleneck.\n\nCTA: How is your organization assessing voice automation for operational efficiency?",
+    "brand_check": {
+      "verdict": "PASS",
+      "reasoning": "The draft is specifically aligned with Advaita's 'AI + Automation + Applied Innovation' positioning, offering a non-generic, insight-driven perspective on voice as an automation interface rather than a superficial product announcement."
+    }
+  }
+]

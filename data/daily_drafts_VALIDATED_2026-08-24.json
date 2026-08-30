@@ -1,0 +1,50 @@
+[
+  {
+    "rank": 1,
+    "score": 84.5,
+    "title": "Why does deploying an agent still feel like deploying a side project?",
+    "summary": "Getting an agent working locally has become ridiculously easy. The moment you want someone else to depend on it, everything changes.",
+    "source_url": "https://www.reddit.com/r/artificial/comments/1vwccjp/why_does_deploying_an_agent_still_feel_like/",
+    "content_pillar": "Founder Insight",
+    "angle": "The gap between local prototyping and production deployment is where most AI automation projects fail. This post should argue that the real value of AI automation lies not in the model but in the deployment infrastructure, and that SMEs need partners who can bridge this gap.",
+    "post": "Getting an agent to work on your laptop takes an afternoon.\n\nGetting it to work for your business takes months.\n\nThat gap — local prototype to production deployment — is where most agent projects quietly die.\n\nHere's what nobody tells you about the agentic AI hype:\n\nThe model was never the hard part.\n\nAny developer can wire up an LLM with tools and watch it perform magic in a notebook.\n\nThe challenge begins when you ask it to:\n- Handle authentication and permissions\n- Operate inside your existing systems\n- Not leak private data\n- Fail gracefully when an API changes\n- Actually finish a task end-to-end\n\nYour agent doesn't fail because the model is dumb.\n\nIt fails because the infrastructure around it isn't production-grade.\n\nI talk to SME owners every week who've burned weeks on this exact problem. They test locally, get excited, and then hit a wall the moment a real customer or a real workflow depends on their agent.\n\nThe painful truth?\n\nThe value of AI automation is not in the intelligence.\n\nIt's in the deployment.\n\nModels are commodities now. What separates a demo from a dependable system is orchestration, observability, error handling, and security — the unglamorous plumbing that makes software \"just work.\"\n\nIf you're a growing business betting on agentic AI, don't underestimate that gap.\n\nHire someone who's been through the deployment trenches. Not just someone who can prompt well.\n\nHave you hit this wall yet — or are you still in the demo phase?",
+    "topic_id": 3931,
+    "draft_id": 360,
+    "brand_check": {
+      "verdict": "PASS",
+      "reasoning": "The draft is highly aligned with Advaita's positioning on AI + Automation + Applied Innovation, focusing on the critical gap between local prototypes and production deployment. It offers a strong, non-generic insight about deployment being the real challenge, avoids being overly promotional, and makes no unsupported factual claims beyond the source's general premise."
+    }
+  },
+  {
+    "rank": 2,
+    "score": 82.5,
+    "title": "Harvard’s $699 startup bootcamp offers AI avatars of its instructors",
+    "summary": "In the HBS Foundry program, AI avatars provide feedback during practice pitches and board meetings.",
+    "source_url": "https://techcrunch.com/2026/08/22/harvards-699-startup-bootcamp-offers-ai-avatars-of-its-instructors/",
+    "content_pillar": "AI News",
+    "angle": "This signals a shift in how elite institutions deliver scalable, personalized mentorship—showing SMEs and educators that AI avatars can replicate expert feedback at a fraction of the cost, making high-level coaching accessible to all.",
+    "post": "Harvard just put a price on elite mentorship: $699.\n\nAnd it’s not delivered by humans.\n\nThe HBS Foundry program now uses AI avatars of its instructors to give feedback on practice pitches and board meetings.\n\nLet that sink in.\n\nFor decades, the value of a Harvard education wasn't just the curriculum—it was access. Access to faculty who've advised Fortune 500 CEOs. Access to feedback that sharpens a founder's thinking in ways a textbook never could.\n\nThis move collapses that barrier.\n\nAn AI avatar that has ingested an instructor's frameworks, communication patterns, and feedback style can now interact with every single student, on demand, at 2 AM before a demo day.\n\nThe implications ripple far beyond Cambridge.\n\nFor small and medium enterprises, this is a blueprint. You don't need a16z-level resources to give your team world-class coaching. If a seasoned VP of Sales trains an avatar on how they review pitch decks or handle objection-handling roleplays, that expertise becomes an infinite resource.\n\nFor educators, the question shifts from \"Will AI replace me?\" to \"How do I encode my judgment into something scalable?\"\n\nThe nuance is critical: the avatars aren't replacing the instructors. They're cloning the *process* of expert feedback—the pattern recognition, the go-to questions, the specific bar of what \"good\" looks like.\n\nThis is how expertise gets democratized.\n\nNot through generic AI chatbots, but through highly specific, personalized avatars of individuals whose feedback is worth paying a premium for.\n\nThe genie is out of the bottle. When the world's most prestigious business school bets on this model, the debate is over.\n\nThe winners will be the ones who codify their expertise early.\n\nWho's doing this well in your industry right now?",
+    "topic_id": 3902,
+    "draft_id": 361,
+    "brand_check": {
+      "verdict": "PASS",
+      "reasoning": "The draft is highly aligned with Advaita's positioning on AI and applied innovation, offering a strong, non-generic insight about democratizing expertise through AI avatars. It avoids being overly promotional and makes claims that are reasonably inferable from the source summary."
+    }
+  },
+  {
+    "rank": 5,
+    "score": 78.0,
+    "title": "\"ask AI a question\" is the wrong workflow for research",
+    "summary": "I’ve been doing a lot of market and user research lately, and I kept running into the same problem: the research itself wasn’t particularly difficult, but there were a ridiculous number of small steps around it. For one project, I had to check competitor websites, product pages, Reddit discussions, a few industry reports, and some customer feedback.",
+    "source_url": "https://www.reddit.com/r/artificial/comments/1vwjbgz/ask_ai_a_question_is_the_wrong_workflow_for/",
+    "content_pillar": "Founder Insight",
+    "angle": "Argue that the real bottleneck in AI-assisted research is not the AI itself but the fragmented workflow around it, and that SMEs should focus on integrating AI into end-to-end research processes rather than using it for isolated Q&A.",
+    "post": "\"If you ask AI a question\" is the wrong workflow for research.\n\nThe bottleneck was never the model. It's the 47 fragmented steps around it.\n\nI've been deep in market and user research lately, and the pattern is unmistakable:\n\nI need to check competitor sites. Then product pages. Then Reddit discussions. Then industry PDFs. Then scattered customer feedback.\n\nEach step is trivial in isolation. But stringing them together is a logistical nightmare of context-switching, copying, pasting, and manual synthesis.\n\nThe AI is fast. The workflow is slow.\n\nHere's the insight that changed my approach: the value isn't in the Q&A. It's in the pipeline.\n\nA single, well-integrated research workflow—where the AI ingests, organizes, and synthesizes across all sources simultaneously—beats asking it isolated questions 10x over.\n\nFor SMEs, the strategic implication is clear:\n\nStop optimizing the model. Start optimizing the system around it.\n\nThe competitive advantage isn't in who has the smarter AI. It's in who has the most seamless end-to-end process.\n\nMost teams are still stuck in the \"ask a question, get an answer\" paradigm. That's a toy, not an infrastructure.\n\nWhen you wire AI into the entire research lifecycle—from crawling to cross-referencing to synthesis—you're not just saving time. You're unlocking insight density that's impossible with manual methods.\n\nWhat's your research workflow actually look like today—isolated questions or an integrated system?",
+    "topic_id": 3930,
+    "draft_id": 364,
+    "brand_check": {
+      "verdict": "PASS",
+      "reasoning": "The draft is highly aligned with Advaita's positioning on AI + Automation + Applied Innovation, presenting a strong, non-generic insight about optimizing workflows over models. It avoids being overly promotional and makes claims that are reasonably inferable from the source summary about fragmented research steps."
+    }
+  }
+]

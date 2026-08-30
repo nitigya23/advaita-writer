@@ -1,0 +1,12 @@
+# Environment variables & secrets
+.env
+
+# Python cache & virtual environments
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Local generated artifacts
+generated_images/*.png
+!.gitkeep

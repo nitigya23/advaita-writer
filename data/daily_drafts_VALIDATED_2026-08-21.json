@@ -1,0 +1,50 @@
+[
+  {
+    "rank": 3,
+    "score": 84.5,
+    "title": "Ramp launches its own AI model router, called Router",
+    "summary": "Ramp has launched its own AI model routing service, dubbed Router, that lets users and companies use and switch between various large language models via an API.",
+    "source_url": "https://techcrunch.com/2026/08/20/ramp-launches-its-own-ai-model-router-called-router/",
+    "content_pillar": "AI News",
+    "angle": "For SMEs, the rise of AI model routers like Ramp's Router signals a shift toward flexible, cost-efficient AI adoption. This post should argue that businesses no longer need to commit to a single LLM; instead, they can optimize for cost, performance, and reliability by switching models on the fly, making AI more accessible and practical for everyday operations.",
+    "post": "Stop renting one brain for every job — start hiring the best one per task.\n\nThe old playbook said: pick an LLM, build around it, and pray it stays cheap and capable. That era is ending. Ramp just launched *Router*, an API that lets you swap between models on the fly — optimizing for cost, speed, or accuracy in real time. For SMEs, this isn't just a tool; it's the death of the single-model lock-in.\n\nPractical impact is immediate. Instead of rewriting prompts or retraining pipelines when a model updates (or prices spike), you configure routing rules once. Need code generation? Route to model A. Need summarization? Route to model B. Need a budget cap this month? Route everything to the cost-efficient tier. Your existing API calls stay the same — the intelligence behind them becomes a dial, not a decision.\n\nFor most businesses, this collapses the AI adoption barrier from \"which model do we bet our workflow on\" to \"what outcome do we need right now.\" That's a massive democratization of leverage. You stop being a hostage to one vendor's roadmap and become an active buyer of intelligence.\n\nSo here's the real question: if models become interchangeable commodities, what becomes the *actual* moat of your product?\n\n#AI #Automation #AIBusiness #TechInnovation",
+    "topic_id": 3823,
+    "draft_id": 352,
+    "brand_check": {
+      "verdict": "PASS",
+      "reasoning": "The draft is highly aligned with Advaita's positioning, offering a sharp, non-generic insight on AI model routing as a strategic shift rather than a mere product announcement. It avoids being overly promotional and makes claims that are reasonably inferable from the source summary."
+    }
+  },
+  {
+    "rank": 4,
+    "score": 82.0,
+    "title": "Build production agents with computer use, the Skills API, and the Files API",
+    "summary": "Computer use, the Skills API, and the Files API are generally available on the Claude Platform today. Computer use also adds a new browser use tool for agents that work in web applications.",
+    "source_url": "https://claude.com/blog/computer-use-skills-api-files-api",
+    "content_pillar": "AI News",
+    "angle": "For SMEs, the general availability of computer use, Skills API, and Files API on the Claude Platform means they can now build production-grade AI agents that interact with web applications and handle complex tasks. This post should argue that these tools lower the barrier for SMEs to implement advanced automation, enabling them to compete with larger enterprises by automating workflows that were previously too complex or costly.",
+    "post": "The playing field for intelligent automation just got a lot flatter.  \n\nProduction AI agents are no longer the exclusive weapon of Silicon Valley giants with massive engineering teams. With computer use, the Skills API, and the Files API becoming generally available, the Claude Platform now hands small and medium-sized businesses the keys to build agents that don't just process text—they interact with web applications, navigate browsers, and execute multi-step workflows. This isn't a sandbox demo anymore; it's enterprise-grade capability that just became accessible to a startup with a few lines of code.  \n\nFor the SME founder or solo developer, this is the unlock you've been waiting for. Think of the repetitive tasks that drain your team's hours: gathering data from a dozen different web portals, comparing information across disconnected systems, or managing complex document workflows. With the new browser use tool, you can now instruct an agent to navigate those exact applications and extract exactly what you need. You can codify your institutional knowledge into reusable Skills, and the Files API lets your agent manage and transform unstructured data as if it were a dedicated employee. You just went from hiring a full-time data analyst to renting a scalable, tireless one as a service.  \n\nAt Advaita, we see this as the final removal of the scalability bottleneck for SMEs. The cost of automation has historically been prohibitive—requiring deep R&D and specialized talent. That barrier is gone. Now, your competitive edge isn't dictated by your budget for IT, but by your imagination for what to automate, allowing you to punch far above your weight class against enterprises that used to have an insurmountable infrastructure advantage.  \n\nSo, which manual, browser-based workflow in your business would you automate first if you could do it this week without writing a single line of complex infrastructure code?  \n\n#ClaudeAI #AIforBusiness #SMEAutomation #AppliedInnovation",
+    "topic_id": 3810,
+    "draft_id": 353,
+    "brand_check": {
+      "verdict": "PASS",
+      "reasoning": "The draft is highly aligned with Advaita's positioning on AI, automation, and applied innovation, offering a strong, non-generic insight about democratizing AI agents for SMEs. It avoids being overly promotional, focuses on practical applications, and makes no unsupported claims beyond what the source summary provides."
+    }
+  },
+  {
+    "rank": 5,
+    "score": 81.5,
+    "title": "What happens when AI systems start depending on each other?",
+    "summary": "One AI uses another AI's output. That output gets passed to another system, which makes a decision and triggers an action.",
+    "source_url": "https://www.reddit.com/r/artificial/comments/1vtkqna/what_happens_when_ai_systems_start_depending_on/",
+    "content_pillar": "AI News",
+    "angle": "Explore the emerging trend of AI-to-AI dependencies and its implications for automation workflows, arguing that businesses must design for resilience and oversight as AI ecosystems become more interconnected.",
+    "post": "Your AI calls another AI for an answer. That AI calls a third. Nobody at your company has read any of their code—yet this chain just triggered a payment.\n\nThis is the quiet shift nobody’s prepared for. We’ve stopped designing single models and started engineering ecosystems—where one system’s output becomes another’s ground truth, and a tiny hallucination can cascade into a catastrophic business decision.\n\nBefore you connect your next API, add a circuit breaker. Log every cross-system decision. And demand a confidence score from every model in the chain—otherwise, you’re building automation on borrowed reasoning you can’t audit. Start with one: trace a single end-to-end AI workflow in production today, and identify the weakest link.\n\nAt Advaita, we see this as the new infrastructure problem. We’re not building smarter models anymore; we’re building more accountable networks between them. The moat is no longer the algorithm—it’s the oversight layer wrapped around it.\n\nIf your AI pipeline depends on another AI, who holds the responsibility when it fails?",
+    "topic_id": 3853,
+    "draft_id": 354,
+    "brand_check": {
+      "verdict": "PASS",
+      "reasoning": "The draft is highly specific to Advaita's positioning on AI + Automation + Applied Innovation, presenting a strong, non-generic insight about AI-to-AI dependencies and cascading failures. It avoids being overly promotional, offers actionable advice, and all claims are reasonably inferable from the source summary."
+    }
+  }
+]

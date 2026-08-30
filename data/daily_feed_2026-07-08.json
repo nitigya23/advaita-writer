@@ -1,0 +1,226 @@
+[
+  {
+    "title": "Australian Payments Plus moves faster with ChatGPT and Codex",
+    "summary": "See how Australian Payments Plus uses ChatGPT Enterprise and Codex to move faster through payments complexity. AP+ saves time, improves quality, and keeps human judgment central.",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/australian-payments-plus",
+    "published_date": "2026-07-06T18:30:00Z"
+  },
+  {
+    "title": "MUFG aims to become AI-native with OpenAI",
+    "summary": "MUFG uses ChatGPT Enterprise to build an AI-native organization, improve workflows, and deliver new AI-powered financial services at scale.",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/mufg",
+    "published_date": "2026-07-06T18:30:00Z"
+  },
+  {
+    "title": "Hot French startup ZML releases free product to speed inference across lots of AI chips",
+    "summary": "ZML, a hot French AI startup endorsed by Turing Award winner Yann LeCun, has now released ZML/LLMD, software that could make running AI less costly.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/07/08/hot-french-startup-zml-releases-free-product-to-speed-inference-across-lots-of-ai-chips/",
+    "published_date": "2026-07-08T02:30:00Z"
+  },
+  {
+    "title": "AI chip maker SambaNova raises $1B at $11B valuation, 5 months after last mega round",
+    "summary": "AI chip maker SambaNova has raised at an $11B valuation months after Intel was rumored to be trying to buy it for about $1.6 billion.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/07/08/sambanova-draws-1b-at-11b-valuation-in-series-f-first-close/",
+    "published_date": "2026-07-08T01:46:00Z"
+  },
+  {
+    "title": "Meta just launched a new AI generator, Muse Image, and users are already pushing back over use of their photos",
+    "summary": "The new image-generating model has numerous use cases, including advertising and decorating, and creator-based opportunities.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/07/07/meta-rolls-out-muse-a-new-ai-image-generator/",
+    "published_date": "2026-07-07T16:48:10Z"
+  },
+  {
+    "title": "Why the rise of open source AI isn’t hurting Anthropic … yet",
+    "summary": "Open source models’ success isn’t coming at the expense of frontier labs. Instead, they each seem to capture two phases of the same life cycle.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/07/07/why-the-rise-of-open-source-ai-isnt-hurting-anthropic-yet/",
+    "published_date": "2026-07-07T14:34:32Z"
+  },
+  {
+    "title": "Microsoft joins AI cost-cutting trend by relying more on its own models",
+    "summary": "Microsoft is the latest Silicon Valley giant to cut back on its AI spending.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/07/07/microsoft-joins-ai-cost-cutting-trend-by-relying-more-on-its-own-models/",
+    "published_date": "2026-07-07T14:28:20Z"
+  },
+  {
+    "title": "Discord admits AI moderation bug wrongfully banned users over harmless images",
+    "summary": "The company confirmed that the issue had been affecting accounts since May, with an additional 200 users banned over the weekend before its team identified and fixed the problem.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/07/07/discord-admits-ai-moderation-bug-wrongfully-banned-users-over-harmless-images/",
+    "published_date": "2026-07-07T13:58:38Z"
+  },
+  {
+    "title": "Claude Cowork expands to mobile and web",
+    "summary": "With this update, users can start a task from their desk, get status updates on their phone, and pick up the finished output later — even if their laptop is closed.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/07/07/the-coding-agent-wars-are-spilling-into-the-rest-of-the-office-claude-cowork/",
+    "published_date": "2026-07-07T10:57:18Z"
+  },
+  {
+    "title": "Savi’s app aims to protect consumers from realistic AI scams like kidnappers demanding ransom",
+    "summary": "The company just raised $7 million in seed funding, and is launching its app for iPhone and Android on Tuesday.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/07/07/savis-app-aims-to-protect-consumers-from-realistic-ai-scams-like-kidnappers-demanding-ransom/",
+    "published_date": "2026-07-07T06:30:00Z"
+  },
+  {
+    "title": "The first American autonomous ground vehicles are fighting in Ukraine",
+    "summary": "Forterra has deployed more than 100 of its self-driving ATVs in conflict zones in Ukraine.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/07/07/the-first-american-autonomous-ground-vehicles-are-fighting-in-ukraine/",
+    "published_date": "2026-07-07T03:30:00Z"
+  },
+  {
+    "title": "The ‘first’ AI-run ransomware attack still needed a human",
+    "summary": "An AI agent carried out the technical execution of a real-world ransomware attack for the first known time, but new details show a human still chose the victim, set up the infrastructure, and supplied stolen credentials — meaning it wasn't quite the fully autonomous cybercrime debut that last week's headlines suggested.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/07/06/the-first-ai-run-ransomware-attack-still-needed-a-human/",
+    "published_date": "2026-07-06T18:26:14Z"
+  },
+  {
+    "title": "US investors will soon get access to SK Hynix, another memory maker riding the AI boom",
+    "summary": "SK Hynix is experiencing a boom credited to AI. It will ride that to a multibillion-dollar U.S.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/07/06/us-investors-will-soon-get-access-to-sk-hynix-another-memory-maker-riding-the-ai-boom/",
+    "published_date": "2026-07-06T17:51:03Z"
+  },
+  {
+    "title": "Vercel CEO Guillermo Rauch on the fight to split off models from agents",
+    "summary": "\"The reality is, when you're optimizing for production, you start looking at a price/performance,\" Guillermo Rauch tells TechCrunch.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/07/06/vercel-ceo-guillermo-rauch-on-the-fight-to-split-off-models-from-agents/",
+    "published_date": "2026-07-06T14:19:10Z"
+  },
+  {
+    "title": "You can now customize Siri’s pace and expressivity in the latest iOS 27 beta",
+    "summary": "The update is part of Apple's broader effort to make Siri feel more natural and personal, as it rebuilds the assistant around generative AI.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/07/06/you-can-now-customize-siris-pace-and-expressivity-in-the-latest-ios-27-beta/",
+    "published_date": "2026-07-06T13:31:59Z"
+  },
+  {
+    "title": "Every major tech layoff in 2026 that has name-checked AI",
+    "summary": "A running look — in reverse chronological order — at the bigger tech companies that have announced significant layoffs this year with AI as a stated factor.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/07/06/the-running-list-major-tech-layoffs-in-2026-where-employers-cited-ai/",
+    "published_date": "2026-07-06T13:05:00Z"
+  },
+  {
+    "title": "If you use Google, you’re training its AI. Here’s how to opt out.",
+    "summary": "Consider this a belated PSA: A recent change to Google’s privacy settings is allowing the company to store more of your data, including media such as “images, files, and audio and video recordings,” to improve its AI models.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/07/06/if-you-use-google-youre-training-its-ai-heres-how-to-opt-out/",
+    "published_date": "2026-07-06T11:34:58Z"
+  },
+  {
+    "title": "Microsoft lays off nearly 5,000 employees across Xbox, commercial sales",
+    "summary": "Microsoft cut around 4,800 roles, or 2.1% of its global workforce, on Monday — the latest in a series of layoffs that’s stoking fears of AI replacing jobs. The layoffs will hit Xbox and commercial sales the hardest.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/07/06/microsoft-lays-off-nearly-5000-employees-across-xbox-commercial-sales/",
+    "published_date": "2026-07-06T10:02:43Z"
+  },
+  {
+    "title": "Reddit is using LLMs to solve a problem LLMs largely created",
+    "summary": "In the AI era, platforms have no choice but to fight fire with fire to cull spam.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/07/06/reddit-is-using-llms-to-solve-a-problem-llms-largely-created/",
+    "published_date": "2026-07-06T09:52:08Z"
+  },
+  {
+    "title": "Trending Repo: MadsLorentzen/ai-job-search",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/MadsLorentzen/ai-job-search",
+    "published_date": "2026-07-08T09:08:43Z"
+  },
+  {
+    "title": "Trending Repo: Zackriya-Solutions/meetily",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/Zackriya-Solutions/meetily",
+    "published_date": "2026-07-08T09:08:43Z"
+  },
+  {
+    "title": "Trending Repo: addyosmani/agent-skills",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/addyosmani/agent-skills",
+    "published_date": "2026-07-08T09:08:43Z"
+  },
+  {
+    "title": "Trending Repo: ruvnet/RuView",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/ruvnet/RuView",
+    "published_date": "2026-07-08T09:08:43Z"
+  },
+  {
+    "title": "Trending Repo: asgeirtj/system_prompts_leaks",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/asgeirtj/system_prompts_leaks",
+    "published_date": "2026-07-08T09:08:43Z"
+  },
+  {
+    "title": "Trending Repo: TencentCloud/CubeSandbox",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/TencentCloud/CubeSandbox",
+    "published_date": "2026-07-08T09:08:43Z"
+  },
+  {
+    "title": "Trending Repo: AhmadIbrahiim/Website-downloader",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/AhmadIbrahiim/Website-downloader",
+    "published_date": "2026-07-08T09:08:43Z"
+  },
+  {
+    "title": "Trending Repo: steipete/CodexBar",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/steipete/CodexBar",
+    "published_date": "2026-07-08T09:08:43Z"
+  },
+  {
+    "title": "Trending Repo: dotnet/skills",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/dotnet/skills",
+    "published_date": "2026-07-08T09:08:43Z"
+  },
+  {
+    "title": "Trending Repo: iOfficeAI/OfficeCLI",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/iOfficeAI/OfficeCLI",
+    "published_date": "2026-07-08T09:08:43Z"
+  },
+  {
+    "title": "Trending Repo: bradautomates/claude-video",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/bradautomates/claude-video",
+    "published_date": "2026-07-08T09:08:43Z"
+  },
+  {
+    "title": "Trending Repo: kyutai-labs/pocket-tts",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/kyutai-labs/pocket-tts",
+    "published_date": "2026-07-08T09:08:43Z"
+  },
+  {
+    "title": "Trending Repo: hesreallyhim/awesome-claude-code",
+    "summary": "No description provided.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/hesreallyhim/awesome-claude-code",
+    "published_date": "2026-07-08T09:08:43Z"
+  }
+]

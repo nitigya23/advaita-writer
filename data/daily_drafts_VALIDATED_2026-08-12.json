@@ -1,0 +1,82 @@
+[
+  {
+    "rank": 1,
+    "score": 88.0,
+    "title": "Daybreak models are now available on AWS",
+    "summary": "OpenAI and AWS are making Daybreak cybersecurity capabilities available through Amazon Bedrock to support enterprise security workflows.",
+    "source_url": "https://openai.com/index/daybreak-models-are-now-available-on-aws",
+    "content_pillar": "AI News",
+    "angle": "How the availability of Daybreak models on AWS Bedrock signals a shift toward AI-powered cybersecurity as a scalable, enterprise-ready service, and what this means for SMEs looking to automate security workflows without building in-house AI.",
+    "post": "Cybersecurity just became a commodity. And that's a bigger deal than the headline suggests.\n\nOpenAI's Daybreak models landing on AWS Bedrock isn't just another integration announcement. It's the moment AI-powered defense stops being a luxury reserved for tech giants with massive ML teams and becomes a plug-and-play utility. The signal here is clear: security is no longer a feature you build—it's a service you subscribe to.\n\nFor SMEs, this reframes everything:\n\n• Threat detection that previously required a dedicated data science squad now runs on an API call.\n• Your incident response can leverage frontier reasoning models to triage and contextualize alerts in real time, without you becoming an AI company.\n• The enterprise security moat—access to cutting-edge intelligence—is being dismantled in favor of a pay-per-use model.\n\nThe old calculus assumed you needed in-house expertise to leverage frontier AI for defense. Bedrock just deleted that assumption.\n\nAdvaita's take: The competitive advantage shifts from *who can build the AI* to *who can operationalize the workflow* around it.\n\nIs your security team ready to trust a model you don't control?",
+    "topic_id": 747,
+    "draft_id": 82,
+    "brand_check": {
+      "verdict": "PASS",
+      "reasoning": "The draft is highly aligned with Advaita's positioning on AI and applied innovation, offering a sharp, non-generic insight about the commoditization of cybersecurity via AWS Bedrock. It avoids being overly promotional and makes claims that are reasonably inferable from the source summary, such as the availability of Daybreak models on Bedrock for enterprise security workflows."
+    }
+  },
+  {
+    "rank": 2,
+    "score": 88.0,
+    "title": "What building an AI-native finance function taught me",
+    "summary": "OpenAI CFO Sarah Friar shares five lessons for building an AI-native finance function, from automated forecasting to stronger controls and AI ROI.",
+    "source_url": "https://openai.com/index/building-an-ai-native-finance-function",
+    "content_pillar": "Founder Insight",
+    "angle": "The post should argue that AI-native finance is not just about automation but about redefining the CFO's role from historical reporting to forward-looking strategy, and that SMEs can adopt these lessons incrementally to gain a competitive edge.",
+    "post": "The most dangerous phrase in finance is no longer \"I don't know\"—it's \"that's how we've always done it.\" Sarah Friar's playbook for an AI-native finance function isn't about automating spreadsheets. It's about collapsing the distance between a transaction and the strategic decision it informs.\n\nThe real shift? The CFO role is moving from historian to futurist. Reporting on the past is table stakes; the value is in probabilistic forecasting and real-time capital allocation. You don't need OpenAI's scale to steal this playbook. SMEs can implement \"AI-native\" incrementally—automate one reconciliation, then one forecast cycle, then one risk flag. This is a competitive arbitrage for lean teams.\n\nFinance is no longer a cost center that records reality. It is becoming the engine that simulates it. The winners will be those who treat data as a strategic asset, not just a compliance requirement.\n\nWhat is the first financial process you would hand over to AI?",
+    "topic_id": 749,
+    "draft_id": 83,
+    "brand_check": {
+      "verdict": "PASS",
+      "reasoning": "The draft is highly aligned with Advaita's AI + Automation positioning, offering a strong, non-generic insight about the CFO role shifting from historian to futurist. It avoids being salesy, provides actionable advice for SMEs, and makes no unsupported claims beyond what the source summary implies."
+    }
+  },
+  {
+    "rank": 3,
+    "score": 88.0,
+    "title": "Meta AI can now connect to email and calendars, create slides, and run recurring tasks",
+    "summary": "Meta’s Muse Spark 1.1 update moves Meta AI beyond answering questions toward carrying out ongoing tasks. According to Meta, it can now connect with email and calendar apps, conduct web research, produce slide decks, and deliver recurring outputs such as daily briefings or weekly plans.",
+    "source_url": "https://www.reddit.com/r/artificial/comments/1vm4723/meta_ai_can_now_connect_to_email_and_calendars/",
+    "content_pillar": "AI News",
+    "angle": "This update signals a shift from AI as a question-answer tool to an autonomous executor of recurring workflows. For SMEs, this means routine tasks like daily briefings and weekly planning can be automated, freeing up human time for higher-value work. The post should argue that businesses need to start identifying which recurring tasks can be delegated to AI agents to stay competitive.",
+    "post": "AI was built to answer. Meta just turned it into a worker.\n\nMuse Spark 1.1 doesn't answer questions anymore. It executes. It connects to your email, reads your calendar, researches the web, builds slides, and delivers daily briefings on autopilot.\n\nThe shift isn't the technology. It's the category change: AI is moving from \"ask me anything\" to \"handle this forever.\"\n\nFor SMEs, this is the real competitive lever. Daily briefings, weekly planning, status reports—these are not strategic work. They are recurring drains on human attention. Every one of those tasks you can delegate to an agent is time returned to the work that actually moves your business.\n\nThe clever businesses aren't buying better AI. They're auditing their week for repeatable tasks and assigning them to agents.\n\nThe window for this optimization is closing. The ones who map their workflows now set the pace for their market.\n\nWhich recurring task in your business is still painfully manual?",
+    "topic_id": 789,
+    "draft_id": 84,
+    "brand_check": {
+      "verdict": "PASS",
+      "reasoning": "The draft is highly aligned with Advaita's positioning, offering a sharp, non-generic insight about AI shifting from answering to executing, and it avoids being overly promotional while grounding its claims in the source material."
+    }
+  },
+  {
+    "rank": 4,
+    "score": 87.0,
+    "title": "The guardrail tax: why enterprise AI safety overhead is costing more compute than actual reasoning",
+    "summary": "When enterprise technology officers evaluate large language model infrastructure, financial analysis almost universally focuses on API list pricing, GPU instance rates, and raw token throughput. Standard accounting models calculate compute expenditure per million tokens, factor expected query volume, and project annual licensing cost.",
+    "source_url": "https://www.reddit.com/r/artificial/comments/1vm3jxj/the_guardrail_tax_why_enterprise_ai_safety/",
+    "content_pillar": "AI News",
+    "angle": "Argue that enterprises must budget for AI safety overhead as a core cost, not an afterthought, and that this hidden tax will reshape AI adoption strategies for SMEs and educational institutions.",
+    "post": "Every enterprise CFO has a model for AI cost. Token price, GPU hours, API calls. Clean math.\n\nBut the real line item isn't reasoning. It's restraint.\n\nThe guardrail tax—prompt filtering, output moderation, PII scanning, adversarial testing—silently consumes more compute than the inference itself ever will. Safety layers run on every single transaction, yet most budget models treat them as a rounding error. They aren't. They are a multiplier on your entire infrastructure bill.\n\nThe strategic implication is brutal for lean adopters: SMEs and universities that priced AI on raw inference costs will discover the actual barrier is the cost of trust. If you can’t afford the guardrails, you can’t afford the model—regardless of list price.\n\n- Treat safety overhead as a first-class cost center, not a compliance line item.\n- Evaluate models on *validated output per dollar*, not tokens per dollar.\n\nThe winners won’t be those with the cheapest inference. They’ll be those who priced accountability into their stack from day one.\n\nIs your AI budget paying for intelligence—or for the permission to use it?",
+    "topic_id": 801,
+    "draft_id": 85,
+    "brand_check": {
+      "verdict": "PASS",
+      "reasoning": "The draft is highly aligned with Advaita's positioning, offering a sharp, non-generic insight on AI safety overhead as a hidden cost driver. It avoids being salesy, makes a strong strategic point, and all claims are reasonably inferable from the source summary."
+    }
+  },
+  {
+    "rank": 5,
+    "score": 84.0,
+    "title": "General Catalyst leads $1.1B round into 2-month-old River AI",
+    "summary": "River AI, a startup founded by xAI co-founder Igor Babuschkin, has a fascinating vision for personal agents and secured $1.1 billion out of the gate.",
+    "source_url": "https://techcrunch.com/2026/08/11/general-catalyst-leads-1-1b-round-into-2-month-old-river-ai/",
+    "content_pillar": "AI News",
+    "angle": "The massive $1.1B round for a 2-month-old AI startup signals a major shift in investor confidence toward personal AI agents, which could accelerate the adoption of AI automation for SMEs and transform how businesses interact with customers.",
+    "post": "A two-month-old startup with no product just raised $1.1 billion. That is not a funding round; that is a strategic declaration of war on the status quo.\n\nThe market is no longer paying for incremental efficiency tools. It is pricing in a future where personal agents—not apps—are the primary interface for business. For SMEs, this is the signal to stop asking \"when\" and start asking \"how.\" The cost of customer acquisition and retention is about to be redefined by autonomous agents that handle the entire lifecycle, from first touch to post-sale follow-up.\n\nThe deep signal here is velocity. Capital is aggressively compressing the timeline between raw research and real-world deployment. Businesses that hesitate to architect their workflows around agentic AI risk being automated out of relevance before their next fiscal year.\n\nInvestors aren't betting on a company. They're betting that the era of point-and-click software is over. The agent is the new application.\n\nIs your business model built to survive the shift from software you use to software that acts for you?",
+    "topic_id": 755,
+    "draft_id": 86,
+    "brand_check": {
+      "verdict": "PASS",
+      "reasoning": "The draft is highly aligned with Advaita's positioning on AI and automation, offering a strong, non-generic insight about the shift to agentic AI and its implications for SMEs. It avoids being overly promotional and makes no unsupported factual claims beyond what the source summary provides."
+    }
+  }
+]
