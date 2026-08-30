@@ -231,12 +231,26 @@ def render_template_D(draw, W, H, y, detail_text: str):
 
 
 def render_template_E(draw, W, H, y, detail_text: str):
-    """TEMPLATE E: Burgundy diff view"""
-    font_mono = get_font_by_path("C:/Windows/Fonts/consola.ttf", 20)
+    """TEMPLATE E: Modern Professional IDE Diff View Window"""
+    font_mono = get_font_by_path("C:/Windows/Fonts/consola.ttf", 21)
     
-    box_w = 640
-    row_h = 36
+    box_w = 660
+    header_h = 34
+    content_h = 80
+    box_h = header_h + content_h
     bx = (W - box_w) // 2
+    
+    # Outer IDE Window Container with subtle outline stroke
+    draw.rounded_rectangle([bx, y, bx + box_w, y + box_h], radius=12, fill=(18, 22, 32), outline=(50, 60, 85), width=2)
+    
+    # Header bar (#141824)
+    draw.rounded_rectangle([bx, y, bx + box_w, y + header_h + 4], radius=12, fill=(20, 24, 36))
+    draw.rectangle([bx, y + header_h - 4, bx + box_w, y + header_h + 4], fill=(20, 24, 36))
+    
+    # Window traffic light controls (🔴 🟡 🟢)
+    draw.ellipse([bx + 16, y + 11, bx + 26, y + 21], fill=(255, 95, 86))
+    draw.ellipse([bx + 34, y + 11, bx + 44, y + 21], fill=(255, 189, 46))
+    draw.ellipse([bx + 52, y + 11, bx + 62, y + 21], fill=(39, 201, 63))
     
     line1 = "- custom_api_wrappers()"
     line2 = "+ mcp_protocol_engine()"
@@ -245,15 +259,18 @@ def render_template_E(draw, W, H, y, detail_text: str):
         line1 = parts[0].strip()
         line2 = parts[1].strip()
 
+    row_y1 = y + header_h + 6
+    row_y2 = row_y1 + 36
+
     # Line 1: Red-tinted row (#3E1A1A bg, #F09595 text)
-    draw.rectangle([bx, y, bx + box_w, y + row_h], fill=(62, 26, 26))
-    draw.text((bx + 15, y + 8), line1[:40], font=font_mono, fill=(240, 149, 149))
+    draw.rectangle([bx + 2, row_y1, bx + box_w - 2, row_y1 + 32], fill=(62, 26, 26))
+    draw.text((bx + 20, row_y1 + 5), line1[:42], font=font_mono, fill=(240, 149, 149))
     
     # Line 2: Green-tinted row (#173404 bg, #97C459 text)
-    draw.rectangle([bx, y + row_h + 4, bx + box_w, y + (row_h * 2) + 4], fill=(23, 52, 4))
-    draw.text((bx + 15, y + row_h + 12), line2[:40], font=font_mono, fill=(151, 196, 89))
+    draw.rectangle([bx + 2, row_y2, bx + box_w - 2, row_y2 + 32], fill=(23, 52, 4))
+    draw.text((bx + 20, row_y2 + 5), line2[:42], font=font_mono, fill=(151, 196, 89))
     
-    return (row_h * 2) + 20
+    return box_h + 20
 
 
 def render_template_F(draw, W, H, y, detail_text: str):
