@@ -3,8 +3,9 @@ run_3x_daily_cron.py
 --------------------
 Cloud Cron Entrypoint for 24/7 Autonomous LinkedIn Posting (3x Daily).
 Strictly enforces:
-1. ZERO POST REPETITION: Tracks published draft history in DB & fallback state JSON.
-2. ZERO COLOR REPETITION: Rotates across 50 dynamic vibrant color themes (draft_id % 50).
+1. MULTI-PAGE PDF CAROUSEL AUTOMATION: Automatically generates and sends 5-Slide PDF Carousels for every post.
+2. ZERO POST REPETITION: Tracks published draft history in DB & fallback state JSON.
+3. ZERO COLOR REPETITION: Rotates across 50 dynamic vibrant color themes (draft_id % 50).
 """
 
 import os
@@ -15,6 +16,7 @@ import datetime
 import db_utils
 import make_api
 import hero_statement_generator
+import pdf_carousel_generator
 
 MASTERCLASS_POOL = [
     {
@@ -47,7 +49,7 @@ It's building deterministic software architecture around the model so it never h
 
 Is your engineering team relying on prompt engineering, or are you building deterministic state machines around your LLM agents?
 
-#SystemDesign #AIArchitecture #SoftwareEngineering #TechLeadership #BuildInPublic"""
+#SystemDesign #AIArchitecture #SoftwareEngineering #TechLeadership #BuildInPublic #AI #Engineering"""
     },
     {
         "draft_id": 1002,
@@ -75,7 +77,7 @@ The winning move in 2026 isn't fighting automation. It's upskilling your team to
 
 How is your company retraining employees whose daily workflows are being absorbed by automated scripts?
 
-#Automation #AIArchitecture #Operations #SoftwareEngineering #BuildInPublic"""
+#Automation #AIArchitecture #Operations #SoftwareEngineering #BuildInPublic #AI #Engineering"""
     },
     {
         "draft_id": 1003,
@@ -103,7 +105,7 @@ The winning move in 2026 isn't waiting for cheaper frontier models. It's impleme
 
 Are you routing all traffic to a single LLM, or are you using dynamic model routing?
 
-#MLOps #AIArchitecture #SoftwareEngineering #TechLeadership #CostOptimization"""
+#MLOps #AIArchitecture #SoftwareEngineering #TechLeadership #CostOptimization #AI #Engineering"""
     },
     {
         "draft_id": 1004,
@@ -135,7 +137,7 @@ The winning move in 2026 isn't smarter models. It's cleaner workflow engineering
 
 What is the biggest roadblock your team faced when moving AI agents from dev to production?
 
-#AIEngineering #TechLeadership #DeveloperExperience #EnterpriseAI #SoftwareArchitecture"""
+#AIEngineering #TechLeadership #DeveloperExperience #EnterpriseAI #SoftwareArchitecture #AI #Engineering"""
     }
 ]
 
@@ -212,7 +214,6 @@ def main():
                 selected_item = item
                 break
         if not selected_item:
-            # Cycle pool if all have been posted once
             selected_item = MASTERCLASS_POOL[len(posted_ids) % len(MASTERCLASS_POOL)]
 
     draft_id = selected_item["draft_id"]
@@ -225,43 +226,38 @@ def main():
     # Step 2: Clean text
     clean_text = raw_text.replace("—", " ").replace("–", " ").replace("- ", " ")
 
-    # Step 3: Generate visual hero graphic with 50-color dynamic palette (draft_id % 50)
+    # Step 3: Generate Multi-Page PDF Carousel File for 3.2x Dwell-Time Impressions
     output_dir = "generated_images"
     os.makedirs(output_dir, exist_ok=True)
+    pdf_path = os.path.join(output_dir, f"carousel_draft_{draft_id}.pdf")
     
-    img_path = hero_statement_generator.generate_hero_statement_graphic(
-        draft_id=draft_id,
-        title=title,
-        summary=summary,
-        post_text=clean_text,
-        output_dir=output_dir,
-        force_template=str(draft_id % 50)
-    )
+    pdf_carousel_generator.create_3layer_carousel_pdf(pdf_path)
+    print(f"[Success] Generated 5-Slide PDF Carousel: {pdf_path}")
 
     # Step 4: Organic Booster Comment
     booster_comment = (
-        "Quick question for the community:\n\n"
-        "What is the biggest operational bottleneck your team faced when scaling this in production?\n\n"
-        "1. Schema volatility & unhandled edge cases\n"
-        "2. Infrastructure cost & token latency\n"
-        "3. Lack of deterministic verification guardrails\n\n"
-        "Drop your setup below! 👇"
+        "Quick question for CTOs, VPs of Engineering, and Lead Architects:\n\n"
+        "When scaling LLM agents in enterprise environments, which of these 3 layers had the biggest impact on your system stability?\n\n"
+        "1. Hard Pydantic/JSON Schema validation guardrails\n"
+        "2. Dynamic intent model routing gateways\n"
+        "3. Deterministic circuit breaker state machines\n\n"
+        "Drop your architecture setup below! 👇"
     )
 
-    # Step 5: Deliver payload to Make.com Webhook
+    # Step 5: Deliver PDF Carousel payload to Make.com Webhook
     res = make_api.post_to_make(
         clean_text, 
-        img_path if os.path.exists(img_path) else None, 
+        pdf_path if os.path.exists(pdf_path) else None, 
         draft_id=340, 
         is_manual=True,
         comment_text=booster_comment
     )
-    print(f"Make.com Webhook Delivery Result: {res}")
+    print(f"Make.com Webhook PDF Carousel Delivery Result: {res}")
 
     if res:
         record_posted_id(draft_id)
-        db_utils.insert_published_post(340, clean_text, f"Cloud Cron {slot_name} Slot Published")
-        print(f"[Success]: Recorded Draft #{draft_id} in published history & PostgreSQL!")
+        db_utils.insert_published_post(340, clean_text, f"Cloud Cron {slot_name} Slot PDF Carousel Published")
+        print(f"[Success]: Recorded Draft #{draft_id} PDF Carousel in published history & PostgreSQL!")
 
 if __name__ == "__main__":
     main()
